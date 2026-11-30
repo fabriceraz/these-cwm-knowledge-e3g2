@@ -1,0 +1,28 @@
+{\small
+\begin{table}[!htbp]
+\centering
+\caption{Stratégies exécutées et coût proxy cumulé, par méthode et par scénario}\label{tab-e3g2-cout}
+\begin{tabularx}{\linewidth}{@{}Ylrrrrr@{}}
+\toprule
+Méthode & Scén. & Stratégies par cycle & Stratégies & Maintenance & Total & Total / $T\cdot B$ \\
+\midrule
+M4 & S0 & \num{3.55} & \num{117.52} & \num{143.19} & \num{260.30} & \num{1.31} \\
+M4 & S2 & \num{3.05} & \num{114.35} & \num{121.16} & \num{241.52} & \num{1.22} \\
+M4 & S4 & \num{3.75} & \num{112.18} & \num{139.18} & \num{249.80} & \num{1.26} \\
+\midrule
+M1 & S0 & \num{3.00} & \num{118.76} & \num{14.02} & \num{132.78} & \num{0.67} \\
+M1 & S2 & \num{3.00} & \num{118.76} & \num{22.03} & \num{140.79} & \num{0.71} \\
+M1 & S4 & \num{3.00} & \num{118.76} & \num{14.02} & \num{132.78} & \num{0.67} \\
+\midrule
+M3 & S0 & \num{4.03} & \num{120.90} & \num{113.15} & \num{239.70} & \num{1.21} \\
+M3 & S2 & \num{3.75} & \num{124.45} & \num{123.83} & \num{244.26} & \num{1.23} \\
+M3 & S4 & \num{4.03} & \num{120.90} & \num{113.15} & \num{239.70} & \num{1.21} \\
+\midrule
+A/A & S0 & \num{3.55} & \num{118.48} & \num{133.17} & \num{252.39} & \num{1.27} \\
+A/A & S2 & \num{2.88} & \num{112.91} & \num{125.83} & \num{238.74} & \num{1.21} \\
+A/A & S4 & \num{3.75} & \num{113.13} & \num{139.18} & \num{251.25} & \num{1.27} \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\footnotesize Stratégies par cycle : moyenne sur les cycles 9 à 16. Coûts : médianes sur les graines, calculées par la fonction de coût du script de verdict, avec ses coefficients.
+\end{table}
+}

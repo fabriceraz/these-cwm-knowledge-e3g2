@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Olap:Schema xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Olap="Olap" name="ouladOlap">
+  <dimension name="Module" isAbstract="false" isTime="false" isMeasure="false">
+    <hierarchy xsi:type="Olap:LevelBasedHierarchy" name="Module_Programme_Domaine" isAbstract="false">
+      <taggedValue tag="strict" value="true"/>
+      <hierarchyLevelAssociation name="Module" isAbstract="false" currentLevel="//@dimension.0/@memberSelection.0"/>
+      <hierarchyLevelAssociation name="Programme" isAbstract="false" currentLevel="//@dimension.0/@memberSelection.1"/>
+      <hierarchyLevelAssociation name="Domaine" isAbstract="false" currentLevel="//@dimension.0/@memberSelection.2"/>
+    </hierarchy>
+    <memberSelection xsi:type="Olap:Level" name="Module" isAbstract="false" hierarchyLevelAssociation="//@dimension.0/@hierarchy.0/@hierarchyLevelAssociation.0"/>
+    <memberSelection xsi:type="Olap:Level" name="Programme" isAbstract="false" hierarchyLevelAssociation="//@dimension.0/@hierarchy.0/@hierarchyLevelAssociation.1"/>
+    <memberSelection xsi:type="Olap:Level" name="Domaine" isAbstract="false" hierarchyLevelAssociation="//@dimension.0/@hierarchy.0/@hierarchyLevelAssociation.2"/>
+  </dimension>
+</Olap:Schema>

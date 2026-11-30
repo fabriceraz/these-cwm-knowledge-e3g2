@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>mg.univfianar.these</groupId>
+        <artifactId>cwmk-e1</artifactId>
+        <version>0.1.0-SNAPSHOT</version>
+        <relativePath>../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>cwmk-experiments-e3</artifactId>
+    <name>cwmk-experiments-e3</name>
+    <description>Lanceurs de l'expérience E3 (chapitre 6, hypothèse H3), écriture de results/E3/</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>mg.univfianar.these</groupId>
+            <artifactId>cwmk-experiments</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>mg.univfianar.these</groupId>
+            <artifactId>cwmk-metamodel</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>mg.univfianar.these</groupId>
+            <artifactId>cwmk-learning</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>mg.univfianar.these</groupId>
+            <artifactId>cwmk-governance</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>mg.univfianar.these</groupId>
+            <artifactId>cwmk-scenarios</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>mg.univfianar.these</groupId>
+            <artifactId>cwmk-evaluation-e3</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>mg.univfianar.these</groupId>
+            <artifactId>cwmk-reinjection</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>mg.univfianar.these</groupId>
+            <artifactId>cwmk-ic-check</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>mg.univfianar.these</groupId>
+            <artifactId>cwmk-strategies</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>mg.univfianar.these</groupId>
+            <artifactId>cwmk-workload</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>mg.univfianar.these</groupId>
+            <artifactId>cwmk-experiments-e2</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.github.haifengl</groupId>
+            <artifactId>smile-core</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.h2database</groupId>
+            <artifactId>h2</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-databind</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-simple</artifactId>
+            <scope>runtime</scope>
+        </dependency>
+    </dependencies>
+
+    <properties>
+        <!-- Lanceur par défaut : inventaire de la phase 0 d'E3. -->
+        <exec.mainClass>mg.univfianar.these.cwmk.experiments.e3.E3Phase0Inventory</exec.mainClass>
+    </properties>
+
+    <build>
+        <resources>
+            <!-- Versions propres à E2 et E3, reportées dans les métadonnées (celles d'E1 viennent de cwmk-experiments). -->
+            <resource>
+                <directory>src/main/resources</directory>
+                <filtering>true</filtering>
+            </resource>
+        </resources>
+        <plugins>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <configuration>
+                    <arguments><argument>${project.basedir}/../..</argument></arguments>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>

@@ -1,0 +1,8 @@
+2026-11-08T14:04:49 w3 M3/S0-M3-g0 ok 401 s lots=C,O,Q,B,G,V,R,A,D,M -Doracle.single=true -Dg2.ontologie=v2 -De3.cycles=8 -Dg2.lastCycle=8 ; compressé, 15815698 -> 885379 octets
+2026-11-08T14:04:29 w1 M4/S0-M4-g0 ok 460 s lots=C,O,Q,B,G,V,R,A,D,M -Doracle.single=true -Dg2.ontologie=v2 -De3.cycles=8 -Dg2.lastCycle=8 ; compressé, 18557838 -> 1088074 octets
+2026-11-08T14:04:39 w2 M1/S0-M1-g0 ok 648 s lots=C,O,Q,B,G,V,R,A,D,M -Doracle.single=true -Dg2.ontologie=v2 -De3.cycles=8 -Dg2.lastCycle=8 ; compressé, 20786848 -> 1473871 octets
+2026-11-08T14:12:09 w1 M4/S0-M4-g1 ok 690 s lots=C,O,Q,B,G,V,R,A,D,M -Doracle.single=true -Dg2.ontologie=v2 -De3.cycles=8 -Dg2.lastCycle=8 ; compressé, 30505601 -> 1837423 octets
+2026-11-08T14:11:30 w3 AA/S0-M4-g0-r1 ok 744 s lots=C,O,Q,B,G,V,R,A,D,M -Doracle.single=true -Dg2.ontologie=v2 -De3.cycles=8 -Dg2.lastCycle=8 ; compressé, 32952486 -> 2012807 octets
+2026-11-08T14:15:27 w2 M1/S0-M1-g1 ok 583 s lots=C,O,Q,B,G,V,R,A,D,M -Doracle.single=true -Dg2.ontologie=v2 -De3.cycles=8 -Dg2.lastCycle=8 ; compressé, 20624324 -> 1447209 octets
+2026-11-08T14:23:39 w1 M3/S0-M3-g1 ok 542 s lots=C,O,Q,B,G,V,R,A,D,M -Doracle.single=true -Dg2.ontologie=v2 -De3.cycles=8 -Dg2.lastCycle=8 ; compressé, 27713953 -> 1631303 octets
+2026-11-08T14:23:55 w3 AA/S0-M4-g1-r1 ok 539 s lots=C,O,Q,B,G,V,R,A,D,M -Doracle.single=true -Dg2.ontologie=v2 -De3.cycles=8 -Dg2.lastCycle=8 ; compressé, 29719752 -> 1823449 octets

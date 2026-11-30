@@ -1,0 +1,81 @@
+// Catalogue 𝒮 d'E3 (spec/catalogue-strategies.md), sans s4dl (décision 3 de l'auteur, 31/10/2026). Une variante de
+// paramètres est une autre stratégie (section 6.3.2). « base » : stratégie d'E2 dont la variante dérive ;
+// « classe » : réalisation (paquetage strategies.windowed pour s1, s4, s6 ; classes d'E2 pour s2, s3, s5, exécutées
+// sur la vue par fenêtres). Cible de s1, s4, s6 : vérité à court terme de la fenêtre suivante (décision de l'auteur du
+// 31/10/2026). s2 : final_result retiré des colonnes (inconnu avant la fin de la présentation, règle 11).
+// « description » : instance de Learning::MLModel qui décrit la stratégie (code 5.1), comme en E2. Le coût a priori
+// (aprioriCost) sera fixé d'après l'essai à blanc de la phase 0. Graine d'une exécution : graine maîtresse
+// + 1 000 × cycle + rang dans ce catalogue.
+{
+  "graineMaitresse": 20261031,
+  "ordre": ["s1a", "s1b", "s2", "s3", "s4a", "s4b", "s5", "s6a", "s6b"],
+  "s1a": {
+    "base": "s1", "classe": "S1WindowedRules", "famille": "logical", "sensibleClics": true,
+    "description": { "metaclasse": "SemanticDataMining", "reasoningType": "inductive", "produces": ["logical"],
+                     "entryLevel": "tbox", "qualityMeasure": "confiance de la règle", "dataRepresentation": "raw",
+                     "connaissanceDeFond": "concepts réalisés (choix des attributs)" },
+    "attributs": "activite", "supportMin": 0.05, "confianceMin": 0.6, "antecedentMax": 2, "reglesMax": 10,
+    "clicsFaibleMax": 9, "clicsMoyenMax": 49, "clicsFenetreFaibleMax": 49, "clicsFenetreMoyenMax": 299
+  },
+  "s1b": {
+    "base": "s1", "classe": "S1WindowedRules", "famille": "logical", "sensibleClics": false,
+    "description": { "metaclasse": "SemanticDataMining", "reasoningType": "inductive", "produces": ["logical"],
+                     "entryLevel": "tbox", "qualityMeasure": "confiance de la règle", "dataRepresentation": "raw",
+                     "connaissanceDeFond": "concepts réalisés (choix des attributs)" },
+    "attributs": "evaluation", "supportMin": 0.05, "confianceMin": 0.6, "antecedentMax": 2, "reglesMax": 10
+  },
+  "s2": {
+    "base": "s2", "classe": "S2FunctionalDependencies", "famille": "structural", "sensibleClics": false,
+    "description": { "metaclasse": "SemanticDataMining", "reasoningType": "inductive", "produces": ["structural"],
+                     "entryLevel": "tbox", "qualityMeasure": "1 - erreur g3", "dataRepresentation": "raw",
+                     "connaissanceDeFond": "domaines des propriétés réalisées (élagage : colonnes réalisées seulement)" },
+    "epsilon": 0.05,
+    "colonnesStudentInfo": ["code_module", "region", "highest_education", "imd_band", "age_band", "disability"]
+  },
+  "s3": {
+    "base": "s3", "classe": "S3Profiling", "famille": "statistical", "sensibleClics": "partiellement",
+    "description": { "metaclasse": "SemanticDataMining", "reasoningType": "inductive", "produces": ["statistical"],
+                     "entryLevel": "metadata", "qualityMeasure": "stabilité de l'estimation entre deux moitiés",
+                     "dataRepresentation": "raw", "connaissanceDeFond": "aucune" },
+    "clicsSemaines1a3Seuil": 30, "echecSeuil": 40
+  },
+  "s4a": {
+    "base": "s4", "classe": "S4WindowedRefinement", "famille": "logical", "sensibleClics": false,
+    "description": { "metaclasse": "LearningEnhancedOntology", "reasoningType": "inductive", "produces": ["logical"],
+                     "entryLevel": "tbox", "qualityMeasure": "précision sur les exemples", "ontologyType": "domain",
+                     "conceptualMapping": false, "connaissanceDeFond": "O^e uniquement" },
+    "n": 2, "couvertureMin": 50
+  },
+  "s4b": {
+    "base": "s4", "classe": "S4WindowedRefinement", "famille": "logical", "sensibleClics": false,
+    "description": { "metaclasse": "LearningEnhancedOntology", "reasoningType": "inductive", "produces": ["logical"],
+                     "entryLevel": "tbox", "qualityMeasure": "précision sur les exemples", "ontologyType": "domain",
+                     "conceptualMapping": false, "connaissanceDeFond": "O^e uniquement" },
+    "n": 3, "couvertureMin": 50
+  },
+  "s5": {
+    "base": "s5", "classe": "S5NameSimilarity", "famille": "correspondence", "sensibleClics": false,
+    "description": { "metaclasse": "LearningEnhancedOntology", "reasoningType": "inductive", "produces": ["correspondence"],
+                     "entryLevel": "metadata", "qualityMeasure": "similarité cosinus (TF-IDF, n-grammes de caractères)",
+                     "ontologyType": "domain", "conceptualMapping": true, "connaissanceDeFond": "signature de O^e" },
+    "ngramme": 3, "similariteMin": 0.35
+  },
+  "s6a": {
+    "base": "s6", "classe": "S6WindowedForest", "famille": "assertions", "sensibleClics": true,
+    "description": { "metaclasse": "LearningAndReasoningSystem", "reasoningType": "hybrid", "produces": ["logical"],
+                     "entryLevel": "abox", "qualityMeasure": "1 - score de Brier (part réservée)",
+                     "modelArchitecture": "forêt aléatoire (Smile 3.1.1)", "reasoningMechanism": "hybrid",
+                     "dynamicKnowledgeBase": true, "connaissanceDeFond": "disjonctions de O^e" },
+    "variables": "activite", "arbres": 100, "mtry": 4, "profondeurMax": 20, "noeudsMax": 500, "tailleNoeud": 5,
+    "partReservee": 0.2, "seuil": 0.5
+  },
+  "s6b": {
+    "base": "s6", "classe": "S6WindowedForest", "famille": "assertions", "sensibleClics": false,
+    "description": { "metaclasse": "LearningAndReasoningSystem", "reasoningType": "hybrid", "produces": ["logical"],
+                     "entryLevel": "abox", "qualityMeasure": "1 - score de Brier (part réservée)",
+                     "modelArchitecture": "forêt aléatoire (Smile 3.1.1)", "reasoningMechanism": "hybrid",
+                     "dynamicKnowledgeBase": true, "connaissanceDeFond": "disjonctions de O^e" },
+    "variables": "evaluation", "arbres": 100, "mtry": 4, "profondeurMax": 20, "noeudsMax": 500, "tailleNoeud": 5,
+    "partReservee": 0.2, "seuil": 0.5
+  }
+}

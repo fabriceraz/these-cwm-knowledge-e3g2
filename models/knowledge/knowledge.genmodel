@@ -1,0 +1,457 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<genmodel:GenModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:genmodel="http://www.eclipse.org/emf/2002/GenModel" copyrightText="Couche Knowledge du CWM 1.1 (chapitre 4) : code généré par EMF, ne pas modifier à la main." modelDirectory="/knowledge-generated/src/main/java" modelPluginID="cwmk.knowledge" modelName="Knowledge" complianceLevel="11.0" copyrightFields="false">
+  <genPackages prefix="CoreExtension" basePackage="mg.univfianar.these.cwmk.knowledge" disposableProviderFactory="true">
+    <ecorePackage href="knowledge.ecore#/0"/>
+    <genClasses image="false">
+      <ecoreClass href="knowledge.ecore#/0/AnnotatedElement"/>
+    </genClasses>
+  </genPackages>
+  <genPackages prefix="Ontology" basePackage="mg.univfianar.these.cwmk.knowledge" disposableProviderFactory="true">
+    <ecorePackage href="knowledge.ecore#/1"/>
+    <genEnums typeSafeEnumCompatible="false">
+      <ecoreEnum href="knowledge.ecore#/1/CardinalityKind"/>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="knowledge.ecore#/1/CardinalityKind/min"/>
+      </genEnumLiterals>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="knowledge.ecore#/1/CardinalityKind/max"/>
+      </genEnumLiterals>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="knowledge.ecore#/1/CardinalityKind/exact"/>
+      </genEnumLiterals>
+    </genEnums>
+    <genClasses image="false">
+      <ecoreClass href="knowledge.ecore#/1/KnowledgeElement"/>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/Ontology"/>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/1/Ontology/uri"/>
+      </genFeatures>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/1/Ontology/versionInfo"/>
+      </genFeatures>
+      <genFeatures property="None" children="true" createChild="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/1/Ontology/element"/>
+      </genFeatures>
+      <genFeatures property="None" children="true" createChild="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/1/Ontology/annotation"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses image="false">
+      <ecoreClass href="knowledge.ecore#/1/OntologyElement"/>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/1/OntologyElement/uri"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses image="false">
+      <ecoreClass href="knowledge.ecore#/1/Class"/>
+    </genClasses>
+    <genClasses image="false">
+      <ecoreClass href="knowledge.ecore#/1/Property"/>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/1/Property/functional"/>
+      </genFeatures>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/1/Property/deprecated"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses image="false">
+      <ecoreClass href="knowledge.ecore#/1/DataRange"/>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/Individual"/>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/AnnotationProperty"/>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/Annotation"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/1/Annotation/subject"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/1/Annotation/property"/>
+      </genFeatures>
+      <genFeatures property="None" children="true" createChild="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/1/Annotation/value"/>
+      </genFeatures>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/1/Annotation/valueUri"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/Literal"/>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/1/Literal/lexicalForm"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/1/Literal/datatype"/>
+      </genFeatures>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/1/Literal/language"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/FacetRestriction"/>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/1/FacetRestriction/facet"/>
+      </genFeatures>
+      <genFeatures property="None" children="true" createChild="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/1/FacetRestriction/value"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/AtomicClass"/>
+    </genClasses>
+    <genClasses image="false">
+      <ecoreClass href="knowledge.ecore#/1/Restriction"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/1/Restriction/onProperty"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/SomeValuesFrom"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/1/SomeValuesFrom/someValuesFrom"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/AllValuesFrom"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/1/AllValuesFrom/allValuesFrom"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/CardinalityRestriction"/>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/1/CardinalityRestriction/kind"/>
+      </genFeatures>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/1/CardinalityRestriction/cardinality"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/1/CardinalityRestriction/onClass"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses image="false">
+      <ecoreClass href="knowledge.ecore#/1/BooleanCombination"/>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/Intersection"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/1/Intersection/operand"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/Union"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/1/Union/operand"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/Complement"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/1/Complement/operand"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/EnumeratedClass"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/1/EnumeratedClass/oneOf"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/ObjectProperty"/>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/1/ObjectProperty/transitive"/>
+      </genFeatures>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/1/ObjectProperty/symmetric"/>
+      </genFeatures>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/1/ObjectProperty/inverseFunctional"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/DataTypeProperty"/>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/Datatype"/>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/DatatypeRestriction"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/1/DatatypeRestriction/onDatatype"/>
+      </genFeatures>
+      <genFeatures property="None" children="true" createChild="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/1/DatatypeRestriction/facet"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/1/DataOneOf"/>
+      <genFeatures property="None" children="true" createChild="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/1/DataOneOf/value"/>
+      </genFeatures>
+    </genClasses>
+  </genPackages>
+  <genPackages prefix="DL" basePackage="mg.univfianar.these.cwmk.knowledge" disposableProviderFactory="true">
+    <ecorePackage href="knowledge.ecore#/2"/>
+    <genClasses image="false">
+      <ecoreClass href="knowledge.ecore#/2/Axiom"/>
+    </genClasses>
+    <genClasses image="false">
+      <ecoreClass href="knowledge.ecore#/2/TBoxAxiom"/>
+    </genClasses>
+    <genClasses image="false">
+      <ecoreClass href="knowledge.ecore#/2/ABoxAxiom"/>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/2/SubClassOf"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/SubClassOf/subClass"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/SubClassOf/superClass"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/2/EquivalentClasses"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/EquivalentClasses/classes"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/2/DisjointClasses"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/DisjointClasses/classes"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/2/SubPropertyOf"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/SubPropertyOf/subProperty"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/SubPropertyOf/superProperty"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/2/PropertyChain"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/PropertyChain/properties"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/PropertyChain/superProperty"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/2/HasKey"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/HasKey/keyClass"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/HasKey/properties"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/2/ClassAssertion"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/ClassAssertion/individual"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/ClassAssertion/type"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/2/ObjectPropertyAssertion"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/ObjectPropertyAssertion/subject"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/ObjectPropertyAssertion/property"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/ObjectPropertyAssertion/object"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/2/DataPropertyAssertion"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/DataPropertyAssertion/subject"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/DataPropertyAssertion/property"/>
+      </genFeatures>
+      <genFeatures property="None" children="true" createChild="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/DataPropertyAssertion/value"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/2/SameIndividual"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/SameIndividual/individuals"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/2/DifferentIndividuals"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/2/DifferentIndividuals/individuals"/>
+      </genFeatures>
+    </genClasses>
+  </genPackages>
+  <genPackages prefix="AcquiredExplicit" basePackage="mg.univfianar.these.cwmk.knowledge" disposableProviderFactory="true">
+    <ecorePackage href="knowledge.ecore#/3"/>
+    <genEnums typeSafeEnumCompatible="false">
+      <ecoreEnum href="knowledge.ecore#/3/KnowledgeKind"/>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="knowledge.ecore#/3/KnowledgeKind/domain"/>
+      </genEnumLiterals>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="knowledge.ecore#/3/KnowledgeKind/technical"/>
+      </genEnumLiterals>
+    </genEnums>
+    <genEnums typeSafeEnumCompatible="false">
+      <ecoreEnum href="knowledge.ecore#/3/KnowledgeStatus"/>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="knowledge.ecore#/3/KnowledgeStatus/tentative"/>
+      </genEnumLiterals>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="knowledge.ecore#/3/KnowledgeStatus/confirmed"/>
+      </genEnumLiterals>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="knowledge.ecore#/3/KnowledgeStatus/rejected"/>
+      </genEnumLiterals>
+    </genEnums>
+    <genClasses image="false">
+      <ecoreClass href="knowledge.ecore#/3/KnowledgeUnit"/>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/3/KnowledgeUnit/kind"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/3/KnowledgeUnit/content"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/3/ExplicitKnowledge"/>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/3/ExplicitKnowledge/author"/>
+      </genFeatures>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/3/ExplicitKnowledge/source"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/3/AcquiredKnowledge"/>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/3/AcquiredKnowledge/confidence"/>
+      </genFeatures>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/3/AcquiredKnowledge/support"/>
+      </genFeatures>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/3/AcquiredKnowledge/status"/>
+      </genFeatures>
+      <genFeatures property="None" children="true" createChild="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/3/AcquiredKnowledge/provenance"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/3/Provenance"/>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/3/Provenance/cycle"/>
+      </genFeatures>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/3/Provenance/timestamp"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/3/Provenance/strategy"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/3/Provenance/data"/>
+      </genFeatures>
+    </genClasses>
+  </genPackages>
+  <genPackages prefix="Mapping" basePackage="mg.univfianar.these.cwmk.knowledge" disposableProviderFactory="true">
+    <ecorePackage href="knowledge.ecore#/4"/>
+    <genEnums typeSafeEnumCompatible="false">
+      <ecoreEnum href="knowledge.ecore#/4/AlignmentDegree"/>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="knowledge.ecore#/4/AlignmentDegree/unchecked"/>
+      </genEnumLiterals>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="knowledge.ecore#/4/AlignmentDegree/aligned"/>
+      </genEnumLiterals>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="knowledge.ecore#/4/AlignmentDegree/compatible"/>
+      </genEnumLiterals>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="knowledge.ecore#/4/AlignmentDegree/conflict"/>
+      </genEnumLiterals>
+    </genEnums>
+    <genEnums typeSafeEnumCompatible="false">
+      <ecoreEnum href="knowledge.ecore#/4/TraceKind"/>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="knowledge.ecore#/4/TraceKind/k2md"/>
+      </genEnumLiterals>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="knowledge.ecore#/4/TraceKind/md2k"/>
+      </genEnumLiterals>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="knowledge.ecore#/4/TraceKind/createCorrespondence"/>
+      </genEnumLiterals>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="knowledge.ecore#/4/TraceKind/deleteCorrespondence"/>
+      </genEnumLiterals>
+      <genEnumLiterals>
+        <ecoreEnumLiteral href="knowledge.ecore#/4/TraceKind/revision"/>
+      </genEnumLiterals>
+    </genEnums>
+    <genClasses image="false">
+      <ecoreClass href="knowledge.ecore#/4/Correspondence"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/4/Correspondence/source"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/4/Correspondence/target"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/4/RealizationCorrespondence"/>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/4/DescriptionCorrespondence"/>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/4/DescriptionCorrespondence/alignment"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/4/ConstraintCorrespondence"/>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/4/ConstraintCorrespondence/lastCheck"/>
+      </genFeatures>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/4/ConstraintCorrespondence/violations"/>
+      </genFeatures>
+    </genClasses>
+    <genClasses>
+      <ecoreClass href="knowledge.ecore#/4/TransformationTrace"/>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/4/TransformationTrace/timestamp"/>
+      </genFeatures>
+      <genFeatures createChild="false">
+        <ecoreFeature xsi:type="ecore:EAttribute" href="knowledge.ecore#/4/TransformationTrace/operation"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/4/TransformationTrace/inputs"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/4/TransformationTrace/outputs"/>
+      </genFeatures>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true">
+        <ecoreFeature xsi:type="ecore:EReference" href="knowledge.ecore#/4/TransformationTrace/produced"/>
+      </genFeatures>
+    </genClasses>
+  </genPackages>
+  <usedGenPackages href="../../net.dinkla.mof2ecore/generated/models/cwm.genmodel#//CWM"/>
+</genmodel:GenModel>

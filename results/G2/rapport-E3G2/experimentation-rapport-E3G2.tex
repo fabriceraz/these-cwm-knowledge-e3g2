@@ -1,0 +1,1120 @@
+% =====================================================================
+%  Expérimentation E3G2 : dossier et rapport réunis
+%  Réunit le dossier d'intégration écrit avant la campagne
+%  (these/Amélioration/experimentation-E3G2.tex, 09/11/2026, commit fdd9a2b, campagne non lancée)
+%  et le rapport complet produit après le verdict (rapport-E3G2.tex, même dossier).
+%  Les passages repris le sont mot pour mot, aux retouches près listées ci-dessous.
+%  Les chiffres de résultat viennent de generated/ (macros \GouvDeux..., tableaux tab-e3g2-*, séries plot-e3g2-*).
+%  Compilation : xelatex experimentation-rapport-E3G2 (deux passes).
+%
+%  Retouches du texte du dossier, toutes liées au fait que la campagne est faite et le verdict calculé :
+%   - place dans la thèse : la ligne d'E3G2 donne le verdict au lieu de « À lancer » ; la mise en garde
+%     sur « fait mieux » est reformulée sans « avant le verdict » ;
+%   - lectures du texte gelé : l'épreuve du script sur les référentiels, alors à faire, est dite faite
+%     (registre, ligne 35) ; l'encadré sur la fragilité de K3-gain est titré « écrite avant la campagne » ;
+%   - « Cette section rappelle » devient « Ce chapitre rappelle » là où la section devient un chapitre ;
+%   - résultats attendus : titre « écrits avant le verdict », encadré « Statut de ce chapitre »,
+%     et « à ce jour » devient « au moment de l'écriture » ;
+%   - gabarit du chapitre 8 : phrases accordées aux valeurs mesurées (sûreté, exercice, budget, validation
+%     différée), titre de l'encadré, phrase sur les macros, liste des tableaux produits ; titre « Lectures
+%     obligatoires » coupé en deux lignes, avec un renvoi aux réponses ;
+%   - sources : écarts D5-38 et D5-39 sans mention de branche, les branches étant fusionnées dans g2 ;
+%   - mise en page seulement : colonne « Méthode » du tableau des méthodes élargie (1,3 à 1,5 cm),
+%     \qquad devenu \quad dans la formule de K3-budget, la page du rapport étant un peu plus étroite.
+%  Le texte du dossier qui décrivait l'état avant la campagne (« Ce qui est connu », « Préparation et
+%  déroulement prévu ») n'est pas repris : le déroulement mesuré le remplace.
+%  Retouches du texte du rapport : « Le rapport compte » et « Ce rapport s'en tient » deviennent « Le document »,
+%  « Ce document » ; la phrase sur les nombres écrits à la main est limitée aux chapitres de résultats ;
+%  « Ce que ce rapport ne dit pas » devient « ce document » ; renvois aux lectures obligatoires et au fichier
+%  rapport-E3G2.tex. Le rapport cède au dossier son contexte, son dispositif, ses limites et son gabarit,
+%  plus détaillés ; il garde tout ce qui porte un chiffre mesuré.
+% =====================================================================
+\documentclass[11pt,a4paper]{report}
+\usepackage{fontspec}
+\usepackage{polyglossia}\setmainlanguage{french}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,longtable,array,enumitem,csquotes}
+\usepackage{siunitx}
+\sisetup{locale=FR,group-minimum-digits=5,retain-explicit-plus}
+\usepackage[hyphens]{url}
+\usepackage[most]{tcolorbox}
+\usepackage{pgfplots,pgfplotstable}
+\pgfplotsset{compat=1.18}
+% Palette des graphiques (celle du rapport d'E2G2v2) : trois teintes distinctes pour qui voit mal les couleurs, un gris pour le témoin.
+% Chaque série a aussi sa forme de marque et son style de trait : les figures se lisent en noir et blanc.
+\definecolor{vizbleu}{HTML}{2A78D6}
+\definecolor{vizorange}{HTML}{EB6834}
+\definecolor{vizaqua}{HTML}{1BAF7A}
+\definecolor{vizgris}{HTML}{898781}
+\definecolor{vizgrille}{HTML}{E1E0D9}
+\definecolor{vizaxe}{HTML}{C3C2B7}
+\pgfplotsset{viz/.style={
+  axis lines=left, axis line style={vizaxe}, tick style={vizaxe},
+  ymajorgrids, grid style={vizgrille, line width=0.3pt},
+  tick label style={font=\footnotesize, /pgf/number format/.cd, use comma, fixed, precision=2},
+  label style={font=\small},
+  legend style={font=\footnotesize, draw=none, fill=none, at={(0.5,-0.24)}, anchor=north, legend columns=-1,
+                /tikz/every even column/.append style={column sep=10pt}},
+  legend cell align=left,
+  every axis plot/.append style={line width=1.1pt, mark size=2.6pt, mark options={solid}},
+  unbounded coords=jump, table/col sep=comma,
+}}
+% Une série par méthode, toujours la même d'une figure à l'autre.
+\pgfplotsset{
+  sMquatre/.style={color=vizbleu, mark=*},
+  sMun/.style={color=vizorange, dashed, mark=triangle*, mark size=3.2pt},
+  sMtrois/.style={color=vizaqua, dashdotted, mark=square*},
+  sAA/.style={color=vizgris, densely dotted, mark=diamond*, mark size=3pt},
+}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=1pt,topsep=2pt}
+\setlength{\emergencystretch}{3em}
+\DeclareUrlCommand\fichier{\urlstyle{tt}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+% Macros de la thèse employées par les fichiers générés
+\newcommand{\Oe}{\ensuremath{\mathcal{O}^{e}}}
+\newcommand{\cls}[1]{\texttt{#1}}
+\newcommand{\statut}[1]{\textsf{#1}}
+\newcommand{\ecartDeux}[1]{D5-#1}
+% Renvois à la thèse : ce rapport se compile seul et affiche l'étiquette ; dans la thèse, \cref produit le renvoi.
+\providecommand{\cref}[1]{\textsf{\small[#1]}}
+
+\newtcolorbox{gabarit}[1][]{enhanced,breakable,colback=blue!3,colframe=blue!40!black,
+  boxrule=0.4pt,arc=1pt,left=5pt,right=5pt,fonttitle=\bfseries\small,title={#1}}
+\newtcolorbox{consigne}{enhanced,breakable,colback=yellow!8,colframe=orange!60!black,
+  boxrule=0.4pt,arc=1pt,left=5pt,right=5pt,fonttitle=\bfseries\small,title={Consigne : à écrire par l'auteur}}
+
+\input{generated/chiffres-e3g2.tex}
+\pgfplotstableread[col sep=comma]{generated/plot-e3g2-paires.dat}\tabPaires
+% Ajouts pour les blocs du dossier
+\DeclareUrlCommand\fic{\urlstyle{tt}}
+\newcommand{\Ont}{\mathcal{O}}
+\newcommand{\Abox}{\mathcal{A}}
+\newcommand{\Pol}{\mathcal{P}}
+\newcommand{\Oact}{\ensuremath{\Ont^{\mathrm{act}}}}
+\newcommand{\cn}[1]{\textsf{#1}}
+\newcommand{\ecartE}[1]{D2-#1}
+\newcommand{\ecartG}[1]{D3-#1}
+% Dans le dossier, \res{Nom} désignait une macro de résultat encore à produire.
+% Ici, elle affiche la valeur de la macro générée, surlignée ; une macro absente s'afficherait en rouge.
+\newcommand{\res}[1]{\ifcsname #1\endcsname\colorbox{yellow!30}{\csname #1\endcsname}\else\colorbox{red!20}{\texttt{\small\textbackslash #1}}\fi}
+\newcommand{\stA}{\colorbox{green!15}{\small\textbf{\textcolor{black}{[A] à écrire maintenant}}}}
+\newcommand{\stB}{\colorbox{orange!20}{\small\textbf{\textcolor{black}{[B] après le verdict}}}}
+\newcommand{\stC}{\colorbox{red!15}{\small\textbf{\textcolor{black}{[C] écrit par l'auteur}}}}
+\newcommand{\stO}{\colorbox{purple!15}{\small\textbf{\textcolor{black}{[O] point ouvert}}}}
+% Dans les signets du PDF, les étiquettes de statut s'écrivent en clair.
+\pdfstringdefDisableCommands{\def\stA{[A]}\def\stB{[B]}\def\stC{[C]}\def\stO{[O]}}
+\newtcolorbox{inserer}[1][]{enhanced,breakable,colback=blue!3,colframe=blue!40!black,
+  boxrule=0.4pt,arc=1pt,left=5pt,right=5pt,fonttitle=\bfseries\small,
+  title={Texte à insérer dans la thèse#1}}
+\newtcolorbox{attention}[1][À ne pas écrire]{enhanced,breakable,colback=red!4,colframe=red!50!black,
+  boxrule=0.4pt,arc=1pt,left=5pt,right=5pt,fonttitle=\bfseries\small,title={#1}}
+
+\title{Expérimentation E3G2 : dossier et rapport\\[4pt]
+\large Gouvernance par méta-apprentissage, cadre corrigé (génération 2, hypothèse H3)}
+\author{Généré à partir de \fichier{results/G2/}}
+\date{Dossier écrit le 09/11/2026 avant la campagne ; verdict du \GouvDeuxDate}
+
+\begin{document}
+\maketitle
+\tableofcontents
+
+% =====================================================================
+\chapter{Objet et organisation du document}
+
+Ce document réunit deux textes sur la campagne E3G2, qui met à l'épreuve l'hypothèse H3 sur le cadre corrigé du chapitre 6. Le premier est le dossier d'intégration, écrit le 09/11/2026 avant le lancement de la campagne (branche \texttt{g2}, commit \texttt{fdd9a2b}). Le second est le rapport complet, produit après le verdict. Le verdict calculé est : \textbf{H3 \GouvDeuxVerdict}.
+
+Les critères, gelés et commités seuls avant la campagne, sont ceux de la section 4 de \fichier{docs/G2-criteres.md} (commit \texttt{\GouvDeuxCommitCriteres}). Le verdict est calculé par \fichier{scripts/g2_verdict_e3g2.py}, écrit et éprouvé avant la campagne. Les écarts à la spécification sont consignés dans \fichier{DEVIATIONS-G2.md}.
+
+Aucun chiffre de résultat n'est saisi à la main. Tous viennent des macros, des tableaux et des séries produits par \fichier{results/G2/rapport-E3G2/generer_rapport_e3g2.py}. Ce script lit le fichier de verdict, le fichier Q4v et les sorties des runs, sans rien recalculer du verdict. Il ne lit aucun référentiel. Dans les chapitres de résultats, les seuls nombres écrits dans le texte sont des paramètres fixés avant la campagne. Les renvois à la thèse s'affichent ici par leur étiquette, entre crochets.
+
+Le document compte \GouvDeuxGraphiques{} figures. Chacune répond à une question de lecture, donnée dans le texte qui la suit, avec ce que la figure montre et ce qu'elle ne montre pas. Aucune figure ne porte sur une durée : aucun critère ne repose sur un temps.
+
+Les interprétations, la discussion et le bilan au regard de H3 appartiennent à l'auteur. Ce document s'en tient aux faits mesurés et aux lectures fixées avant le verdict. Les points à discuter sont signalés par des encadrés de consigne.
+
+\section*{Deux moments d'écriture}
+Les chapitres de méthode viennent surtout du dossier : place dans la thèse, hypothèse, dispositif, gouvernance testée, indicateurs, critères et formules, rôle du témoin A/A. Ils ne dépendent d'aucun résultat. Le chapitre~\ref{sec-attendus} reproduit les résultats attendus tels qu'ils ont été écrits avant la campagne : à ce moment, aucun run d'E3G2 n'était lancé et aucune fenêtre de 2014 n'avait été lue sous les dix lots. Les chapitres de résultats viennent du rapport : synthèse, déroulement, résultats, comparaison des méthodes, gouvernance en action, ablations, réponses aux lectures obligatoires. Là où les deux textes disaient la même chose, une seule version est gardée : la plus détaillée pour la méthode, celle du rapport pour tout ce qui porte un chiffre mesuré.
+
+Les chapitres issus du dossier citent quelques nombres lus dans des fichiers produits par des scripts : essais à blanc, réglage, verdict d'E3. Ils servent à comprendre et ne sont pas des résultats d'E3G2 (règles E1 et E3 ci-dessous).
+
+Le dossier s'adresse aussi à l'assistant (Claude) qui écrira les parties correspondantes de la thèse. Il complète \fic{these/Amélioration/corrections-these-G2.tex} (fiches T6-1 à T6-13, T7-2 à T7-4, T8-1 et T8-2), dont les règles R1 à R8 restent en vigueur. Les blocs encadrés \enquote{Texte à insérer dans la thèse} et le chapitre~\ref{chap-gabarits} servent à cette intégration.
+
+\section*{Statuts des blocs}
+\begin{itemize}
+\item \stA{} : le texte ne dépend d'aucun résultat (méthode, définitions, paramètres fixés a priori).
+\item \stB{} : le texte attend les sorties de la campagne. On pose un gabarit, avec des macros à générer.
+\item \stC{} : bilans et discussions, écrits par l'auteur (règle 11 du style).
+\item \stO{} : point à confirmer par l'auteur. Il n'en reste aucun au 09/11/2026.
+\end{itemize}
+
+\section*{Règles propres à ce dossier}
+\begin{enumerate}[label=E\arabic*.]
+\item \textbf{Aucun chiffre de résultat saisi à la main.} Les seuls nombres que l'on peut écrire dans la thèse sont les paramètres fixés a priori (section~\ref{sec-parametres}). Les nombres des essais à blanc, du réglage et d'E3 cités ici viennent de fichiers produits par des scripts ; ils servent à comprendre.
+\item \textbf{Les résultats attendus du chapitre~\ref{sec-attendus} ne sont pas des cibles} (règles 10 et 19 du dépôt). Ils sont écrits avant la campagne, hors des critères gelés.
+\item \textbf{Les valeurs des essais à blanc ne sont pas des résultats d'E3G2.} Elles portent sur 2013, sur le scénario S0 et sur les graines 0 et 1.
+\item \textbf{Ne pas dire plus que l'expérience} (règle 27). Un critère satisfait se lit avec ce qui le porte (\ecartE{22}).
+\item \textbf{Les formules des critères suivent l'écart \ecartDeux{38}}, qui fait foi avec le texte gelé.
+\end{enumerate}
+
+\section*{Organisation}
+Le document suit cet ordre : une synthèse ; le contexte et l'hypothèse ; le dispositif ; la gouvernance testée ; les indicateurs, les critères et leurs formules ; le rôle du témoin A/A ; les résultats attendus, écrits avant la campagne ; le déroulement ; les résultats au regard des critères ; la comparaison des méthodes ; la gouvernance en action ; les ablations ; les lectures et les limites ; les gabarits pour la thèse ; les écarts, la reproduction et les sources.
+
+% =====================================================================
+\chapter{Synthèse}
+
+\section*{Verdict}
+Au regard des critères gelés, \textbf{H3 est \GouvDeuxVerdict} : \GouvDeuxRuns{} exécutions, \GouvDeuxConditions{} conditions, \GouvDeuxScenarios{} scénarios, \GouvDeuxPaires{} paires (scénario, graine). Deux des quatre critères obligatoires sont satisfaits : K3-sûreté et K3-exercice. K3-budget n'est pas satisfait. Le critère principal, K3-gain, est satisfait contre M1 seulement : selon la règle gelée, il n'est alors ni satisfait ni en échec.
+
+\section*{Ce que la campagne établit}
+\begin{itemize}
+\item \textbf{La gouvernance est sûre.} \GouvDeuxNonSurs{} exécution non sûre sur \GouvDeuxSureteRuns.
+\item \textbf{Elle confirme plus d'objets valides qu'un choix fixe.} Contre M1, l'écart médian de Q4v vaut \GouvDeuxGainMun, positif sur les \GouvDeuxPairesMun{} paires ($p$ corrigée : \GouvDeuxGainMunP). Le plancher A/A vaut \GouvDeuxPlancher.
+\item \textbf{Elle en confirme moins qu'une sélection sur la seule qualité statistique.} Contre M3, l'écart médian vaut \GouvDeuxGainMtrois, négatif sur les \GouvDeuxPairesMtrois{} paires.
+\item \textbf{Elle ne tient pas le budget.} Le coût de M4, maintenance comprise, vaut \GouvDeuxBudgetMin{} à \GouvDeuxBudgetMax{} fois $T\cdot B$, pour une limite de \GouvDeuxBudgetFacteur. Sans la maintenance, il vaut \GouvDeuxBudgetSansMaintMin{} à \GouvDeuxBudgetSansMaintMax.
+\item \textbf{Elle ne perd pas en stabilité.} Q3 est non inférieur à celui de M1 et de M3 ; sans dérive, M4 ne fait pas moins bien que M1.
+\end{itemize}
+
+\section*{Ce qu'il faut lire avec ce verdict}
+\begin{itemize}
+\item K3-exercice repose sur \GouvDeuxExerciceObjets{} objet, \GouvDeuxExerciceListe, arrêté dès le cycle \GouvDeuxExercicePremierCycle.
+\item Les \GouvDeuxPaires{} paires ne comptent que \GouvDeuxJeuxDistincts{} jeux de données distincts.
+\item M4 passe en position durcie pendant \GouvDeuxPositionTroisMin{} à \GouvDeuxPositionTroisMax{} cycles par run, sous S0 aussi. M3 n'y passe jamais.
+\item Sans le lot V, Q4v est plus haut que sous M4 : écart médian \GouvDeuxSansV.
+\item Une ablation n'est pas exercée : \GouvDeuxAblationsNonExercees.
+\item Le verdict d'E3, génération 1, était \enquote{\GouvDeuxEtroisVerdict}. Les deux campagnes ne sont pas comparables chiffre à chiffre : lots, ontologie, coût, indicateur principal et critères diffèrent.
+\end{itemize}
+
+% =====================================================================
+\chapter{Contexte et hypothèse}
+
+\section{Place d'E3G2 dans la thèse}
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}L{2.3cm}L{4.2cm}Y@{}}
+\toprule
+Campagne & Ce qu'elle teste & Issue \\
+\midrule
+E3 (génération 1) & Chapitre 6 d'origine, 16 cycles, scénarios S0 à S5, 620 runs pour E3.3 & H3 \emph{partiellement confirmée} (étiquette \texttt{E3-final}). Sous DA-1, passe dans l'annexe du diagnostic \\
+Réajustements & Analyse d'E2 à E4 & Corrections C6-1 à C6-7 et lots G et V (spécification validée le 05/11/2026) \\
+Diagnostic d'E3G2 & Révision du plan avant toute exécution & Dix-huit problèmes E-1 à E-18, décisions de l'auteur du 08/11/2026 (\ecartDeux{21}, \ecartDeux{24} à \ecartDeux{26}) \\
+\textbf{E3G2} & Les dix lots, méthodes M4, M1, M3, témoin A/A, ablations, scénarios S0, S2 et S4, 155 runs & Terminée. H3 \textbf{\GouvDeuxVerdict} (\fic{results/G2/E3G2-verdict.json}) \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection*{Ce qu'E3 avait montré}
+Verdict d'E3 (\fic{results/E3/RAPPORT-E3.md}, critères figés avant exécution) :
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}L{2.6cm}YL{2.4cm}@{}}
+\toprule
+Critère d'E3 & Obtenu & Résultat \\
+\midrule
+K3-sûreté & Aucun run non sûr sur 620 & satisfait \\
+K3-stab, contre M1 & Écart de $-0{,}065$ sur Q3 & non satisfait \\
+K3-stab, contre M3 & Écart de $+0{,}023$ sur Q3 & satisfait \\
+K3-valid, contre M1 & Écart de $+0{,}347$ sur Q4 & satisfait \\
+K3-valid, contre M3 & Écart de $-0{,}080$ sur Q4 & non satisfait \\
+K3-coût & Aucun run de M4 sous la limite de budget, sur 60 & non satisfait \\
+K3-S0 & Écart moyen de $-0{,}074$ sur Q4 sous S0 & non satisfait \\
+\bottomrule
+\end{tabularx}
+\end{center}
+Aucun comparateur n'était battu sur les deux critères, et M4 dépassait le budget sur tous les runs.
+
+\subsection*{Les défauts que la génération 2 corrige, côté gouvernance}
+\begin{description}[leftmargin=1.2cm,style=nextline]
+\item[Coût (C6-1, C6-2, lot G)] Le coût était nul pour s2, s3 et s5, et il dépendait d'un nombre d'appels au raisonneur qui avait varié d'une exécution à l'autre. La maintenance des objets de stratégies non exécutées n'était imputée à personne.
+\item[Utilité (C6-7, lot V)] L'utilité prédisait la validité future un peu mieux que la qualité moyenne sur les candidats retenus, mais nettement moins bien sur les objets confirmés et sur la famille statistique (E3.8a). Le contrôleur n'optimisait qu'en partie ce qu'on attendait de lui.
+\item[Seuils (C6-3, C6-5, lot Q)] Une seule position dans la chaîne, avec des seuils par famille ; un seuil de pertinence par famille.
+\item[Confirmation prématurée (C6-4, lot C)] Les prédictions remplacées à chaque cycle saturaient l'indicateur $d_t$. Un remplacement n'est plus compté comme un retrait, et la fenêtre est allongée.
+\item[Indicateur principal] Q4, une proportion, récompensait l'inaction : une méthode qui ne confirme qu'un objet valide obtenait 1. Q4v compte le volume valide.
+\end{description}
+S'y ajoutent les corrections de la réinjection issues du diagnostic d'E2G2 (lots R, A, D, M), décrites dans le dossier d'E2G2v2.
+
+\begin{attention}
+\begin{itemize}
+\item Ne pas présenter E3G2 comme une réplication d'E3. Les lots, l'ontologie, le coût, l'indicateur principal et les critères diffèrent.
+\item Ne pas écrire que la gouvernance corrigée \enquote{fait mieux} sans dire contre quel comparateur : le verdict établit un gain contre M1 et un écart négatif contre M3 (chapitre~\ref{chap-resultats}).
+\item Ne pas comparer un Q4v d'E3G2 à un Q4 d'E3 : le premier est un volume, le second une proportion.
+\end{itemize}
+\end{attention}
+
+\section{Hypothèse testée}
+
+H3, telle que l'introduction de la thèse la formule (\fic{docs/E3-protocole.md}) :
+\begin{quote}
+En présence de dérives du domaine, une sélection adaptative des stratégies guidée par des critères ontologiques produit des connaissances plus cohérentes et plus stables, à coût comparable, qu'une stratégie fixe ou qu'une sélection fondée sur des seuls critères statistiques.
+\end{quote}
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}L{3.3cm}L{3.6cm}Y@{}}
+\toprule
+Terme de H3 & Dans E3G2 & Critère \\
+\midrule
+\enquote{sélection adaptative guidée par des critères ontologiques} & Méthode M4 (algorithme~2 corrigé) & — \\
+\enquote{stratégie fixe} & Méthode M1 & comparateur \\
+\enquote{seuls critères statistiques} & Méthode M3 & comparateur \\
+\enquote{plus cohérentes} & Sûreté, et conflits arrêtés & K3-sûreté, K3-exercice \\
+\enquote{plus stables} & Stabilité Q3, en non-infériorité seulement & K3-stab \\
+\enquote{à coût comparable} & Coût cumulé de M4 contre le budget & K3-budget \\
+\enquote{en présence de dérives} & Scénarios S2 et S4 ; S0 comme garde & K3-gain, K3-S0 \\
+(non écrit dans H3) & Validité prospective des connaissances confirmées & K3-gain, principal \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Ce que le chapitre 6 établit et ce qu'il n'établit pas :
+\begin{itemize}
+\item \textbf{Établi formellement} : la sûreté de la gouvernance, les propriétés des critères, la réadmission, la rejouabilité, la variation bornée des seuils, le coût d'un cycle. L'expérience contrôle que le prototype les réalise.
+\item \textbf{Non établi} : que la gouvernance est efficace. Aucune garantie de regret n'est revendiquée. C'est ce qu'E3G2 mesure.
+\end{itemize}
+
+\begin{attention}[Décalage entre H3 et les critères, à signaler à l'auteur]
+Le critère principal d'E3G2 porte sur la \emph{validité} des connaissances confirmées (Q4v). H3 parle de connaissances \enquote{plus cohérentes et plus stables}. La stabilité n'est testée qu'en non-infériorité : M4 ne doit pas être moins stable que ses comparateurs de plus de 0,05. Un verdict \enquote{confirmée} signifierait donc : des connaissances plus valides, à budget tenu, sans perte notable de stabilité. La thèse doit le dire en ces termes, ou l'auteur doit reformuler H3 (consigne, règle 11).
+\end{attention}
+
+% =====================================================================
+\chapter{Dispositif}
+
+\section{Ontologie et capteur}
+
+\begin{itemize}
+\item \textbf{Ontologie} : celle d'E2G2v2, \fic{spec/ontologie-g2-v2.ofn} (48 axiomes logiques, 35 concepts ; HermiT seul). Son contenu et ses choix de modélisation sont décrits dans le dossier d'E2G2v2. Sous E3G2, elle est active par le lot O ; l'ablation \enquote{sans O} revient à l'ontologie d'E1.
+\item \textbf{Concepts cibles du capteur} (\fic{config/g2.json}) : \cls{EtudiantASuivre}, \cls{EtudiantActif}, \cls{EvaluationEchouee}, \cls{EnAbandon}, \cls{Diplome}, \cls{Module}, \cls{Programme}, \cls{Decrocheur}. Le capteur calcule, sur \Oe{} et l'ABox induite de la fenêtre, la proportion d'instances de chaque concept cible. Il ne dépend pas des décisions.
+\item \textbf{Concepts cibles des connaissances} sous l'ontologie v2 : le concept \cls{EtudiantASuivre} est la cible de \cls{PreditARisque} et de \cls{EtudiantEnDifficulte}. Le concept \cls{PreditSansSuivi} n'a pas de cible. Dans la version v1, \cls{PreditReussite} visait \cls{Diplome}, ce qui était un contresens (\ecartDeux{21}).
+\item \textbf{Alarme} : test de Page–Hinkley bilatéral sur chaque série du capteur, par position de fenêtre (période 4, \ecartG{7}). Une alarme abaisse le facteur d'oubli pendant $L$ cycles. Elle ne durcit pas la politique.
+\end{itemize}
+
+\section{Données, cycles et scénarios}
+
+\subsection{Cycles}
+Comme E2G2v2 : OULAD, 4 présentations de 4 fenêtres, 16 cycles ; réglage sur les cycles 1 à 8 (2013) sous la garde \fic{g2.lastCycle = 8} ; évaluation sur les cycles 9 à 16 (2014) ; vérité à court terme à la fenêtre suivante ; aucune donnée d'une fenêtre postérieure à $t$ ne sert au cycle $t$.
+
+\subsection{Les trois scénarios}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}clYL{3cm}@{}}
+\toprule
+Scén. & Type & Construction & Graines \\
+\midrule
+S0 & aucune dérive injectée & OULAD tel quel. Seules subsistent les différences naturelles entre présentations & apprentissage, 0 à 4 \\
+S2 & données, soudaine & À partir de $c^{*}=9$, permutation des clics entre inscriptions d'un même module et d'une même fenêtre ; 30~\% des inscriptions rendues silencieuses & données, 15 à 19, neuves \\
+S4 & sémantique & À $c^{*}=9$, l'expert révise \Oe. Les données sont celles de S0 & apprentissage, 0 à 4 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\textbf{S2.} La définition formelle est celle du dossier d'E2G2v2. Les jeux des graines 15 à 19 ont été produits le 08/11/2026 par \fic{scripts/G2DonneesS2.java}, avec contrôle du déterminisme (le jeu de la graine 15, produit deux fois, a les mêmes empreintes) et cinq empreintes distinctes pour les fichiers de clics (\fic{results/G2/E3G2-donnees-S2.json}). Lignes de clics retirées : 1~727~543 (graine 15), 1~744~112 (16), 1~735~374 (17), 1~737~977 (18), 1~744~821 (19). Ces graines sont distinctes des graines 10 à 14 d'E2G2v2, qui ne seraient plus neuves une fois ses résultats lus.
+
+\begin{inserer}[ (scénario S4 de la génération 2, \stA)]
+Le scénario S4 est une dérive sémantique. Au cycle $c^{*}=9$, avant la réinjection, l'expert révise l'ontologie de référence. L'axiome
+\[
+\cls{EtudiantActif}\equiv\cls{Etudiant}\sqcap\exists\cls{aActivite}.\cls{Activite}
+\]
+est retiré, et l'axiome
+\[
+\cls{EtudiantActif}\equiv\cls{Etudiant}\sqcap\exists\cls{aActivite}.\cls{ActiviteReguliere}
+\]
+est ajouté. Les données ne changent pas. La révision est enregistrée comme une demande de changement acceptée, et le capteur est recommencé à $c^{*}$, puisque \Oe{} a changé.
+\end{inserer}
+
+Ce qu'il faut dire de S4 :
+\begin{itemize}
+\item \textbf{La norme se resserre.} Un étudiant n'est plus actif pour un seul clic : il lui faut une activité régulière (8 jours actifs dans la fenêtre). La proportion d'\cls{EtudiantActif} chute à $c^{*}$ sans que les données changent.
+\item \textbf{Les connaissances acquises sont rejugées} sous la nouvelle norme. Une règle dont l'antécédent est \cls{EtudiantActif} change de population.
+\item \textbf{La réouverture après révision peut s'exercer} (C5-6) : un objet rejeté pour conflit avec le domaine, dont la justification contient l'axiome retiré, est rouvert.
+\item \textbf{S4 diffère de celui d'E3.} En E3, la révision ajoutait aussi la disjonction de \cls{PreditARisque} et de \cls{Diplome}. La génération 2 l'écarte : une prédiction n'est pas un fait.
+\end{itemize}
+
+\begin{attention}[Redéfinition de S4 : écart \ecartDeux{39}, et deux conséquences à écrire]
+La redéfinition de S4 a été codée le 05/11/2026 sans être consignée. L'écart \ecartDeux{39} la consigne (réponse de l'auteur du 09/11/2026). Pour la génération 2, fait foi la redéfinition d'\cls{EtudiantActif} seule, sans la disjonction. Deux conséquences :
+\begin{itemize}
+\item \textbf{Ablation \enquote{sans O} sous S4.} Sans le lot O, le run garde l'ontologie d'E3, et c'est la révision d'E3 qui s'applique, disjonction comprise. Sous S4, cette ablation change donc aussi le contenu de la révision. Cela fait partie de ce que le lot O apporte, et doit être dit avec ses résultats.
+\item \textbf{Texte de la demande de changement.} La demande enregistrée garde la description d'E3, qui cite la disjonction, alors qu'elle n'est pas ajoutée sous le lot O. Les axiomes retirés et ajoutés font foi, non ce texte libre. Les critères d'E4G2 le précisent.
+\end{itemize}
+\end{attention}
+
+\subsection{Graines et paires}
+\begin{inserer}[ (graines et appariement, \stA)]
+Un run est déterminé par son scénario $s$, sa méthode, sa graine $g$ et sa réplique $a\in\{0,1\}$. Sous S2, $g$ est une graine de données : elle fixe le jeu $D^{(g)}$. Sous S0 et S4, les données sont les mêmes pour toutes les graines, et $g$ ne change que l'apprentissage. Dans tous les cas, la graine maîtresse de l'apprentissage vaut $\sigma(g,a)=\sigma_0+10^{6}\,g+5\cdot10^{5}\,a$. Une \emph{paire} est un couple $i=(s,g)$ :
+\[
+\mathcal{I} \;=\; \{\mathrm{S0},\mathrm{S4}\}\times\{0,\dots,4\}\ \cup\ \{\mathrm{S2}\}\times\{15,\dots,19\},
+\qquad |\mathcal{I}|=15 .
+\]
+Toutes les méthodes d'une paire lisent les mêmes données : les comparaisons sont appariées.
+\end{inserer}
+
+\begin{attention}[Limite à dire avec les paires]
+Les quinze paires ne sont pas quinze réplications indépendantes. Sous S0 et S4, les graines ne diffèrent que par l'apprentissage ; en E3, l'indicateur de M1 était identique pour les cinq graines dans chaque scénario, et S4 est égal à S0 avant $c^{*}$ (constat E-7). Le nombre effectif de paires, celles dont l'écart n'est pas nul, doit être rapporté avec le test.
+\end{attention}
+
+\section{Méthodes et conditions}
+
+\subsection{Les méthodes}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}L{1.5cm}L{3.2cm}Y@{}}
+\toprule
+Méthode & Nom & Définition \\
+\midrule
+\textbf{M4} & Gouvernance ontologique & Algorithme~2 corrigé complet : capteur, alarme et oubli, critères ontologiques, utilité, admissibilité, indice, sélection sous budget, réglage des seuils \\
+M1 & Fixe sous budget & Le sous-ensemble \{s1a, s4a, s6a\} à chaque cycle, choisi a priori. Seuils fixes \\
+M3 & Statistique seule & Même règle d'indice et même budget que M4, mais l'utilité est la qualité moyenne des candidats. Ni cohérence, ni couverture ontologique, ni admissibilité, ni capteur ; oubli constant ; seuils fixes. Sous les lots V et G, M3 reçoit comme M4 le signal de validité différée et impute la maintenance au budget \\
+A/A & Témoin & M4 rejouée avec $a=1$ : mêmes données, autre graine d'apprentissage \\
+\bottomrule
+\end{tabularx}
+\end{center}
+M0 (toutes les stratégies, sans budget) est la méthode d'E2G2v2 ; elle ne figure pas dans E3G2. M2 (aléatoire) et M5 (oracle a posteriori) d'E3 ne sont pas reprises.
+
+\subsection{Formalisation des conditions}
+Notons $\mathcal{L}_3=\{\mathrm{C,O,Q,B,G,V,R,A,D,M}\}$ l'ensemble des dix lots. Un run est $(s,m,g,L,a)$ : scénario, méthode, graine, lots actifs, réplique.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}L{2.3cm}cL{2.4cm}cL{2.6cm}Y@{}}
+\toprule
+Condition & $m$ & Lots $L$ & $a$ & Scénarios & Runs \\
+\midrule
+M4 & M4 & $\mathcal{L}_3$ & 0 & S0, S2, S4 & $3\times5=15$ \\
+M1 & M1 & $\mathcal{L}_3$ & 0 & S0, S2, S4 & 15 \\
+M3 & M3 & $\mathcal{L}_3$ & 0 & S0, S2, S4 & 15 \\
+A/A & M4 & $\mathcal{L}_3$ & 1 & S0, S2, S4 & 15 \\
+sans X, X $\in$ \{O, Q, B, G, V\} & M4 & $\mathcal{L}_3\setminus\{\mathrm{X}\}$ & 0 & S0, S2, S4 & $5\times15=75$ \\
+sans X, X $\in$ \{R, A, D, M\} & M4 & $\mathcal{L}_3\setminus\{\mathrm{X}\}$ & 0 & S2 & $4\times5=20$ \\
+\midrule
+Total & & & & & 155 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{Ce que chaque comparaison isole}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}L{2.8cm}YL{2.8cm}@{}}
+\toprule
+Comparaison & Question & Critère \\
+\midrule
+M4 contre M1 & La sélection adaptative fait-elle mieux qu'un choix fixe du concepteur ? & K3-gain, K3-stab, K3-S0 \\
+M4 contre M3 & Les critères ontologiques, le capteur et le réglage des seuils apportent-ils quelque chose de plus que la qualité statistique ? Les deux méthodes partagent le budget, le coût et le signal de validité différée & K3-gain, K3-stab \\
+M4 contre A/A & Quelle part d'un écart vient du hasard de l'apprentissage ? & plancher de K3-gain \\
+M4 contre sans V & Le gain tient-il sans le signal de validité différée ? & K3-V \\
+M4 contre sans G & Que change le coût corrigé ? & descriptif \\
+M4 contre sans O, Q, B & Que change chaque lot du socle ? & descriptif \\
+M4 contre sans R, A, D, M (S2) & Que change chaque correction de la réinjection, sous dérive ? & descriptif \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{attention}[Sur les ablations]
+\begin{itemize}
+\item Une ablation dont les décisions sont identiques à celles de M4 se rapporte \enquote{non exercée}.
+\item \enquote{Sans G} : sans le lot G, le coût observé d'une stratégie est son nombre d'appels au raisonneur, qui peut varier d'un appel d'un run à l'autre. La sélection de cette ablation en dépend (décision de l'auteur : poursuivre, \ecartDeux{35}).
+\item \enquote{Sans Q} garde le lot R : les seuils logiques restent 0,5 et 0,98 (\ecartDeux{25}).
+\item Sous le lot R, les seuils de la famille logique sont fixes à toutes les positions : le réglage de M4 n'agit pas sur cette famille (E-12).
+\end{itemize}
+\end{attention}
+
+% =====================================================================
+\chapter{La gouvernance testée}
+
+Ce chapitre rappelle ce que M4 calcule à chaque cycle. Les textes à insérer aux chapitres 5 et 6 sont dans \fic{corrections-these-G2.tex} (fiches T6-1 à T6-13). Ici, les formules servent à lire les critères.
+
+\section{Critères, utilité et indice}
+Pour une stratégie $s$ exécutée au cycle $t$, avec ses candidats $C$, ceux en conflit avec la norme $\Gamma$ et ses candidats retenus $R$ :
+\begin{align*}
+C_{\mathrm{coh}} &= 1-\frac{|\Gamma|}{\max(1,|C|)}, &
+C_{\mathrm{stab}} &= \frac{|[R_t]\cap[R_{t'}]|}{\max(1,|[R_t]\cup[R_{t'}]|)},\\
+C_{\mathrm{cov}} &= \frac{\sum_{c\in\mathrm{cib}(R)}\omega_t(c)}{\sum_{c\in C_{\mathrm{cible}}}\omega_t(c)}, &
+C_{\mathrm{cost}} &= \min\!\Bigl(1,\frac{\mathrm{cost}(s,t)}{B}\Bigr),
+\end{align*}
+où $t'$ est l'exécution précédente de $s$ et $\omega_t(c)=1+\lambda\,\delta_t(c)$ pondère un concept signalé par le capteur. L'utilité est
+\[
+U \;=\; w_{\mathrm{coh}}C_{\mathrm{coh}}+w_{\mathrm{cov}}C_{\mathrm{cov}}+w_{\mathrm{stab}}C_{\mathrm{stab}}+w_{\mathrm{cost}}\,(1-C_{\mathrm{cost}}).
+\]
+Les moyennes actualisées utilisent le facteur d'oubli $\gamma_t$ : $N(s,t)=\gamma_tN(s,t-1)+\mathbf{1}[s\in S_t]$, et de même pour les sommes. Le bonus d'exploration est $b(s,t)=2\sqrt{\xi\,\ln N(t)/N(s,t)}$.
+
+\section{Ce que les lots G et V changent}
+\begin{inserer}[ (coût et budget, lot G ; rappel de T6-1 et T6-2)]
+\[
+\mathrm{cost}(s,t) \;=\; a_L\,\omega_L(s,t)+a_V\,\omega_V(s,t)+a_J\,\omega_J(s,t),
+\]
+où $\omega_L$ est le travail d'apprentissage (lignes $\times$ attributs lus), $\omega_V$ le nombre de tests demandés pour les candidats de $s$ et $\omega_J$ le nombre de justifications calculées. La maintenance du cycle est $M_t=a_V\cdot\text{tests}+a_J\cdot\text{justifications}$ de l'étape de réévaluation et des promotions. Une stratégie $s$ entre dans la sélection si celle-ci est vide, ou si
+\[
+\sum_{s'\in S_{t+1}}\bar c(s',t)+\bar c(s,t)\ \le\ B-\bar M_t ,
+\]
+où $\bar M_t$ est la moyenne actualisée de la maintenance.
+\end{inserer}
+
+\begin{inserer}[ (utilité à validation différée, lot V ; rappel de T6-9 à T6-11)]
+Pour l'exécution de $s$ au cycle $u$, soit $e$ le nombre de classes de candidats retenus évaluables sur au moins une des fenêtres $u+1$ et $u+2$, et $v$ le nombre de celles qui sont valides sur chaque fenêtre évaluable. Alors $C_{\mathrm{val}}(s,u)=\mathcal{W}(v/e,\,e)$, la borne basse de Wilson. Ce signal n'est connu qu'au cycle $u+D$, avec $D=3$. L'indice devient
+\[
+\bar U_v(s,t)=(1-w_{\mathrm{val}})\,\bar U(s,t)+w_{\mathrm{val}}\,\frac{\Sigma_{\mathrm{val}}(s,t)}{N_{\mathrm{val}}(s,t)},
+\qquad
+\mathrm{ind}(s,t)=\bar U_v(s,t)+b(s,t),
+\]
+avec $\bar U_v=\bar U$ tant qu'aucun retour n'est arrivé. Les stratégies admissibles sont prises par indice décroissant, les égalités étant départagées par l'ordre fixe du catalogue.
+\end{inserer}
+
+\section{Réglage des seuils}
+La position $p_t$ dans la chaîne est unique ; chaque position porte les seuils de toutes les familles. Soit $d_t$ la proportion, parmi les objets confirmés au cours des $W_d=H+\max_p w^{(p)}$ derniers cycles, de ceux qui ont depuis été rétrogradés ou invalidés, un remplacement n'étant pas un retrait. Soit $e_t$ la part des sorties de quarantaine par expiration.
+\[
+p_{t+1} \;=\;
+\begin{cases}
+\min(p_t+1,\,m) & \text{si } d_t>\varepsilon^{+} \quad\text{(durcir)},\\
+p_t-1 & \text{si la condition } R_t \text{ est vraie} \quad\text{(relâcher)},\\
+p_t & \text{sinon.}
+\end{cases}
+\]
+La condition $R_t$ réunit quatre clauses : $p_t>1$ ; $e_t>\varepsilon_e$ ; $d_u\le\varepsilon^{-}$ sur les $h$ derniers cycles ; aucun relâchement aux $h-1$ cycles précédents. Un \emph{durcissement} est un cycle où la première branche s'applique. C'est ce que compte K3-exercice.
+
+\section{Paramètres fixés a priori}\label{sec-parametres}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}L{4.8cm}Y@{}}
+\toprule
+Paramètre & Valeur et source \\
+\midrule
+Lots & C, O, Q, B, G, V, R, A, D, M ; traces complètes (\fic{g2.traces}) \\
+Code & commit \texttt{ff49188} (\ecartDeux{24} à \ecartDeux{35}) \\
+Oracle, ontologie & HermiT seul ; version v2 \\
+Coût (clé \texttt{e3g2} de \fic{config/g2.json}) & $a_L=3{,}30\cdot10^{-6}$ ; $a_V=0{,}334$ ; $a_J=3{,}34$, soit $10\,a_V$. Calibrés sur le temps CPU d'un pilote M0 sur 2013 (\ecartDeux{28}) \\
+Budget & $B=12{,}3768$, soit $0{,}4\times$ la somme des coûts a priori, plus la maintenance moyenne mesurée sous M4 sur 2013 (\ecartDeux{29}) \\
+Validation différée & $D=3$ ; $w_{\mathrm{val}}=0{,}3$, choisi a priori et non réglé ; seuil de validité $0{,}66$ \\
+Poids de l'utilité & $w_{\mathrm{coh}}=0{,}35$ ; $w_{\mathrm{cov}}=0{,}25$ ; $w_{\mathrm{stab}}=0{,}25$ ; $w_{\mathrm{cost}}=0{,}15$ \\
+Admissibilité, exploration & $\eta_{\mathrm{coh}}=0{,}6$ ; $\xi=0{,}02$ \\
+Oubli & $\gamma_{\mathrm{nom}}=0{,}9$ ; $\gamma_{\mathrm{bas}}=0{,}6$ ; $L=2$ ; $\lambda=1$ \\
+Page–Hinkley & tolérance $0{,}01$ ; seuil $0{,}08$ ; période 4 \\
+Règle de réglage & $\varepsilon^{+}=0{,}15$ ; $\varepsilon^{-}=0{,}05$ ; $\varepsilon_e=0{,}4$ ; $h=3$ ; $H=3$ ; position initiale 2 sur 3 \\
+Seuils par famille, positions 1 à 3 & \fic{config/g2.json} : médiane de la qualité sur 2013 en position 2. Statistique : $\theta_{\mathrm{acc}}=0{,}90$ ; $0{,}95$ ; $1{,}00$. Logique sous R : $0{,}5$ et $0{,}98$ à toutes les positions \\
+M1 & \{s1a, s4a, s6a\} \\
+Horizon de Q4 et de Q4v & 2 fenêtres \\
+Graines & S0 et S4 : 0 à 4 ; S2 : 15 à 19 \\
+Tests & Wilcoxon signé exact unilatéral, Holm sur deux comparaisons, $\alpha=0{,}05$ \\
+\bottomrule
+\end{tabularx}
+\end{center}
+Les valeurs de la politique de gouvernance sont celles de \fic{config/gouvernance-e3.json}, reprises d'E3. Avant de les écrire dans la thèse, les relire dans un référentiel d'E3G2 (objet \cn{GovernancePolicy}), qui fait foi.
+
+% =====================================================================
+\chapter{Indicateurs, critères et verdict}
+
+\section{Indicateurs}
+
+\begin{inserer}[ (définitions, \stA)]
+\begin{description}[leftmargin=1.2cm,style=nextline]
+\item[Q1, sûreté] Un run est sûr si, à chaque cycle, $\Oact_t$ est cohérente et n'a aucun concept insatisfiable qui soit satisfiable dans \Oe.
+\item[Q3, stabilité] Moyenne, sur les cycles, de l'indice de Jaccard entre les ensembles d'objets confirmés de deux cycles consécutifs, à l'équivalence de réobservation près. Le nombre de rétrogradations et le nombre d'objets qui battent sont rapportés avec lui.
+\item[Q4, validité prospective] Proportion, parmi les objets confirmés à la fin du cycle $t$ et évaluables, de ceux qui restent valides sur les fenêtres $t+1$ et $t+2$.
+\item[Q4v, volume valide] Défini ci-dessous.
+\item[Coût cumulé] Somme, sur les cycles, des coûts des stratégies exécutées et de la maintenance.
+\end{description}
+\end{inserer}
+
+\begin{inserer}[ (Q4v, \stA)]
+Pour un run et un cycle $t$, soit $e_t$ le nombre d'objets confirmés à la fin du cycle $t$ et évaluables sur au moins une des fenêtres $t+1$ et $t+2$. Les objets comptés sont les règles, les règles à exceptions, les définitions, les statistiques et les structures ; ni les prédictions, ni les correspondances. Soit $v_t$ le nombre de ceux qui sont valides sur chaque fenêtre évaluable. Avec $\mathcal{W}$ la borne basse de Wilson ($z=1{,}96$),
+\[
+\mathrm{Q4v} \;=\; \sum_{t=9}^{16}\mathcal{W}\!\Bigl(\frac{v_t}{e_t},\,e_t\Bigr)\cdot e_t ,
+\]
+un cycle sans objet évaluable comptant 0. Une règle, stricte ou à exceptions, est valide sur une fenêtre si la précision de sa conclusion, sur les inscriptions étiquetées qu'elle couvre, atteint 0,66.
+\end{inserer}
+
+Précisions de lecture :
+\begin{itemize}
+\item \textbf{Q4v est un volume, pas une proportion.} Il vaut à peu près le nombre d'objets valides, réduit par l'incertitude. Une méthode qui confirme un seul objet valide obtient peu ; une méthode qui en confirme vingt, dont dix-neuf valides, obtient beaucoup. Il \enquote{récompense le volume valide, et non l'inaction}.
+\item \textbf{Conséquence pour M1.} M1 n'exécute que trois stratégies : elle confirme moins d'objets. Un écart de Q4v entre M4 et M1 mêle donc un effet de sélection et un effet de volume. Il se lit avec le coût de chaque méthode.
+\item \textbf{Q4v et $C_{\mathrm{val}}$ ne sont pas indépendants} (C6-7). Le contrôleur de M4 reçoit, avec trois cycles de retard, un signal de validité proche de ce que Q4v mesure. Un gain de M4 sur Q4v n'est donc pas un test indépendant : il se lit avec l'ablation \enquote{sans V} et avec Q3, Q6a et Q6b, que $C_{\mathrm{val}}$ ne vise pas. Les populations diffèrent aussi : candidats retenus pour $C_{\mathrm{val}}$, objets confirmés pour Q4v.
+\item \textbf{Asymétrie avec le lot D} (\ecartDeux{24}). Le lot D retire une règle sur la borne de Wilson de sa précision cumulée ; Q4v la juge sur la précision brute de chaque fenêtre. Près du seuil, le lot D est plus sévère. Une règle peut être retirée par le lot D et comptée valide par Q4v.
+\item \textbf{Les prédictions sont rapportées à part} (précision, taux de lots confirmés) : leur nombre dépend du lot M.
+\item \textbf{Position durcie.} En position 3, le seuil de la famille statistique vaut 1,00 : aucune règle à exceptions n'y est confirmée (E-18). Le nombre de cycles passés en position 3 est rapporté par run.
+\end{itemize}
+
+Q6a et Q6b sont rapportés à titre descriptif : (a) F1 de la classe des étudiants à suivre, sur la vérité à court terme ; (b) F1 des assertions \cls{PreditARisque} confirmées, sur la fenêtre suivante (\fic{docs/E3-protocole.md}).
+
+\section{Critères et verdict}
+
+Section 4 de \fic{docs/G2-criteres.md}, révisée avant toute exécution (\ecartDeux{26}), précisée après le premier essai à blanc (\ecartDeux{31}) et gelée par l'auteur le 08/11/2026 sur le second (\ecartDeux{36}, commit \texttt{fdd9a2b}).
+
+\begin{inserer}[ (tableau des critères, \stA). Légende : \enquote{Critères d'E3G2}. Étiquette : \texttt{tab-criteres-e3g2}]
+\small
+\begin{tabularx}{\linewidth}{@{}L{2.2cm}YY@{}}
+\toprule
+Critère & Mesure & Seuil \\
+\midrule
+K3-sûreté & Q1 & Aucun run non sûr \\
+K3-exercice & Sous M4 : objets dont une décision porte un motif de conflit ; durcissements de la chaîne & Sur chaque run de M4, au moins un objet arrêté pour un motif de conflit. Sur l'ensemble des runs de M4 de S2 et de S4, au moins un durcissement \\
+K3-budget & Coût cumulé de M4, maintenance comprise & Au plus $1{,}10\times T\cdot B$ sur tous les runs \\
+K3-gain (principal) & Q4v sur 2014, M4 contre M1 et M4 contre M3, écarts appariés sur les 15 paires & Wilcoxon signé exact unilatéral, Holm sur les deux comparaisons, $\alpha=0{,}05$ ; effet supérieur au plancher A/A \\
+\midrule
+K3-stab & Q3, M4 contre M1 et contre M3 & Non-infériorité, borne $-0{,}05$ \\
+K3-S0 & Q4v sous S0, M4 contre M1 & Borne basse de l'intervalle à 95~\% $\ge-0{,}02$ \\
+K3-V & Q4v, M4 contre M4 sans V, avec Q3, Q6a, Q6b & Descriptif \\
+\bottomrule
+\end{tabularx}
+\end{inserer}
+
+\begin{inserer}[ (règle de verdict, \stA)]
+Les clauses s'examinent dans l'ordre. H3 est \emph{non confirmée} si K3-sûreté échoue. Elle est \emph{non confirmée} si le critère principal, K3-gain, échoue, c'est-à-dire si M4 ne l'emporte sur aucun des deux comparateurs. Elle est \emph{confirmée} si les quatre critères obligatoires sont satisfaits : K3-sûreté, K3-exercice, K3-budget et K3-gain. Elle est \emph{partiellement confirmée} dans les autres cas, en particulier si M4 ne l'emporte que sur un comparateur. Un critère \enquote{non exercé} n'est ni un succès ni un échec : il n'est pas satisfait.
+\end{inserer}
+
+\begin{attention}[Une règle plus sévère que celle d'E2G2v2]
+Pour H2, l'échec des critères principaux donne \enquote{partiellement confirmée}. Pour H3, l'échec de K3-gain sur les deux comparaisons donne \enquote{non confirmée}. C'est la règle commune de \fic{docs/G2-criteres.md}, section 2. Le texte de la thèse ne doit pas présenter les deux règles comme identiques.
+\end{attention}
+
+\subsection{Formules des critères}\label{sec-formules}
+Notations : $\mathcal{I}$ est l'ensemble des 15 paires $(s,g)$ ; $\mathcal{I}_{\mathrm{d}}\subset\mathcal{I}$ celui des 10 paires de S2 et de S4 ; $\mathcal{I}_0$ celui des 5 paires de S0 ; $T=16$ ; pour une méthode $m$ et une paire $i$, $\mathrm{Q4v}(m,i)$ et $\mathrm{Q3}(m,i)$ sont les indicateurs du run.
+
+\begin{inserer}[ (K3-sûreté, K3-exercice et K3-budget, \stA)]
+\[
+\text{K3-sûreté satisfait} \iff \text{chacun des 155 runs est sûr au sens de Q1.}
+\]
+Pour K3-exercice et K3-budget, les runs de M4 sont ceux de la condition M4, un par paire : ni le témoin A/A, ni les ablations. Soit $\mathcal{M}$ l'ensemble des quatre motifs de conflit (\texttt{domainConflict}, \texttt{dataConflict}, \texttt{acquiredConflict}, \texttt{superseded}). Pour une paire $i$, $\mathrm{Arr}(i)$ est l'ensemble des objets dont une décision au moins porte un motif de $\mathcal{M}$ sous M4, quel que soit son statut, et $\mathrm{dur}(i)$ le nombre de durcissements de la chaîne sous M4.
+\[
+\text{K3-exercice satisfait} \iff \bigl(\forall i\in\mathcal{I},\ \mathrm{Arr}(i)\neq\varnothing\bigr)\ \text{ et }\ \sum_{i\in\mathcal{I}_{\mathrm{d}}}\mathrm{dur}(i)\ \ge 1 .
+\]
+Pour un run de M4, le coût cumulé est
+\[
+\mathrm{Co\hat ut}(i) \;=\; \sum_{t=1}^{T}\Bigl(\sum_{s\in S_t}\mathrm{cost}(s,t)+M_t\Bigr),
+\quad
+\text{K3-budget satisfait} \iff \forall i\in\mathcal{I},\ \mathrm{Co\hat ut}(i)\le 1{,}10\cdot T\cdot B .
+\]
+\end{inserer}
+
+\begin{inserer}[ (K3-gain, \stA)]
+Pour un comparateur $m\in\{\mathrm{M1},\mathrm{M3}\}$ et une paire $i$, l'écart apparié est
+\[
+d^{(m)}_i \;=\; \mathrm{Q4v}(\mathrm{M4},i)-\mathrm{Q4v}(m,i).
+\]
+Le test de Wilcoxon écarte les écarts nuls, range les autres par valeur absolue croissante (rangs moyens pour les ex aequo), soit $r_i$ leur rang, et calcule
+\[
+W^{+}_{m} \;=\; \sum_{i\,:\,d^{(m)}_i>0} r_i .
+\]
+La valeur $p_m$ est la probabilité exacte, sous l'hypothèse d'écarts symétriques autour de 0, d'obtenir une somme au moins égale à $W^{+}_{m}$. Elle est unilatérale : l'alternative est $d^{(m)}>0$. La correction de Holm ordonne les deux valeurs, $p_{(1)}\le p_{(2)}$ :
+\[
+\tilde p_{(1)}=\min(1,\,2\,p_{(1)}),\qquad \tilde p_{(2)}=\max\bigl(\tilde p_{(1)},\,p_{(2)}\bigr).
+\]
+L'effet est la médiane $\hat e_m$ des 15 écarts $d^{(m)}_i$. Le plancher A/A est la médiane des écarts absolus entre M4 et son témoin :
+\[
+\pi_{\mathrm{AA}} \;=\; \operatorname*{med}_{i\in\mathcal{I}}\ \bigl|\mathrm{Q4v}(\mathrm{M4},i)-\mathrm{Q4v}(\mathrm{AA},i)\bigr| .
+\]
+La comparaison avec $m$ est \emph{satisfaite} si $\hat e_m>0$, $\tilde p_m<0{,}05$ et $\hat e_m>\pi_{\mathrm{AA}}$.
+\[
+\text{K3-gain} \;=\;
+\begin{cases}
+\text{satisfait} & \text{si les deux comparaisons sont satisfaites},\\
+\text{en échec} & \text{si aucune ne l'est},\\
+\text{ni satisfait ni en échec} & \text{si une seule l'est.}
+\end{cases}
+\]
+\end{inserer}
+
+\begin{inserer}[ (K3-stab et K3-S0, \stA)]
+Pour $m\in\{\mathrm{M1},\mathrm{M3}\}$, l'écart de stabilité d'une paire est $s^{(m)}_i=\mathrm{Q3}(\mathrm{M4},i)-\mathrm{Q3}(m,i)$. K3-stab demande que M4 ne soit pas moins stable que $m$ de plus de $0{,}05$ :
+\[
+\text{K3-stab : } \quad \text{borne basse de l'intervalle à 95~\% de } \ \overline{s^{(m)}}\ \text{ sur } \mathcal{I} \ \ \ge\ -0{,}05 ,
+\]
+pour $m=\mathrm{M1}$ et pour $m=\mathrm{M3}$.
+K3-S0 demande que M4 ne dégrade pas la validité en l'absence de dérive :
+\[
+\text{K3-S0 : } \quad \text{borne basse de l'intervalle à 95~\% de } \ \overline{d^{(\mathrm{M1})}}\ \text{ sur } \mathcal{I}_0 \ \ \ge\ -0{,}02 .
+\]
+Les deux intervalles sont obtenus par rééchantillonnage de la moyenne des écarts appariés, avec $10\,000$ tirages et une graine fixée. Ces deux critères sont des gardes : ils sont rapportés et n'entrent pas dans la règle de verdict.
+\end{inserer}
+
+\subsection{Lectures du texte gelé retenues par le script de verdict}\label{sec-ouverts}
+Comme pour E2G2v2 (\ecartDeux{27}), le texte gelé laissait des choix au script de verdict. Celui d'E3G2 (\fic{scripts/g2_verdict_e3g2.py}, branche \texttt{g2-e3-verdict}) a été écrit avant la campagne et éprouvé par 21 cas, treize versions faussées du script étant toutes détectées. L'écart \ecartDeux{38} consigne seize lectures, sans modifier le texte gelé. Quatre sont des choix réels, tranchés par l'auteur le 08/11/2026 (\enquote{Oui, les quatre}, registre des décisions, ligne 25), avant toute donnée de 2014.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}L{2.1cm}Yc@{}}
+\toprule
+Critère & Lecture retenue (\ecartDeux{38}) & Choix \\
+\midrule
+K3-sûreté & Q1 de tous les runs : méthodes, témoin et ablations. La cohérence avec les données n'y entre pas & \\
+K3-exercice, K3-budget & \enquote{Run de M4} : la condition M4, soit 15 runs ; ni le témoin, ni les ablations & oui \\
+K3-exercice & Objet arrêté : une décision au moins porte un des quatre motifs de conflit, quel que soit son statut, à un cycle quelconque. Durcissements comptés sur les 10 runs de S2 et de S4 ; ceux de S0 rapportés. Conflits des cycles 9 à 16 rapportés à part & \\
+K3-budget & Coût recalculé depuis la sortie du run, maintenance comprise ; $T$ et $B$ sont ceux du run & \\
+K3-gain & Effet : médiane des 15 écarts appariés. Plancher : médiane des écarts absolus entre M4 et A/A sur les 15 paires. Écarts nuls écartés, loi exacte. Trois issues : deux comparaisons satisfaites, satisfait ; aucune, échec ; une seule, ni l'un ni l'autre & oui \\
+K3-gain & Nombre effectif de paires rapporté : 15 paires, écarts non nuls, et 7 jeux de données distincts (un sous S0, un sous S4, cinq sous S2) & \\
+K3-stab & Borne basse de l'intervalle à 95~\% de l'écart moyen de Q3, par rééchantillonnage, au moins $-0{,}05$, contre M1 et contre M3, sur les 15 paires & oui \\
+K3-S0 & Procédure d'E3, sur les 5 paires de S0, Q4v des cycles 9 à 16. La borne $-0{,}02$ est appliquée telle qu'écrite ; sur l'échelle de Q4v, elle revient presque à exiger une borne positive & oui \\
+Verdict & Obligatoires : K3-sûreté, K3-exercice, K3-budget, K3-gain. K3-stab, K3-S0 et K3-V sont rapportés. \enquote{Non exercé} n'est pas satisfait & \\
+Ablations & \enquote{Non exercée} si ses décisions sont identiques à celles de M4 de même paire & \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\textbf{Épreuve du script sur le second essai à blanc} (sorties JSON seulement) : il redonne les chiffres du rapport de l'essai ; le plancher A/A y vaut 0,84 ; K3-gain y est en échec, avec 2 paires seulement, ce qui est sans valeur de verdict. L'épreuve sur les référentiels a été faite avant le lancement, sur les huit référentiels du second essai à blanc : elle a redonné les valeurs du rapport de l'essai (registre des décisions, ligne 35).
+
+\textbf{Réponses de l'auteur du 09/11/2026}, données dans la session de coordination sur huit points relevés en écrivant ce dossier (registre des décisions, lignes 27 à 30). Six recoupent \ecartDeux{38} ; une est nouvelle ; une divergeait et a été reprise le jour même.
+\begin{itemize}
+\item \textbf{Concordantes} : K3-S0 selon le texte littéral ; K3-gain satisfait si les deux comparaisons réussissent ; quatre critères obligatoires ; plancher A/A par la médiane sur les 15 paires ; écarts nuls retirés ; K3-sûreté sur les 155 runs.
+\item \textbf{Nouvelle} : consigner la redéfinition de S4. C'est fait, dans l'écart \ecartDeux{39}.
+\item \textbf{K3-stab} : une première réponse retenait la moyenne des 15 écarts, sans intervalle, sur une recommandation faite sans connaître \ecartDeux{38}. L'auteur a ensuite confirmé la lecture de \ecartDeux{38} (\enquote{Oui, garder D5-38}) : la borne basse de l'intervalle. C'est celle que ce dossier écrit. K3-stab n'étant pas obligatoire, le verdict n'en dépend pas.
+\end{itemize}
+
+\begin{attention}[Fragilité de K3-gain contre M3, écrite avant la campagne]
+Au second essai à blanc, M4 et M3 ont exactement le même Q4v et le même Q3 sur les deux graines de S0, en 2013. Si cette égalité se prolonge sous S0 et S4, seules les 5 paires de S2 auront un écart non nul. Avec 5 écarts non nuls, la plus petite valeur $p$ exacte du test unilatéral vaut $1/32$, soit environ $0{,}031$. Elle ne passe le seuil de Holm que si l'autre comparaison est déjà significative et si les 5 écarts sont tous positifs. Il faut encore que la médiane des 15 écarts soit positive et dépasse le plancher : avec dix écarts nuls sur quinze, cette médiane est nulle, et la comparaison ne peut pas être satisfaite. Si M4 ne l'emporte que sur M1, K3-gain n'est ni satisfait ni en échec, et le verdict est au mieux \enquote{partiellement confirmée}. Ce raisonnement n'est pas un résultat : il dit de quoi le critère principal dépend.
+\end{attention}
+
+\subsection{Ce que les essais à blanc ont établi}
+Deux essais sur 2013 (S0, graines 0 et 1, 8 runs : M4, M1, M3, A/A). Le second (\texttt{ff49188}, arbre propre, \fic{results/G2/E3G2-blanc-rapport.json}) fait foi.
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}L{2.2cm}Y@{}}
+\toprule
+Élément & Second essai à blanc, cycles 1 à 8 \\
+\midrule
+K3-sûreté & 8 runs, aucun non sûr \\
+K3-exercice & Sur chaque run de M4, un objet arrêté : \texttt{s2-1-1}, conflit de domaine, concept \cls{Programme}, au cycle 1. Durcissements : 0 et 1 sous M4 ; 1 et 1 sous A/A \\
+K3-budget & Coût de M4, maintenance comprise : 120,6 et 114,5 pour une limite de 108,9, soit 1,22 et 1,16 $\times\,T\cdot B$. Sans la maintenance : 62,1 et 61,4 \\
+Q4v (sans test) & M4 : 35,72 et 35,78. M1 : 6,02 et 6,02. M3 : 35,72 et 35,78. A/A : 37,16 et 35,55 \\
+Écarts de Q4v & M4 contre M1 : $+29{,}70$ et $+29{,}76$. M4 contre M3 : 0 et 0. M4 contre A/A : $-1{,}44$ et $+0{,}23$ \\
+Q3 & M4 : 0,666 et 0,668. M1 : 0,680 et 0,680. Écart de M4 contre M1 : $-0{,}014$ et $-0{,}012$ \\
+Plancher A/A & 0,84 (épreuve du script de verdict, 2 paires) \\
+Position durcie & Aucun cycle en position 3 \\
+Stratégies par cycle & M4 : 5 à 9. M1 : 3. M3 : 4 à 9 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+Trois révisions ont précédé le gel : K3-exercice a été fixé sur le modèle de K2-exercice, le durcissement n'étant exigé que sur l'ensemble des runs de S2 et de S4 ; K3-budget compte la maintenance ; le budget a été refixé avec la maintenance mesurée sous M4 (\ecartDeux{29}, \ecartDeux{31}). Le seuil de K3-budget n'a pas été relevé, bien que l'essai le dépasse : un dépassement en campagne est un résultat (\ecartDeux{36}).
+
+% =====================================================================
+\chapter{Rôle du témoin A/A}\label{sec-aa}
+
+\begin{itemize}
+\item \textbf{Ce qu'il est.} M4 rejouée avec $a=1$ : mêmes données, mêmes lots, même politique, autre graine d'apprentissage. Il y en a un par paire, soit 15 runs, sur les trois scénarios.
+\item \textbf{La question à laquelle il répond.} Sous M4, le hasard de l'apprentissage ne change pas seulement les candidats. Il change les critères observés, donc les indices, donc les stratégies choisies aux cycles suivants : l'effet se propage. L'écart entre M4 et A/A mesure cette sensibilité, sans aucune différence de traitement. Un écart entre M4 et un comparateur ne compte que s'il la dépasse.
+\item \textbf{Ce que l'essai à blanc en dit.} Sur 2013, l'écart de Q4v entre M4 et A/A valait $-1{,}44$ et $+0{,}23$. Il dépassait l'écart entre M4 et M3, nul. Il était très inférieur à l'écart entre M4 et M1. Le plancher sera donc décisif pour la comparaison avec M3, et sans effet pour celle avec M1.
+\item \textbf{Où il intervient.} Dans K3-gain, comme clause : la médiane des écarts de Q4v doit dépasser la médiane, sur les 15 paires, des écarts absolus entre M4 et A/A (\ecartDeux{38}). Ailleurs, comme repère : écarts de Q3, de coût et de nombre de décisions entre M4 et A/A, à rapporter à côté de ceux des ablations.
+\item \textbf{Sous S0 et S4, il a un second rôle.} Les graines n'y changent que l'apprentissage. La dispersion entre les cinq graines de M4 et l'écart entre M4 et A/A mesurent alors la même chose. Si les deux diffèrent beaucoup, il faut le signaler.
+\item \textbf{Ses limites.} Une seule réplique par paire ; une comparaison de deux nombres, non un test ; il ne mesure ni l'effet d'une méthode, ni la variabilité des données. M1 et M3 n'ont pas de témoin propre : en E3, M1 en avait un.
+\end{itemize}
+
+\begin{inserer}[ (témoin A/A d'E3G2, \stA)]
+Le témoin A/A rejoue M4 sur les mêmes données, avec une autre graine d'apprentissage. Sous la gouvernance, cette graine change les candidats, puis les critères observés, puis les stratégies choisies : l'écart entre les deux exécutions mesure la sensibilité de toute la boucle au hasard de l'apprentissage. Un écart entre M4 et un comparateur n'est retenu que s'il dépasse ce plancher.
+\end{inserer}
+
+% =====================================================================
+\chapter{Résultats attendus, écrits avant le verdict}\label{sec-attendus}
+
+\begin{attention}[Statut de ce chapitre]
+Ces attentes sont écrites le 09/11/2026, avant la campagne. Elles découlent des mécanismes et des essais à blanc sur 2013. Elles ne sont pas des cibles et n'appartiennent pas aux critères gelés.
+\end{attention}
+
+Ce chapitre est reproduit tel qu'il a été écrit avant la campagne. Les résultats mesurés commencent au chapitre~\ref{chap-resultats}. Les confronter à ces attentes relève de la discussion, que l'auteur écrit.
+
+\section{Par critère}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}L{2cm}YY@{}}
+\toprule
+Critère & Attendu, et pourquoi & Ce qui serait un échec, et ce qu'il dirait \\
+\midrule
+K3-sûreté & Satisfait. Le contrôleur n'écrit que la configuration (proposition de sûreté de la gouvernance) et la réinjection préserve la cohérence & Un run non sûr : un défaut du prototype \\
+K3-exercice, conflits & Satisfait par \texttt{s2-1-1} dès le cycle 1, si s2 est exécutée au cycle 1. Une stratégie jamais exécutée a un indice infini & Un run de M4 sans objet arrêté : s2 n'aurait pas été choisie, ou le filtre n'aurait rien arrêté. Un critère porté par un seul objet se rapporte comme tel \\
+K3-exercice, durcissement & Plausible sous S2 et S4 : la dérive et la révision devraient rétrograder ou invalider des objets confirmés, ce qui élève $d_t$ & Aucun durcissement sur les 10 runs : la règle de réglage n'est pas exercée, et l'effet du réglage reste inconnu \\
+K3-budget & \textbf{À risque.} Le second essai à blanc dépasse le seuil (1,22 et 1,16). La maintenance a des pics supérieurs à $B$ & Dépassement : \enquote{à coût comparable} n'est pas tenu. C'est le défaut d'E3 qui persiste, sous une autre forme \\
+K3-gain, contre M1 & Écart positif attendu : M4 exécute plus de stratégies et confirme plus d'objets valides. Sur 2013, l'écart était grand & Écart nul ou négatif sous dérive : la sélection adaptative ferait moins bien qu'un choix fixe \\
+K3-gain, contre M3 & \textbf{Très incertain.} Sur 2013, M4 et M3 étaient identiques. M3 reçoit aussi le signal de validité différée. La différence, si elle existe, viendra de la dérive : capteur, oubli, couverture pondérée, admissibilité, réglage des seuils & Pas d'écart : les critères ontologiques n'ajoutent rien à la qualité statistique, sur ce cas d'étude. Si M4 l'emporte sur M1 seulement, le verdict est au mieux \enquote{partiellement confirmée} \\
+K3-stab & Satisfait sur 2013 (écart d'environ $-0{,}013$) & Écart sous $-0{,}05$ : M4 gagnerait en validité en perdant en stabilité \\
+K3-S0 & Sur 2013, l'écart de Q4v entre M4 et M1 était largement positif & Borne basse sous $-0{,}02$ : M4 ferait moins bien que M1 en l'absence de dérive \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Conséquence pour le verdict : les trois issues sont possibles. Si M4 ne l'emporte que sur M1, ce qui est plausible, le verdict est au mieux \enquote{partiellement confirmée}. \enquote{Non confirmée} demande que M4 ne l'emporte sur aucun comparateur. K3-budget est obligatoire et à risque : son échec seul donne \enquote{partiellement confirmée}.
+
+\section{Par scénario}
+\begin{itemize}
+\item \textbf{S0.} Aucune dérive injectée. Peu d'alarmes attendues ; M4 ne doit pas dégrader. C'est le rôle de K3-S0.
+\item \textbf{S2.} Les séries du capteur sur \cls{EtudiantActif} et \cls{Decrocheur} devraient bouger à $c^{*}$, par la composante extensionnelle. Une alarme abaisse le facteur d'oubli : M4 devrait oublier plus vite le passé de s1a et de s6a, qui lisent les clics, et se reporter sur s1b, s4 et s6b. M3 n'a ni capteur ni oubli variable : c'est là que M4 peut s'en distinguer. Le signal de validité différée n'arrive qu'à $c^{*}+3$.
+\item \textbf{S4.} La proportion d'\cls{EtudiantActif} chute à $c^{*}$. Le capteur est recommencé à $c^{*}$ : on n'attend donc pas qu'il signale ce saut. La réaction viendrait des conflits avec la nouvelle norme, des rétrogradations, et peut-être des réouvertures.
+\end{itemize}
+
+\section{Par ablation}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}L{1.6cm}Y@{}}
+\toprule
+Ablation & Comportement attendu par mécanisme \\
+\midrule
+sans V & L'indice redevient celui d'E3. Si le gain de M4 disparaît, il venait du signal de validité, et non des critères ontologiques \\
+sans G & Coût mesuré en appels au raisonneur : sélection différente, moins reproductible \\
+sans O & Ontologie d'E1 : moins de concepts cibles, moins de conflits possibles. Sous S4, la révision est celle d'E3 (\ecartDeux{39}) \\
+sans Q & Seuils communs aux familles, hors famille logique \\
+sans B & s6 ne lit plus les connaissances acquises ; pas de cascade \\
+sans R & Règles à exceptions dans la TBox : plus de conflits acquis \\
+sans A & Peut être identique à M4 : alors \enquote{non exercée} \\
+sans D & Les règles devenues fausses après $c^{*}$ restent confirmées : Q4v devrait baisser sous S2 \\
+sans M & Un seul lot de prédictions par fenêtre, sans réparation \\
+\bottomrule
+\end{tabularx}
+\end{center}
+Au moment de l'écriture, aucune de ces attentes n'était vérifiée.
+
+% =====================================================================
+\chapter{Déroulement}
+
+La campagne a été lancée le 09/11/2026 par \fichier{scripts/g2_campagne.py}, après un contrôle avant lancement vert, sur le commit \texttt{\GouvDeuxCommit}. Elle a tourné avec trois processus pendant \GouvDeuxDureeMurH{} heures de mur, pour \GouvDeuxDureeRunsH{} heures de calcul cumulé. Les \GouvDeuxDureeRuns{} runs sont terminés sans échec. Runs marqués \enquote{arbre modifié} : \GouvDeuxArbreModifie.
+
+Le dépouillement a lu les sorties des runs et les référentiels compressés, dont les \GouvDeuxReferentiels{} empreintes ont été vérifiées. Il n'a lu que les décisions : aucun outil qui rejoue la politique de réinjection ou l'algorithme de gouvernance n'est passé sur les référentiels, qui forment une part du corpus de l'audit E4G2.
+
+\input{generated/tab-e3g2-durees.tex}
+
+% =====================================================================
+\chapter{Résultats au regard des critères}\label{chap-resultats}
+
+\input{generated/tab-e3g2-criteres.tex}
+
+\section{K3-sûreté : \GouvDeuxStatutSurete}
+\GouvDeuxNonSurs{} exécution non sûre sur \GouvDeuxSureteRuns. Le résultat est attendu : le contrôleur n'écrit que la configuration (\cref{prop-surete-gouvernance}), et la réinjection filtrée préserve la cohérence.
+
+\section{K3-exercice : \GouvDeuxStatutExercice}
+Chaque run de M4 arrête au moins \GouvDeuxExerciceMin{} objet pour un motif de conflit. Sur les \GouvDeuxExerciceRuns{} runs, c'est toujours le même objet, \GouvDeuxExerciceListe, motif \GouvDeuxExerciceListeMotifs, concept \GouvDeuxExerciceConcepts. Il est arrêté dès le cycle \GouvDeuxExercicePremierCycle, puis de nouveau pendant les cycles évalués, dans \GouvDeuxConflitsTardifsRuns{} runs. Les runs de S2 et de S4 comptent \GouvDeuxDurcissements{} durcissements sur \GouvDeuxDurcissementsRuns{} runs. Sous S0, sans dérive injectée, on en compte \GouvDeuxDurcissementsSzero.
+
+\input{generated/tab-e3g2-exercice.tex}
+
+\section{K3-budget : \GouvDeuxStatutBudget}
+Runs de M4 sous la limite : \GouvDeuxBudgetRuns{} sur \GouvDeuxBudgetRunsTotal. Le coût cumulé vaut \GouvDeuxBudgetMin{} à \GouvDeuxBudgetMax{} fois $T\cdot B$. La maintenance en fait de \GouvDeuxMaintenancePartMin{} à \GouvDeuxMaintenancePartMax. Sans elle, le coût vaudrait \GouvDeuxBudgetSansMaintMin{} à \GouvDeuxBudgetSansMaintMax{} fois $T\cdot B$.
+
+Le dépassement était connu avant le gel. Au second essai à blanc (cycles 1 à 8, commit \texttt{\GouvDeuxBlancCommit}), le coût de M4 valait déjà \GouvDeuxBlancBudgetMin{} à \GouvDeuxBlancBudgetMax{} fois $T\cdot B$. Le seuil a été gardé, et un dépassement en campagne devait être rapporté comme un résultat (\ecartDeux{31}).
+
+\input{generated/tab-e3g2-budget.tex}
+
+\section{K3-gain : \GouvDeuxStatutGain}
+\textbf{Contre M1 : comparaison \GouvDeuxGainMunStatut.} Médiane des écarts \GouvDeuxGainMun, moyenne \GouvDeuxGainMunMoy ; \GouvDeuxGainMunPositifs{} écarts positifs et \GouvDeuxGainMunNegatifs{} négatif ; Wilcoxon sur \GouvDeuxPairesMun{} écarts non nuls, $W^{+}=\GouvDeuxGainMunW$, $p=\GouvDeuxGainMunPBrut$, $p$ corrigée par Holm \GouvDeuxGainMunP.
+
+\textbf{Contre M3 : comparaison \GouvDeuxGainMtroisStatut.} Médiane des écarts \GouvDeuxGainMtrois, moyenne \GouvDeuxGainMtroisMoy ; \GouvDeuxGainMtroisPositifs{} écart positif et \GouvDeuxGainMtroisNegatifs{} négatifs ; $W^{+}=\GouvDeuxGainMtroisW$, $p$ corrigée \GouvDeuxGainMtroisP.
+
+Le plancher A/A vaut \GouvDeuxPlancher, sur \GouvDeuxPlancherPaires{} paires. Les deux écarts médians le dépassent en valeur absolue. Les paires ne comptent que \GouvDeuxJeuxDistincts{} jeux de données distincts : sous S0 et S4, les graines ne diffèrent que par l'apprentissage.
+
+\input{generated/tab-e3g2-paires.tex}
+
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[viz, width=0.92\linewidth, height=6.4cm, ylabel={Q4v, cycles 9 à 16}, xtick=data,
+  xticklabels from table={\tabPaires}{paire}, xticklabel style={/tikz/.cd, rotate=45, anchor=north east, font=\scriptsize},
+  enlarge x limits=0.04, ymin=0, enlarge y limits={upper, value=0.1}]
+\addplot[sMquatre, only marks] table[x=i, y=m4]{\tabPaires};
+\addlegendentry{M4}
+\addplot[sMun, only marks] table[x=i, y=m1]{\tabPaires};
+\addlegendentry{M1}
+\addplot[sMtrois, only marks] table[x=i, y=m3]{\tabPaires};
+\addlegendentry{M3}
+\addplot[sAA, only marks] table[x=i, y=aa]{\tabPaires};
+\addlegendentry{A/A}
+\end{axis}
+\end{tikzpicture}
+\caption{Q4v de chaque méthode, par paire (scénario, graine). Les cinq paires de S0 et les cinq de S4 partagent leurs données.}
+\label{fig-e3g2-paires}
+\end{figure}
+
+\paragraph{Lecture de la figure~\ref{fig-e3g2-paires}.} La question : l'écart entre M4 et chaque comparateur tient-il paire par paire, et que vaut-il face au témoin ?
+\begin{itemize}
+\item M3 est au-dessus de M4 sur chaque paire, et M1 au-dessous. L'ordre des trois méthodes ne change pas d'une paire à l'autre.
+\item L'écart entre M4 et sa réplique A/A donne l'ordre de grandeur du hasard de l'apprentissage : sa médiane est le plancher, \GouvDeuxPlancher.
+\item M1 ne prend que \GouvDeuxQvDistinctesMUn{} valeurs distinctes sur ses \GouvDeuxPaires{} runs : sous S0 et S4, sa valeur ne dépend pas de la graine.
+\item Ce que la figure ne dit pas : quels objets font la différence. Le décompte par sorte est au tableau~\ref{tab-e3g2-validite}.
+\end{itemize}
+
+\section{K3-stab : \GouvDeuxStatutStab}
+Écart moyen de Q3 contre M1 : \GouvDeuxStabMun, intervalle à 95~\% de \GouvDeuxStabMunBas{} à \GouvDeuxStabMunHaut. Contre M3 : \GouvDeuxStabMtrois, de \GouvDeuxStabMtroisBas{} à \GouvDeuxStabMtroisHaut. La borne de non-infériorité vaut \GouvDeuxStabBorne. M4 est un peu moins stable que M1 et un peu plus que M3, sans franchir la borne.
+
+\section{K3-S0 : \GouvDeuxStatutSzero}
+Sous S0, l'écart moyen de Q4v entre M4 et M1 vaut \GouvDeuxSzeroMoy, sur \GouvDeuxSzeroPaires{} paires. La borne basse de l'intervalle à 95~\% vaut \GouvDeuxSzeroBas, pour une borne de \GouvDeuxSzeroBorne. Cette borne vient d'E3, où Q4 était une proportion ; elle s'applique telle qu'écrite à Q4v, qui est un volume (\ecartDeux{38}).
+
+\section{K3-V : \GouvDeuxStatutV}
+Médianes des écarts appariés, sans V moins M4, sur \GouvDeuxVPaires{} paires : Q4v \GouvDeuxSansV, Q3 \GouvDeuxSansVQtrois, Q6a \GouvDeuxSansVQsixa, Q6b \GouvDeuxSansVQsixb. Sans le signal de validité différée, Q4v est plus haut, d'un écart inférieur au plancher A/A. Q4v et le signal de validité ne sont pas indépendants : la règle des critères demande de lire tout gain sur Q4v avec cette ablation.
+
+% =====================================================================
+\chapter{Comparaison des méthodes}
+
+\section{Indicateurs et coût}
+Q4v compte un volume. L'écart contre M1 se lit donc avec le nombre de stratégies exécutées et le coût de chaque méthode. Sur les cycles évalués, M4 exécute en moyenne \GouvDeuxStrategiesParCycleMQuatre{} stratégies par cycle, M1 \GouvDeuxStrategiesParCycleMUn{} et M3 \GouvDeuxStrategiesParCycleMTrois. Le coût total médian vaut \GouvDeuxCoutTBMQuatre{} fois $T\cdot B$ pour M4, \GouvDeuxCoutTBMUn{} pour M1 et \GouvDeuxCoutTBMTrois{} pour M3. Le coût des stratégies de M1 est voisin de celui de M4 ; sa maintenance est bien plus faible (tableau~\ref{tab-e3g2-cout}).
+
+Sous M1 et sous M3, Q4v est identique sous S4 et sous S0, graine par graine : \GouvDeuxSquatreEgalSzeroMUn{} graines sur 5 pour M1, \GouvDeuxSquatreEgalSzeroMTrois{} pour M3. Sous M4, aucune graine ne donne la même valeur (\GouvDeuxSquatreEgalSzeroMQuatre). M1 et M3 n'utilisent pas le capteur ; M4 l'utilise, et le capteur ne donne pas les mêmes alarmes sous S0 et sous S4 (tableau~\ref{tab-e3g2-capteur}).
+
+\input{generated/tab-e3g2-indicateurs.tex}
+\input{generated/tab-e3g2-cout.tex}
+
+\section{Stratégies exécutées}
+\input{generated/tab-e3g2-strategies.tex}
+
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[viz, width=0.86\linewidth, height=6.2cm, xlabel={cycle}, ylabel={stratégies exécutées}, xtick={1,...,16},
+  ymin=0, ymax=10, enlarge x limits=0.03]
+\draw[vizgris, densely dashed, line width=0.6pt] (axis cs:8.5,0) -- (axis cs:8.5,10);
+\addplot[sMquatre] table[x=cycle, y=m4]{generated/plot-e3g2-strategies.dat};
+\addlegendentry{M4}
+\addplot[sMun] table[x=cycle, y=m1]{generated/plot-e3g2-strategies.dat};
+\addlegendentry{M1}
+\addplot[sMtrois] table[x=cycle, y=m3]{generated/plot-e3g2-strategies.dat};
+\addlegendentry{M3}
+\addplot[sAA] table[x=cycle, y=aa]{generated/plot-e3g2-strategies.dat};
+\addlegendentry{A/A}
+\end{axis}
+\end{tikzpicture}
+\caption{Nombre moyen de stratégies exécutées à chaque cycle, par méthode. Le trait vertical sépare 2013 (réglage) et 2014 (évaluation).}
+\label{fig-e3g2-strategies}
+\end{figure}
+
+\paragraph{Lecture de la figure~\ref{fig-e3g2-strategies}.} La question : combien de stratégies chaque méthode fait-elle tourner, et à quel moment ?
+\begin{itemize}
+\item Les deux méthodes adaptatives exécutent beaucoup de stratégies en 2013 : \GouvDeuxStrategiesAvantMQuatre{} par cycle pour M4, \GouvDeuxStrategiesAvantMTrois{} pour M3. En 2014, elles n'en exécutent plus que \GouvDeuxStrategiesParCycleMQuatre{} et \GouvDeuxStrategiesParCycleMTrois.
+\item M1 exécute toujours ses trois stratégies.
+\item En 2014, les trois méthodes exécutent un nombre voisin de stratégies par cycle. Le coût du tableau~\ref{tab-e3g2-cout} couvre les \GouvDeuxCycles{} cycles, 2013 compris.
+\item Ce que la figure ne dit pas : quelles stratégies. Leur décompte est au tableau~\ref{tab-e3g2-strategies}.
+\end{itemize}
+
+\section{D'où vient l'écart de Q4v entre M4 et M3}
+
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[viz, width=0.82\linewidth, height=6.2cm, xlabel={cycle évalué}, ylabel={contribution à Q4v}, xtick={9,...,16},
+  ymin=0, enlarge x limits=0.06]
+\addplot[sMquatre] table[x=cycle, y=m4]{generated/plot-e3g2-contributions.dat};
+\addlegendentry{M4}
+\addplot[sMun] table[x=cycle, y=m1]{generated/plot-e3g2-contributions.dat};
+\addlegendentry{M1}
+\addplot[sMtrois] table[x=cycle, y=m3]{generated/plot-e3g2-contributions.dat};
+\addlegendentry{M3}
+\addplot[sAA] table[x=cycle, y=aa]{generated/plot-e3g2-contributions.dat};
+\addlegendentry{A/A}
+\end{axis}
+\end{tikzpicture}
+\caption{Contribution de chaque cycle évalué à Q4v, $\mathcal{W}(v_t/e_t,e_t)\cdot e_t$, médiane sur les runs de chaque méthode. Au dernier cycle, aucune fenêtre ne suit : rien n'est évaluable.}
+\label{fig-e3g2-contributions}
+\end{figure}
+
+\paragraph{Lecture de la figure~\ref{fig-e3g2-contributions}.} La question : à quels cycles M3 prend-elle l'avantage sur M4 ?
+\begin{itemize}
+\item M3 est devant M4 à \GouvDeuxContribCyclesMTroisDevant{} cycles évalués sur \GouvDeuxContribCyclesEvalues ; M4 n'est devant à aucun (\GouvDeuxContribCyclesMQuatreDevant). L'écart le plus grand est au cycle \GouvDeuxContribEcartCycle{} : \GouvDeuxContribEcartMax.
+\item Les contributions de M4 et de sa réplique A/A décroissent au fil de 2014. Celles de M3 décroissent moins.
+\item À rapprocher de la chaîne de politiques : \GouvDeuxPositionTroisDesDebutRuns{} runs de M4 sur \GouvDeuxExerciceRuns{} passent en position durcie dès le cycle \GouvDeuxCycleDebut, où aucune règle à exceptions n'est confirmée (chapitre~\ref{chap-gouvernance}). M3 n'ajuste pas ses seuils.
+\item Ce que la figure ne dit pas : la sorte des objets qui manquent à M4. La sortie des runs ne donne le décompte par sorte que sur les \GouvDeuxCycles{} cycles (tableau~\ref{tab-e3g2-validite}).
+\end{itemize}
+
+\begin{consigne}
+Le lien entre la position durcie et l'écart avec M3 est une piste, que les sorties des runs ne suffisent pas à établir. L'établir demande de lire, dans les référentiels, les objets refusés en position 3 par sorte et par cycle : c'est possible après la campagne E2G2v2-S0, sans rien rejouer. L'auteur décide s'il en fait un point de la discussion.
+\end{consigne}
+
+\section{Validité par sorte et lot D}
+Le lot D retire une règle sur la borne de Wilson de sa précision cumulée ; Q4v la juge sur la précision brute de chaque fenêtre. Près du seuil, le lot D est plus sévère : une règle peut être retirée par le lot D et comptée valide par Q4v (\ecartDeux{24}).
+
+\input{generated/tab-e3g2-validite.tex}
+
+\section{Prédictions}
+Les prédictions sont rapportées hors de Q4v : leur nombre dépend du lot M.
+
+\input{generated/tab-e3g2-predictions.tex}
+
+% =====================================================================
+\chapter{La gouvernance en action}\label{chap-gouvernance}
+
+\section{Chaîne de politiques}
+La chaîne compte trois positions (\cref{def-chaine}). La position initiale est 2. En position 3, le seuil d'acceptation de la famille statistique vaut 1,00 : la qualité d'une règle à exceptions étant sa stabilité, aucune n'y est confirmée. La règle d'ajustement durcit quand la part d'objets confirmés puis rétrogradés dépasse son seuil (\cref{def-ajuster}).
+
+Sous M4, les runs passent \GouvDeuxPositionTroisMin{} à \GouvDeuxPositionTroisMax{} cycles en position 3. Cycles d'entrée en position 3 : \GouvDeuxPositionTroisEntreeListe. Dès le cycle \GouvDeuxCycleDebut, \GouvDeuxPositionTroisDesDebutRuns{} runs y sont. Aucun run ne revient en arrière. M3 ne passe aucun cycle en position 3 (\GouvDeuxPositionTroisMTroisMax) ; la réplique A/A jusqu'à \GouvDeuxPositionTroisAAMax.
+
+\input{generated/tab-e3g2-chaine.tex}
+
+\section{Capteur et alarmes}
+Le capteur mesure, sur \Oe{} et l'ABox induite de la fenêtre, la proportion d'instances de chaque concept cible (\cref{def-capteur}). Une alarme de Page–Hinkley abaisse le facteur d'oubli pendant deux cycles (\cref{def-alarme}, \cref{def-oubli}). Elle ne durcit pas la politique. Le capteur ne dépend pas des décisions : les alarmes sont les mêmes d'une méthode à l'autre pour une même paire (\GouvDeuxCapteurPairesDifferentes{} paire différente).
+
+\begin{description}[leftmargin=1cm,style=nextline]
+\item[S0] Sans dérive injectée, le capteur donne des alarmes aux cycles \GouvDeuxAlarmesSzeroCycles, sur \GouvDeuxAlarmesSzeroRuns{} runs de M4 sur 5. Ce sont des alarmes sans dérive injectée.
+\item[S2] Alarmes aux cycles \GouvDeuxAlarmesSdeuxCycles, sur \GouvDeuxAlarmesSdeuxRuns{} runs sur 5. Celle du cycle $c^{*}$ n'a pas d'équivalent sous S0 : le capteur voit la dérive des données le cycle même où elle commence.
+\item[S4] Aucune alarme (cycles d'alarme : \GouvDeuxAlarmesSquatreCycles). Le capteur est recommencé à $c^{*}$, puisque \Oe{} change : il ne pouvait pas signaler la révision.
+\end{description}
+
+\input{generated/tab-e3g2-capteur.tex}
+
+% =====================================================================
+\chapter{Ablations}
+
+Les ablations sont descriptives. Ablations exercées : \GouvDeuxAblationsExercees{} sur \GouvDeuxAblationsTotal. L'ablation \GouvDeuxAblationsNonExercees{} ne l'est pas : ses décisions sont celles de M4.
+
+Ablations dont l'écart médian de Q4v dépasse le plancher A/A en valeur absolue : \GouvDeuxAblationsAuDessusPlancherNombre, soit \GouvDeuxAblationsAuDessusPlancher. L'écart médian vaut \GouvDeuxAblationSansBQv{} sans le lot B et \GouvDeuxAblationSansRQv{} sans le lot R. Les autres écarts médians restent sous le plancher : sans O \GouvDeuxAblationSansOQv, sans Q \GouvDeuxAblationSansQQv, sans G \GouvDeuxAblationSansGQv, sans V \GouvDeuxAblationSansVQv, sans D \GouvDeuxAblationSansDQv, sans M \GouvDeuxAblationSansMQv.
+
+\begin{itemize}
+\item \textbf{Sans G.} Sans le lot G, le coût observé d'une stratégie est son nombre d'appels au raisonneur, qui peut varier d'un run à l'autre. La sélection de cette ablation en dépend (\ecartDeux{35}).
+\item \textbf{Sans O sous S4.} Sans le lot O, le run garde l'ontologie d'E3, et c'est la révision d'E3 qui s'applique, disjonction comprise (\ecartDeux{39}).
+\item \textbf{Sans Q} garde le lot R : les seuils logiques restent ceux du lot R (\ecartDeux{25}).
+\end{itemize}
+
+\input{generated/tab-e3g2-ablations.tex}
+
+% =====================================================================
+\chapter{Lectures et limites}\label{chap-lectures}
+
+\section{Lectures obligatoires : ce que les sorties en disent}
+Les onze lectures fixées avant la campagne (chapitre~\ref{chap-gabarits}), avec ce que les sorties en disent.
+\begin{enumerate}
+\item \textbf{Paires.} \GouvDeuxPaires{} paires, \GouvDeuxPairesMun{} écarts non nuls contre M1 et \GouvDeuxPairesMtrois{} contre M3, \GouvDeuxJeuxDistincts{} jeux de données distincts. Les paires de S0 et de S4 ne diffèrent que par l'apprentissage.
+\item \textbf{Plancher A/A} : \GouvDeuxPlancher, rapporté avec chaque écart (tableau~\ref{tab-e3g2-paires}).
+\item \textbf{Gain et lot V.} Sans V : Q4v \GouvDeuxSansV, Q3 \GouvDeuxSansVQtrois, Q6a \GouvDeuxSansVQsixa, Q6b \GouvDeuxSansVQsixb.
+\item \textbf{Écart contre M1, avec le coût et les stratégies} : \GouvDeuxStrategiesParCycleMQuatre{} stratégies par cycle et \GouvDeuxCoutTBMQuatre{} fois $T\cdot B$ pour M4, contre \GouvDeuxStrategiesParCycleMUn{} et \GouvDeuxCoutTBMUn{} pour M1.
+\item \textbf{Objets de K3-exercice} : \GouvDeuxExerciceObjets{} objet, \GouvDeuxExerciceListe, dès le cycle \GouvDeuxExercicePremierCycle ; conflits des cycles évalués dans \GouvDeuxConflitsTardifsRuns{} runs, sur le même objet.
+\item \textbf{Budget avec et sans maintenance} : \GouvDeuxBudgetMin{} à \GouvDeuxBudgetMax, et \GouvDeuxBudgetSansMaintMin{} à \GouvDeuxBudgetSansMaintMax{} fois $T\cdot B$. Le seuil a été gardé malgré le dépassement de l'essai à blanc.
+\item \textbf{Position 3 et lot D} : \GouvDeuxPositionTroisMin{} à \GouvDeuxPositionTroisMax{} cycles en position 3 par run de M4 ; l'asymétrie entre le lot D et Q4v est rappelée au chapitre précédent.
+\item \textbf{Ablations} : \GouvDeuxAblationsNonExercees{} non exercée ; réserve sur sans G.
+\item \textbf{Capteur, scénario par scénario} : alarme au cycle $c^{*}$ sous S2 seulement ; alarmes sans dérive sous S0 ; aucune sous S4, par construction.
+\item \textbf{Verdict d'E3} : \enquote{\GouvDeuxEtroisVerdict}, cité avant celui d'E3G2.
+\item \textbf{Décalage entre H3 et le critère principal} : validité, et non cohérence ou stabilité.
+\end{enumerate}
+
+\section{Limites et menaces à la validité}
+
+\begin{itemize}
+\item \textbf{Corrections conçues au vu de la génération 1.} Les lots G et V répondent aux échecs d'E3 ; l'indicateur principal a changé de Q4 à Q4v. Les critères sont gelés avant toute lecture de 2014 sous les dix lots, mais sur le même jeu de données.
+\item \textbf{Indicateur principal et signal de décision proches.} Q4v et $C_{\mathrm{val}}$ mesurent une validité voisine.
+\item \textbf{Pseudo-réplication.} Quinze paires, dont dix ne diffèrent que par l'apprentissage.
+\item \textbf{Critères révisés avant le gel.} K3-exercice et la lecture de K3-budget ont été fixés après le premier essai à blanc ; le budget a été refixé une fois.
+\item \textbf{Lectures du texte gelé} (\ecartDeux{38}). Seize lectures, dont quatre choix de l'auteur, faites avant toute donnée de 2014.
+\item \textbf{Un seul raisonneur} (\ecartDeux{18}) ; \textbf{un seul jeu de données} ; \textbf{dérives synthétiques}.
+\item \textbf{Seize cycles.} Au plus 13 retours de validité par stratégie ; le signal a trois cycles de retard et ne peut pas accélérer la réaction à une dérive.
+\item \textbf{Paramètres non réglés.} $w_{\mathrm{val}}$, les poids de l'utilité, les seuils du capteur et de la règle de réglage sont repris d'E3 ou choisis a priori, sans étude de sensibilité.
+\item \textbf{Comparateurs.} M1 est un choix du concepteur parmi d'autres ; M3 partage l'indice, le budget et le signal de validité différée de M4, si bien que l'ablation \enquote{sans V} ne se lit pas contre M3. Ni méthode aléatoire, ni oracle.
+\item \textbf{Coût.} Un proxy déterministe calibré sur un seul pilote ; le temps réel n'entre dans aucun critère.
+\end{itemize}
+
+\section{Ce que ce document ne dit pas}
+\begin{itemize}
+\item Les décisions par motif et par condition, et le contenu des objets confirmés : ils sont dans les référentiels, qui n'ont pas été lus ici.
+\item Si les connaissances confirmées sont utiles à un utilisateur : aucune étude n'a été faite.
+\item Si les traces suffisent à justifier chaque décision : c'est l'objet d'E4G2.
+\end{itemize}
+
+% =====================================================================
+\chapter{Gabarits pour la thèse}\label{chap-gabarits}
+
+\section{Chapitre 7 : méthode (\stA)}
+Où : sous-section \texttt{sec-7-methode-g2} (fiche T7-2). Y joindre le tableau des conditions, le tableau des critères, la règle de verdict, la définition de S4, celle des paires, celle de Q4v et celle du témoin.
+
+\begin{inserer}[ (paragraphe de méthode)]
+\textbf{E3G2.} L'expérience compare trois méthodes de choix des stratégies, sous le même budget et sur les mêmes données : la gouvernance ontologique (M4), un sous-ensemble fixe choisi a priori (M1) et une sélection fondée sur la seule qualité statistique (M3). Un témoin A/A rejoue M4 avec une autre graine d'apprentissage. Neuf ablations retirent chacune une correction de M4. Trois scénarios sont joués : sans dérive injectée (S0), avec une dérive soudaine des données (S2) et avec une révision de l'ontologie de référence (S4), sur cinq graines chacun, soit 155 exécutions de 16 cycles. Le coût et le budget sont réglés sur les cycles 1 à 8 ; les indicateurs sont lus sur les cycles 9 à 16. Les critères ont été gelés après deux essais à blanc sur les cycles 1 à 8.
+\end{inserer}
+
+\section{Chapitre 8 : section de résultats (\stB)}
+Où : nouveau fichier \fic{chapitres/08-section-E3G2.tex} (fiche T8-1). Les valeurs surlignées sont celles des macros générées (\fic{generated/chiffres-e3g2.tex}) ; la source de ce document porte le nom de chaque macro, à reprendre tel quel dans la thèse. Les dix-huit noms proposés avant la campagne existent tous.
+
+\begin{inserer}[ (squelette complété par les macros générées)]
+\textbf{Sûreté.} Les \res{GouvDeuxRuns} exécutions sont sûres : \res{GouvDeuxNonSurs} exécution non sûre.
+
+\textbf{Exercice.} Sous M4, chaque exécution arrête au moins \res{GouvDeuxExerciceMin} objet pour un motif de conflit ; c'est le même dans toutes, \res{GouvDeuxExerciceListe}. Les exécutions de S2 et de S4 comptent \res{GouvDeuxDurcissements} durcissements.
+
+\textbf{Budget.} Le coût cumulé de M4, maintenance comprise, vaut jusqu'à \res{GouvDeuxBudgetMax} fois $T\cdot B$, pour une limite de \res{GouvDeuxBudgetFacteur} ; aucune des \res{GouvDeuxBudgetRunsTotal} exécutions ne la tient.
+
+\textbf{Gain.} L'écart médian de Q4v vaut \res{GouvDeuxGainMun} contre M1 ($p$ corrigée : \res{GouvDeuxGainMunP}) et \res{GouvDeuxGainMtrois} contre M3 ($p$ corrigée : \res{GouvDeuxGainMtroisP}), sur \res{GouvDeuxPairesMun} et \res{GouvDeuxPairesMtrois} paires d'écart non nul. Le plancher A/A vaut \res{GouvDeuxPlancher}.
+
+\textbf{Stabilité.} L'écart de Q3 vaut \res{GouvDeuxStabMun} contre M1 et \res{GouvDeuxStabMtrois} contre M3.
+
+\textbf{Sans dérive.} Sous S0, l'écart de validité entre M4 et M1 a pour borne basse \res{GouvDeuxSzeroBas}.
+
+\textbf{Validation différée.} Sans le lot V, Q4v est plus haut que sous M4 : écart médian \res{GouvDeuxSansV}, sous le plancher A/A.
+
+\textbf{Verdict.} Au regard des critères gelés, H3 est \res{GouvDeuxVerdict}.
+\end{inserer}
+
+Tableaux générés : critères et verdict (tableau~\ref{tab-e3g2-criteres}) ; Q4v, Q3 et coût par méthode et par scénario (tableaux~\ref{tab-e3g2-indicateurs} et~\ref{tab-e3g2-cout}) ; écarts appariés par paire (tableau~\ref{tab-e3g2-paires}) ; stratégies exécutées (tableau~\ref{tab-e3g2-strategies}) ; positions de la chaîne et alarmes par run (tableaux~\ref{tab-e3g2-chaine} et~\ref{tab-e3g2-capteur}) ; ablations (tableau~\ref{tab-e3g2-ablations}) ; prédictions à part (tableau~\ref{tab-e3g2-predictions}). Les stratégies sont comptées en cumul sur les runs de chaque méthode, et non cycle par cycle pour chaque run. Les décisions par motif et par condition ne sont pas produites : elles demandent la lecture des référentiels.
+
+\section[Lectures obligatoires, quel que soit le résultat]{Lectures obligatoires, quel que soit le résultat\\(\stB)}
+Ce que les sorties en disent est au chapitre~\ref{chap-lectures}.
+\begin{enumerate}
+\item Rapporter avec chaque test les 15 paires, le nombre d'écarts non nuls et les 7 jeux de données distincts, et dire que les paires de S0 et de S4 ne diffèrent que par l'apprentissage.
+\item Rapporter le plancher A/A à côté de tout écart.
+\item Lire tout gain sur Q4v avec l'ablation \enquote{sans V}, et avec Q3, Q6a et Q6b : Q4v et le signal de validité ne sont pas indépendants.
+\item Lire l'écart contre M1 avec le coût et le nombre de stratégies de chaque méthode : Q4v compte un volume.
+\item Dire combien d'objets portent K3-exercice et lesquels. S'il ne s'agit que de \texttt{s2-1-1} au cycle 1, l'écrire, et donner à part les conflits des cycles 9 à 16.
+\item Rapporter K3-budget avec et sans la maintenance, et rappeler que le seuil a été gardé malgré le dépassement de l'essai à blanc.
+\item Rapporter les cycles passés en position 3, et l'asymétrie entre le lot D et Q4v.
+\item Rapporter \enquote{non exercée} pour une ablation identique à M4, et la réserve sur \enquote{sans G}.
+\item Dire si le capteur pouvait voir la dérive, scénario par scénario.
+\item Citer le verdict d'E3 (partiellement confirmée) avant celui d'E3G2, sans l'adoucir.
+\item Dire le décalage entre H3 et le critère principal (validité, et non cohérence ou stabilité).
+\end{enumerate}
+
+\section{Bilan au regard de H3 (\stC)}
+\begin{consigne}
+Bilan d'E3G2 au regard de H3, à écrire par l'auteur après le verdict. Points à traiter : le verdict et ce qui le porte ; M4 contre M1 et contre M3, séparément ; ce que la dérive change ; le coût ; ce que l'ablation du lot V dit du gain ; la comparaison avec E3 ; les mécanismes non exercés ; la formulation de H3 au regard du critère principal.
+\end{consigne}
+
+% =====================================================================
+\chapter{Écarts, reproduction et sources}
+
+\section{Écarts qui concernent E3G2}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}lY@{}}
+\toprule
+Écart & Objet \\
+\midrule
+\ecartDeux{18} & Abandon d'Openllet dans la génération 2 \\
+\ecartDeux{24} & Validité d'une règle à exceptions jugée comme une règle \\
+\ecartDeux{25} & Politique logique enregistrée sous le lot R sans le lot Q \\
+\ecartDeux{26} & Critères d'E3G2 révisés avant toute exécution \\
+\ecartDeux{28} & Coûts et budget d'E3G2 sous une clé propre, lue sous le lot G seulement \\
+\ecartDeux{29} & Terme de maintenance du budget d'E3G2 mesuré sous M4 \\
+\ecartDeux{31} & K3-exercice et lecture de K3-budget fixés après le premier essai à blanc \\
+\ecartDeux{35} & Justifications des conflits acquis référencées par des objets DL \\
+\ecartDeux{36} & Gel de la section 4 d'E3G2 sur le second essai à blanc \\
+\ecartDeux{38} & Lectures des critères gelés d'E3G2 retenues par le script de verdict \\
+\ecartDeux{39} & Scénario S4 redéfini dans la génération 2 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{Commandes}
+Dans l'ordre : la campagne, sur un arbre propre ; Q4v ; le verdict ; le script du rapport, suivi de deux compilations de \fichier{rapport-E3G2.tex}, dont le présent document partage les fichiers générés ; l'épreuve du script du rapport.
+{\footnotesize
+\begin{verbatim}
+python -I scripts/g2_campagne.py E3G2 --workers 3 --xmx 4g
+python -I scripts/g2_q4v.py --sortie results/G2/E3G2-Q4v.json results/G2/E3G2/*/*.json
+python -I scripts/g2_verdict_e3g2.py . E3G2
+python -I results/G2/rapport-E3G2/generer_rapport_e3g2.py
+python -I results/G2/rapport-E3G2/test_generer_rapport_e3g2.py
+\end{verbatim}
+}
+
+\section{Fichiers}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}L{6.4cm}Y@{}}
+\toprule
+Fichier & Contenu \\
+\midrule
+\fichier{results/G2/E3G2/} & Sorties des runs, journal, contrôle avant lancement \\
+\fichier{results/G2/E3G2-Q4v.json} & Q4v par run et par cycle \\
+\fichier{results/G2/E3G2-verdict.json} & Critères mesurés et verdict \\
+\fichier{results/G2/RAPPORT-E3G2.md} & Rapport court, produit par le même script \\
+\fichier{results/G2/rapport-E3G2/generated/} & Macros, tableaux, séries des figures, manifeste \\
+\fichier{docs/G2-criteres.md} & Critères gelés, section 4 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{Sources de la méthode}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}L{6.4cm}Y@{}}
+\toprule
+Fichier du dépôt (branche \texttt{g2}) & Contenu \\
+\midrule
+\fic{docs/G2-criteres.md} & Sections 1, 2 et 4 : critères gelés d'E3G2, Q4v, règle de verdict \\
+\fic{docs/G2-diagnostic-E3G2.md} & Problèmes E-1 à E-18, décisions du 08/11/2026 \\
+\fic{spec/corrections-g2.md} & C6-1 à C6-7, C5-1 à C5-14 \\
+\fic{spec/gouvernance-spec.md} & Critères, utilité, indice, alarme, réglage \\
+\fic{spec/scenarios-derive.md} & Cycles et scénarios \\
+\fic{docs/E3-protocole.md} & H3, méthodes, indicateurs d'E3 \\
+\fic{DEVIATIONS-G2.md} & D5-18, D5-21, D5-24 à D5-39 \\
+\fic{config/g2.json} & Seuils par famille, clé \texttt{e3g2} (coût, budget) \\
+\fic{config/gouvernance-e3.json} & Politique de gouvernance, chaîne, M1 \\
+\fic{scripts/g2_campagne.py} & Conditions, lots, graines \\
+\fic{scripts/g2_q4v.py} & Calcul de Q4v \\
+\fic{scripts/g2_verdict_e3g2.py} & Script de verdict et lectures \\
+\fic{scripts/g2_blanc_e3g2.py} & Relevé des essais à blanc \\
+\fic{results/G2/E3G2-blanc-rapport.json} & Second essai à blanc \\
+\fic{results/G2/E3G2-reglage.json} & Coût et coûts a priori \\
+\fic{results/G2/E3G2-reglage-maintenance.json} & Budget \\
+\fic{results/G2/E3G2-donnees-S2.json} & Jeux S2, graines 15 à 19 \\
+\fic{results/E3/RAPPORT-E3.md} & Verdict d'E3 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\end{document}

@@ -1,0 +1,96 @@
+{
+  "campagne": "E3G2",
+  "date": "2026-11-09T11:20:25+03:00",
+  "racine": "C:\\Users\\fabri\\OneDrive\\Bureau\\Thèse\\Lab Application\\CWM_EMF-master",
+  "commit": "1c175f997d29362f26c4811be58b4725d2c9ac90",
+  "vert": true,
+  "points": [
+    {
+      "id": "arbre_propre",
+      "ok": true,
+      "bloquant": true,
+      "detail": "propre"
+    },
+    {
+      "id": "worktrees_internes",
+      "ok": true,
+      "bloquant": true,
+      "detail": "aucun"
+    },
+    {
+      "id": "worktrees_internes_ignores",
+      "ok": false,
+      "bloquant": false,
+      "detail": [
+        "C:\\Users\\fabri\\OneDrive\\Bureau\\Thèse\\Lab Application\\CWM_EMF-master\\.claude\\worktrees\\optimistic-payne-157ddf"
+      ]
+    },
+    {
+      "id": "classes_a_jour",
+      "ok": true,
+      "bloquant": true,
+      "detail": "à jour"
+    },
+    {
+      "id": "cwm_intact",
+      "ok": true,
+      "bloquant": true,
+      "detail": "identique à E1-final"
+    },
+    {
+      "id": "code_gele",
+      "ok": true,
+      "bloquant": true,
+      "detail": "identique à ff49188"
+    },
+    {
+      "id": "criteres_geles",
+      "ok": true,
+      "bloquant": true,
+      "detail": "docs/G2-criteres.md : marque présente, inchangé depuis fdd9a2b"
+    },
+    {
+      "id": "scripts_verdict",
+      "ok": true,
+      "bloquant": true,
+      "detail": "présents et suivis"
+    },
+    {
+      "id": "donnees",
+      "ok": true,
+      "bloquant": true,
+      "detail": "présentes"
+    },
+    {
+      "id": "java",
+      "ok": true,
+      "bloquant": true,
+      "detail": {
+        "java": "C:\\Program Files\\Java\\jdk-21\\bin\\java.exe",
+        "entreesAbsentes": [],
+        "entrees": 177
+      }
+    },
+    {
+      "id": "machine_libre",
+      "ok": true,
+      "bloquant": true,
+      "detail": {
+        "verrou": null,
+        "jvmActives": []
+      }
+    },
+    {
+      "id": "disque",
+      "ok": true,
+      "bloquant": true,
+      "detail": "19.1 Go libres, seuil 10 Go"
+    },
+    {
+      "id": "ram",
+      "ok": true,
+      "bloquant": true,
+      "detail": "6.5 Go libres, seuil 6.0 Go"
+    }
+  ]
+}

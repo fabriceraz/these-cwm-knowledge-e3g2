@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:acquiredExplicit="http://www.univ-fianarantsoa.mg/these/cwmk/AcquiredExplicit" xmlns:dL="http://www.univ-fianarantsoa.mg/these/cwmk/DL" xmlns:ontology="http://www.univ-fianarantsoa.mg/these/cwmk/Ontology">
+  <ontology:Ontology name="S37" uri="http://www.univ-fianarantsoa.mg/these/e14/synth/S37">
+    <element xsi:type="ontology:DataTypeProperty" name="u" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#u"/>
+    <element xsi:type="ontology:AtomicClass" name="Thing" uri="http://www.w3.org/2002/07/owl#Thing"/>
+    <element xsi:type="ontology:Datatype" name="integer" uri="http://www.w3.org/2001/XMLSchema#integer"/>
+    <element xsi:type="ontology:AllValuesFrom" name="ce1-AllValuesFrom" onProperty="/0/@element.0" allValuesFrom="/0/@element.2"/>
+    <element xsi:type="dL:SubClassOf" name="ax2-SubClassOf" subClass="/0/@element.1" superClass="/0/@element.3"/>
+  </ontology:Ontology>
+  <acquiredExplicit:ExplicitKnowledge name="explicite-S37" content="/0/@element.4" source="OWL : http://www.univ-fianarantsoa.mg/these/e14/synth/S37"/>
+</xmi:XMI>

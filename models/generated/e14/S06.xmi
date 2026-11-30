@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:acquiredExplicit="http://www.univ-fianarantsoa.mg/these/cwmk/AcquiredExplicit" xmlns:dL="http://www.univ-fianarantsoa.mg/these/cwmk/DL" xmlns:ontology="http://www.univ-fianarantsoa.mg/these/cwmk/Ontology">
+  <ontology:Ontology name="S06" uri="http://www.univ-fianarantsoa.mg/these/e14/synth/S06">
+    <element xsi:type="ontology:ObjectProperty" name="r" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#r"/>
+    <element xsi:type="ontology:ObjectProperty" name="s" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#s"/>
+    <element xsi:type="ontology:ObjectProperty" name="t" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#t"/>
+    <element xsi:type="dL:PropertyChain" name="ax1-PropertyChain" properties="/0/@element.0 /0/@element.1" superProperty="/0/@element.2"/>
+  </ontology:Ontology>
+  <acquiredExplicit:ExplicitKnowledge name="explicite-S06" content="/0/@element.3" source="OWL : http://www.univ-fianarantsoa.mg/these/e14/synth/S06"/>
+</xmi:XMI>

@@ -1,0 +1,5158 @@
+{
+  "consistencyByReasoner" : {
+    "0" : [ 160, 160699514100, 1896455500 ]
+  },
+  "openlletTimeouts" : 0,
+  "metadata" : {
+    "experiment" : "E3/run",
+    "date" : "2026-11-09T15:08:25+03:00",
+    "gitCommit" : "1c175f997d29362f26c4811be58b4725d2c9ac90",
+    "gitWorkingTreeModified" : false,
+    "java" : "21.0.4 (Oracle Corporation)",
+    "os" : "Windows 11 10.0",
+    "toolVersions" : {
+      "emf.ecore" : "2.43.0",
+      "emf.ecore.xmi" : "2.41.0",
+      "h2" : "2.2.224",
+      "hermit" : "1.4.5.519",
+      "jackson" : "2.17.1",
+      "ocl.base" : "3.4.0-v20140524-1358",
+      "ocl.ecore" : "3.3.0-v20130520-1222",
+      "openllet" : "2.6.5",
+      "owlapi" : "5.1.20",
+      "owlexplanation" : "5.0.0"
+    },
+    "configuration" : {
+      "scenario" : "S0",
+      "scenarioParams" : {
+        "scenario" : "S0",
+        "cStar" : 9,
+        "ramp" : 6,
+        "extensional" : 0.3,
+        "noise" : 0.1,
+        "contradictions" : 0.05
+      },
+      "method" : "M4",
+      "dataSeed" : 2,
+      "replica" : 0,
+      "masterSeed" : 22261031,
+      "m2Seed" : null,
+      "cycles" : 16,
+      "budget" : 12.3768,
+      "aprioriCosts" : {
+        "s1a" : 0.4509,
+        "s1b" : 0.2576,
+        "s2" : 1.3153,
+        "s3" : 0.7729,
+        "s4a" : 0.254,
+        "s4b" : 0.254,
+        "s5" : 0.8768,
+        "s6a" : 3.7124,
+        "s6b" : 3.648
+      },
+      "governance" : {
+        "poids" : {
+          "coherence" : 0.35,
+          "couverture" : 0.25,
+          "stabilite" : 0.25,
+          "cout" : 0.15
+        },
+        "budgetPart" : 0.75,
+        "etaCoh" : 0.6,
+        "qMin" : 0.5,
+        "xi" : 0.02,
+        "gammaNom" : 0.9,
+        "gammaBas" : 0.6,
+        "L" : 2,
+        "lambda" : 1.0,
+        "zeta" : 0.01,
+        "Lambda" : 0.08,
+        "epsPlus" : 0.15,
+        "epsMoins" : 0.05,
+        "epsE" : 0.4,
+        "h" : 3,
+        "H" : 3,
+        "W" : 4,
+        "periodeCapteur" : 4,
+        "chaine" : [ [ 0.5, 0.8, 2, 4 ], [ 0.5, 0.85, 2, 3 ], [ 0.6, 0.9, 3, 2 ] ],
+        "positionInitiale" : 2,
+        "politiqueAssertions" : {
+          "r" : 1
+        },
+        "cibles" : [ "EtudiantASuivre", "EtudiantActif", "EvaluationEchouee", "EnAbandon", "Diplome", "Module", "Programme", "Decrocheur" ],
+        "ciblesConcepts" : {
+          "PreditARisque" : [ "EtudiantASuivre" ],
+          "EtudiantEnDifficulte" : [ "EtudiantASuivre" ]
+        },
+        "ciblesTables" : {
+          "studentVle" : [ "EtudiantActif" ],
+          "studentAssessment" : [ "EvaluationEchouee" ],
+          "studentRegistration" : [ "EnAbandon" ],
+          "studentInfo" : [ "Diplome" ],
+          "Module" : [ "Module", "Programme" ]
+        },
+        "M1" : [ "s1a", "s4a", "s6a" ],
+        "M1ind" : [ "s1a", "s6a" ],
+        "F" : [ [ "s1a", "s4a", "s6a" ], [ "s1a", "s6a" ], [ "s1b", "s4a", "s6b" ], [ "s3", "s4a", "s6b" ], [ "s1a", "s3", "s4b" ], [ "s1b", "s4b", "s6a" ] ],
+        "Q4horizon" : 2,
+        "scenario" : {
+          "cStar" : 9,
+          "rampe" : 6,
+          "extensionnelle" : 0.3,
+          "bruit" : 0.1,
+          "contradictions" : 0.05
+        }
+      },
+      "variant" : null,
+      "effectiveParameters" : {
+        "wCoh" : 0.35,
+        "wCov" : 0.25,
+        "wStab" : 0.25,
+        "wCost" : 0.15,
+        "budget" : 12.3768,
+        "eta" : 0.6,
+        "qMin" : 0.5,
+        "xi" : 0.02,
+        "gammaNom" : 0.9,
+        "gammaBas" : 0.6,
+        "driftDuration" : 2,
+        "lambda" : 1.0,
+        "zeta" : 0.01,
+        "phThreshold" : 0.08,
+        "epsPlus" : 0.15,
+        "epsMinus" : 0.05,
+        "epsE" : 0.4,
+        "hysteresis" : 3,
+        "horizon" : 3,
+        "signalWindow" : 4,
+        "chainLength" : 3,
+        "initialPosition" : 2,
+        "seasonPeriod" : 4,
+        "targets" : [ "EtudiantASuivre", "EtudiantActif", "EvaluationEchouee", "EnAbandon", "Diplome", "Module", "Programme", "Decrocheur" ]
+      },
+      "variantOptions" : {
+        "fixedPosition" : false,
+        "deltaHold" : false,
+        "targetedForgetting" : false
+      },
+      "observingCounters" : true,
+      "dataDirectory" : "C:\\Users\\fabri\\OneDrive\\Bureau\\Thèse\\Lab Application\\CWM_EMF-master\\data\\oulad",
+      "database" : "C:\\Users\\fabri\\AppData\\Local\\cwmk-g2\\h2\\S0-g0-w2",
+      "dataManifestSha256" : null,
+      "referentiel" : "C:\\Users\\fabri\\AppData\\Local\\cwmk-g2\\runs-E3G2-sansQ\\S0-M4-g2.xmi",
+      "referentielSha256" : "a0f9b9ea8fdc7358a64b8a8827e5c34ed0824cb312d6bfaf9ef0f92017116a09"
+    }
+  },
+  "summary" : {
+    "Q1allConsistent" : true,
+    "Q2" : 0.9944444444444445,
+    "Q3jaccard" : 0.8030150133340334,
+    "Q3demotions" : 22,
+    "Q3flapping" : 3,
+    "Q4" : 0.9272727272727272,
+    "Q4evaluated" : 165,
+    "Q4assertionsPrecision" : 0.7553675992192583,
+    "Q5reasonerCalls" : 483,
+    "Q5seconds" : 386.3954772,
+    "Q5governanceShare" : 0.08621857207390728,
+    "Q6aMeanF1" : 0.48491628774187306,
+    "Q6bMeanF1" : 0.24419061243326165,
+    "firstAlarm" : 12
+  },
+  "Q4" : {
+    "horizon" : 2,
+    "perCycle" : {
+      "1" : {
+        "valid" : 0,
+        "evaluated" : 0,
+        "value" : null
+      },
+      "2" : {
+        "valid" : 5,
+        "evaluated" : 5,
+        "value" : 1.0
+      },
+      "3" : {
+        "valid" : 5,
+        "evaluated" : 6,
+        "value" : 0.8333333333333334
+      },
+      "4" : {
+        "valid" : 12,
+        "evaluated" : 13,
+        "value" : 0.9230769230769231
+      },
+      "5" : {
+        "valid" : 13,
+        "evaluated" : 15,
+        "value" : 0.8666666666666667
+      },
+      "6" : {
+        "valid" : 18,
+        "evaluated" : 19,
+        "value" : 0.9473684210526315
+      },
+      "7" : {
+        "valid" : 19,
+        "evaluated" : 20,
+        "value" : 0.95
+      },
+      "8" : {
+        "valid" : 14,
+        "evaluated" : 14,
+        "value" : 1.0
+      },
+      "9" : {
+        "valid" : 13,
+        "evaluated" : 13,
+        "value" : 1.0
+      },
+      "10" : {
+        "valid" : 13,
+        "evaluated" : 13,
+        "value" : 1.0
+      },
+      "11" : {
+        "valid" : 7,
+        "evaluated" : 8,
+        "value" : 0.875
+      },
+      "12" : {
+        "valid" : 9,
+        "evaluated" : 11,
+        "value" : 0.8181818181818182
+      },
+      "13" : {
+        "valid" : 10,
+        "evaluated" : 11,
+        "value" : 0.9090909090909091
+      },
+      "14" : {
+        "valid" : 10,
+        "evaluated" : 11,
+        "value" : 0.9090909090909091
+      },
+      "15" : {
+        "valid" : 5,
+        "evaluated" : 6,
+        "value" : 0.8333333333333334
+      },
+      "16" : {
+        "valid" : 0,
+        "evaluated" : 0,
+        "value" : null
+      }
+    },
+    "byKind" : {
+      "RULE_EXCEPTIONS" : {
+        "valid" : 61,
+        "evaluated" : 62
+      },
+      "STATISTIC" : {
+        "valid" : 92,
+        "evaluated" : 103
+      }
+    }
+  },
+  "detection" : {
+    "alarmCycles" : [ 12, 15 ],
+    "bySeries" : {
+      "pi:EtudiantASuivre" : [ 12 ],
+      "pi:EtudiantActif" : [ 15 ]
+    },
+    "firstAlarmFromCStar" : 12,
+    "detectionDelay" : 3,
+    "alarmsBeforeCStar" : 0,
+    "reactionDelay" : 1,
+    "scenario" : "S0"
+  },
+  "costs" : {
+    "learningCpuSeconds" : 70.578125,
+    "reinjectionSeconds" : 282.5028859,
+    "sensorSeconds" : 33.2630846,
+    "governanceSeconds" : 0.051381699999999995,
+    "reinjectionReasonerCalls" : 467,
+    "sensorRealizations" : 16
+  },
+  "cycles" : [ {
+    "cycle" : 1,
+    "presentation" : "2013B",
+    "window" : 1,
+    "configuration" : {
+      "strategies" : [ "s1a", "s1b", "s2", "s3", "s4a", "s4b", "s5", "s6a", "s6b" ],
+      "policy" : {
+        "family" : null,
+        "reject" : 0.5,
+        "accept" : 0.8500000238418579,
+        "r" : 2,
+        "w" : 3
+      }
+    },
+    "validationRegles" : {
+      "evaluees" : { },
+      "invalidees" : [ ]
+    },
+    "strategies" : {
+      "s1a" : {
+        "candidates" : 0,
+        "learningCpuSeconds" : 0.015625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 0,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 0,
+        "retainedConcepts" : [ ]
+      },
+      "s1b" : {
+        "candidates" : 0,
+        "learningCpuSeconds" : 0.0,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 0,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 0,
+        "retainedConcepts" : [ ]
+      },
+      "s2" : {
+        "candidates" : 1,
+        "learningCpuSeconds" : 13.84375,
+        "reasonerCalls" : 193,
+        "reinjectionNanos" : 4603553500,
+        "testsRequested" : 3,
+        "justifications" : 1,
+        "conflicts" : 1,
+        "retainedClasses" : 0,
+        "retainedConcepts" : [ ]
+      },
+      "s3" : {
+        "candidates" : 9,
+        "learningCpuSeconds" : 0.046875,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 7518300,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 8,
+        "retainedConcepts" : [ "Diplome", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s4a" : {
+        "candidates" : 0,
+        "learningCpuSeconds" : 0.015625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 0,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 0,
+        "retainedConcepts" : [ ]
+      },
+      "s4b" : {
+        "candidates" : 0,
+        "learningCpuSeconds" : 0.0,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 0,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 0,
+        "retainedConcepts" : [ ]
+      },
+      "s5" : {
+        "candidates" : 14,
+        "learningCpuSeconds" : 0.0625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 8185600,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 13,
+        "retainedConcepts" : [ "Module", "Programme" ]
+      },
+      "s6a" : {
+        "candidates" : 0,
+        "learningCpuSeconds" : 0.03125,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 0,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 0,
+        "retainedConcepts" : [ ]
+      },
+      "s6b" : {
+        "candidates" : 0,
+        "learningCpuSeconds" : 0.0,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 0,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 0,
+        "retainedConcepts" : [ ]
+      }
+    },
+    "maintenance" : {
+      "tests" : 1,
+      "justifications" : 0
+    },
+    "inscriptions" : 4684,
+    "reinjection" : {
+      "confirmations" : 0,
+      "retirements" : 0,
+      "newObjects" : 24,
+      "reobservations" : 0,
+      "replacements" : 0
+    },
+    "predictions" : {
+      "produites" : 0,
+      "confirmees" : 0,
+      "arbitragesCumules" : 0,
+      "reparationsCumulees" : 0
+    },
+    "sensor" : {
+      "pi:EtudiantASuivre" : 0.07493595217762596,
+      "pi:EtudiantActif" : 0.9073441502988898,
+      "pi:EvaluationEchouee" : 0.03322259136212625,
+      "pi:EnAbandon" : 0.1616140051238258,
+      "pi:Diplome" : 0.0,
+      "pi:Module" : 1.0,
+      "pi:Programme" : 1.0,
+      "pi:Decrocheur" : 0.018573868488471392,
+      "nu:Etudiant" : 0.0
+    },
+    "sensorAlarms" : [ ],
+    "policyIndicators" : {
+      "d" : 0.0,
+      "e" : 0.0,
+      "quarantine" : 21
+    },
+    "governance" : {
+      "alarm" : false,
+      "alarmedSeries" : [ ],
+      "gamma" : 0.9,
+      "next" : [ "s3", "s5", "s1a", "s1b", "s4a", "s4b", "s6a", "s6b" ],
+      "position" : 2,
+      "nextPosition" : 2,
+      "rule" : "—",
+      "evaluations" : {
+        "s1a" : {
+          "candidates" : 0,
+          "conflicts" : 0,
+          "retained" : 0,
+          "coherence" : 1.0,
+          "coverage" : 0.0,
+          "stability" : null,
+          "cost" : 0.0,
+          "utility" : 0.6666666666666666
+        },
+        "s1b" : {
+          "candidates" : 0,
+          "conflicts" : 0,
+          "retained" : 0,
+          "coherence" : 1.0,
+          "coverage" : 0.0,
+          "stability" : null,
+          "cost" : 0.0,
+          "utility" : 0.6666666666666666
+        },
+        "s2" : {
+          "candidates" : 1,
+          "conflicts" : 1,
+          "retained" : 0,
+          "coherence" : 0.0,
+          "coverage" : 0.0,
+          "stability" : null,
+          "cost" : 0.3505712830456984,
+          "utility" : 0.12988574339086031
+        },
+        "s3" : {
+          "candidates" : 9,
+          "conflicts" : 0,
+          "retained" : 8,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : null,
+          "cost" : 0.0,
+          "utility" : 0.7916666666666666
+        },
+        "s4a" : {
+          "candidates" : 0,
+          "conflicts" : 0,
+          "retained" : 0,
+          "coherence" : 1.0,
+          "coverage" : 0.0,
+          "stability" : null,
+          "cost" : 0.0,
+          "utility" : 0.6666666666666666
+        },
+        "s4b" : {
+          "candidates" : 0,
+          "conflicts" : 0,
+          "retained" : 0,
+          "coherence" : 1.0,
+          "coverage" : 0.0,
+          "stability" : null,
+          "cost" : 0.0,
+          "utility" : 0.6666666666666666
+        },
+        "s5" : {
+          "candidates" : 14,
+          "conflicts" : 0,
+          "retained" : 13,
+          "coherence" : 1.0,
+          "coverage" : 0.25,
+          "stability" : null,
+          "cost" : 0.0,
+          "utility" : 0.75
+        },
+        "s6a" : {
+          "candidates" : 0,
+          "conflicts" : 0,
+          "retained" : 0,
+          "coherence" : 1.0,
+          "coverage" : 0.0,
+          "stability" : null,
+          "cost" : 0.0,
+          "utility" : 0.6666666666666666
+        },
+        "s6b" : {
+          "candidates" : 0,
+          "conflicts" : 0,
+          "retained" : 0,
+          "coherence" : 1.0,
+          "coverage" : 0.0,
+          "stability" : null,
+          "cost" : 0.0,
+          "utility" : 0.6666666666666666
+        }
+      },
+      "scores" : [ {
+        "strategy" : "s1a",
+        "estimatedUtility" : 0.6666666666666666,
+        "weight" : 1.0,
+        "bonus" : 0.419258829587282,
+        "index" : 1.0859254962539486,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.0,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s1b",
+        "estimatedUtility" : 0.6666666666666666,
+        "weight" : 1.0,
+        "bonus" : 0.419258829587282,
+        "index" : 1.0859254962539486,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.0,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s2",
+        "estimatedUtility" : 0.12988574339086031,
+        "weight" : 1.0,
+        "bonus" : 0.419258829587282,
+        "index" : 0.5491445729781423,
+        "estimatedCoherence" : 0.0,
+        "estimatedCost" : 4.338950656,
+        "admissible" : false,
+        "selected" : false
+      }, {
+        "strategy" : "s3",
+        "estimatedUtility" : 0.7916666666666666,
+        "weight" : 1.0,
+        "bonus" : 0.419258829587282,
+        "index" : 1.2109254962539486,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.0,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4a",
+        "estimatedUtility" : 0.6666666666666666,
+        "weight" : 1.0,
+        "bonus" : 0.419258829587282,
+        "index" : 1.0859254962539486,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.0,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4b",
+        "estimatedUtility" : 0.6666666666666666,
+        "weight" : 1.0,
+        "bonus" : 0.419258829587282,
+        "index" : 1.0859254962539486,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.0,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s5",
+        "estimatedUtility" : 0.75,
+        "weight" : 1.0,
+        "bonus" : 0.419258829587282,
+        "index" : 1.1692588295872821,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.0,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s6a",
+        "estimatedUtility" : 0.6666666666666666,
+        "weight" : 1.0,
+        "bonus" : 0.419258829587282,
+        "index" : 1.0859254962539486,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.0,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s6b",
+        "estimatedUtility" : 0.6666666666666666,
+        "weight" : 1.0,
+        "bonus" : 0.419258829587282,
+        "index" : 1.0859254962539486,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.0,
+        "admissible" : true,
+        "selected" : true
+      } ]
+    },
+    "Q1" : {
+      "consistent" : true,
+      "newlyUnsatisfiable" : [ ],
+      "disagreement" : false
+    },
+    "Q6" : {
+      "a" : 0.3364737550471063,
+      "b" : 0.0,
+      "dataConsistent" : true,
+      "positives" : 1156,
+      "labelled" : 3927,
+      "r" : null,
+      "regles" : 0,
+      "couvertes" : 0,
+      "descripteurs" : 0
+    },
+    "size" : {
+      "activeAxioms" : 93,
+      "objects" : 24,
+      "confirmed" : 0,
+      "tentative" : 21
+    },
+    "e37" : {
+      "candidates" : 24,
+      "quarantineBefore" : 0,
+      "strategyCalls" : 0,
+      "reinjectionCalls" : 194,
+      "unattributedReinjectionCalls" : 0,
+      "justifications" : 1,
+      "justificationCalls" : 190,
+      "sensorRealizations" : 1,
+      "sensorOracleCalls" : 0,
+      "governanceCalls" : 0,
+      "evaluationCalls" : 0,
+      "reinjectionSeconds" : 6.7708389,
+      "sensorSeconds" : 1.744001,
+      "governanceSeconds" : 0.0205707
+    }
+  }, {
+    "cycle" : 2,
+    "presentation" : "2013B",
+    "window" : 2,
+    "configuration" : {
+      "strategies" : [ "s3", "s5", "s1a", "s1b", "s4a", "s4b", "s6a", "s6b" ],
+      "policy" : {
+        "family" : null,
+        "reject" : 0.5,
+        "accept" : 0.8500000238418579,
+        "r" : 2,
+        "w" : 3
+      }
+    },
+    "validationRegles" : {
+      "evaluees" : { },
+      "invalidees" : [ ]
+    },
+    "strategies" : {
+      "s3" : {
+        "candidates" : 9,
+        "learningCpuSeconds" : 0.03125,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 1325100,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 8,
+        "retainedConcepts" : [ "Diplome", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s5" : {
+        "candidates" : 14,
+        "learningCpuSeconds" : 0.015625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 1403819200,
+        "testsRequested" : 3,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 13,
+        "retainedConcepts" : [ "Module", "Programme" ]
+      },
+      "s1a" : {
+        "candidates" : 0,
+        "learningCpuSeconds" : 0.0625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 0,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 0,
+        "retainedConcepts" : [ ]
+      },
+      "s1b" : {
+        "candidates" : 0,
+        "learningCpuSeconds" : 0.0,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 0,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 0,
+        "retainedConcepts" : [ ]
+      },
+      "s4a" : {
+        "candidates" : 0,
+        "learningCpuSeconds" : 0.0,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 0,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 0,
+        "retainedConcepts" : [ ]
+      },
+      "s4b" : {
+        "candidates" : 0,
+        "learningCpuSeconds" : 0.015625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 0,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 0,
+        "retainedConcepts" : [ ]
+      },
+      "s6a" : {
+        "candidates" : 3,
+        "learningCpuSeconds" : 0.921875,
+        "reasonerCalls" : 12,
+        "reinjectionNanos" : 2534375500,
+        "testsRequested" : 9,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 3,
+        "retainedConcepts" : [ "EtudiantASuivre" ]
+      },
+      "s6b" : {
+        "candidates" : 3,
+        "learningCpuSeconds" : 0.390625,
+        "reasonerCalls" : 11,
+        "reinjectionNanos" : 2654318800,
+        "testsRequested" : 9,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 3,
+        "retainedConcepts" : [ "EtudiantASuivre" ]
+      }
+    },
+    "maintenance" : {
+      "tests" : 39,
+      "justifications" : 0
+    },
+    "inscriptions" : 4684,
+    "reinjection" : {
+      "confirmations" : 12,
+      "retirements" : 0,
+      "newObjects" : 6,
+      "reobservations" : 23,
+      "replacements" : 0
+    },
+    "predictions" : {
+      "produites" : 6,
+      "confirmees" : 3,
+      "arbitragesCumules" : 0,
+      "reparationsCumulees" : 0
+    },
+    "sensor" : {
+      "pi:EtudiantASuivre" : 0.18258212375859434,
+      "pi:EtudiantActif" : 0.8790425261013496,
+      "pi:EvaluationEchouee" : 0.0469173641400448,
+      "pi:EnAbandon" : 0.05933282403870639,
+      "pi:Diplome" : 0.0,
+      "pi:Module" : 1.0,
+      "pi:Programme" : 1.0,
+      "pi:Decrocheur" : 0.10415075120957473,
+      "nu:Etudiant" : 0.0
+    },
+    "sensorAlarms" : [ ],
+    "policyIndicators" : {
+      "d" : 0.0,
+      "e" : 0.0,
+      "quarantine" : 15
+    },
+    "governance" : {
+      "alarm" : false,
+      "alarmedSeries" : [ ],
+      "gamma" : 0.9,
+      "next" : [ "s3", "s5", "s4a", "s4b", "s1b", "s1a", "s6b", "s6a" ],
+      "position" : 2,
+      "nextPosition" : 2,
+      "rule" : "—",
+      "evaluations" : {
+        "s3" : {
+          "candidates" : 9,
+          "conflicts" : 0,
+          "retained" : 8,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 1.0,
+          "cost" : 0.014989217926715337,
+          "utility" : 0.8415016173109926
+        },
+        "s5" : {
+          "candidates" : 14,
+          "conflicts" : 0,
+          "retained" : 13,
+          "coherence" : 1.0,
+          "coverage" : 0.25,
+          "stability" : 1.0,
+          "cost" : 0.08091355633317704,
+          "utility" : 0.8003629665500234
+        },
+        "s1a" : {
+          "candidates" : 0,
+          "conflicts" : 0,
+          "retained" : 0,
+          "coherence" : 1.0,
+          "coverage" : 0.0,
+          "stability" : 0.0,
+          "cost" : 0.008743710457250614,
+          "utility" : 0.4986884434314124
+        },
+        "s1b" : {
+          "candidates" : 0,
+          "conflicts" : 0,
+          "retained" : 0,
+          "coherence" : 1.0,
+          "coverage" : 0.0,
+          "stability" : 0.0,
+          "cost" : 0.004996405975571779,
+          "utility" : 0.49925053910366424
+        },
+        "s4a" : {
+          "candidates" : 0,
+          "conflicts" : 0,
+          "retained" : 0,
+          "coherence" : 1.0,
+          "coverage" : 0.0,
+          "stability" : 0.0,
+          "cost" : 0.0024982029877858897,
+          "utility" : 0.49962526955183206
+        },
+        "s4b" : {
+          "candidates" : 0,
+          "conflicts" : 0,
+          "retained" : 0,
+          "coherence" : 1.0,
+          "coverage" : 0.0,
+          "stability" : 0.0,
+          "cost" : 0.0024982029877858897,
+          "utility" : 0.49962526955183206
+        },
+        "s6a" : {
+          "candidates" : 3,
+          "conflicts" : 0,
+          "retained" : 3,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 0.0,
+          "cost" : 0.25644331238753665,
+          "utility" : 0.49278350314186947
+        },
+        "s6b" : {
+          "candidates" : 3,
+          "conflicts" : 0,
+          "retained" : 3,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 0.0,
+          "cost" : 0.25519421089364375,
+          "utility" : 0.4929708683659534
+        }
+      },
+      "scores" : [ {
+        "strategy" : "s1a",
+        "estimatedUtility" : 0.5782570754902171,
+        "weight" : 1.9,
+        "bonus" : 0.3420568910508689,
+        "index" : 0.920313966541086,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.05695745030910494,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s1b",
+        "estimatedUtility" : 0.578552915317718,
+        "weight" : 1.9,
+        "bonus" : 0.3420568910508689,
+        "index" : 0.9206098063685869,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.032547114462345685,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s2",
+        "estimatedUtility" : 0.12988574339086031,
+        "weight" : 0.9,
+        "bonus" : 0.49699714034414655,
+        "index" : 0.6268828837350069,
+        "estimatedCoherence" : 0.0,
+        "estimatedCost" : 4.338950656,
+        "admissible" : false,
+        "selected" : false
+      }, {
+        "strategy" : "s3",
+        "estimatedUtility" : 0.8178955880584171,
+        "weight" : 1.9,
+        "bonus" : 0.3420568910508689,
+        "index" : 1.1599524791092861,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.09764134338703705,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4a",
+        "estimatedUtility" : 0.5787501418693853,
+        "weight" : 1.9,
+        "bonus" : 0.3420568910508689,
+        "index" : 0.9208070329202542,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.016273557231172842,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4b",
+        "estimatedUtility" : 0.5787501418693853,
+        "weight" : 1.9,
+        "bonus" : 0.3420568910508689,
+        "index" : 0.9208070329202542,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.016273557231172842,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s5",
+        "estimatedUtility" : 0.7765068245000124,
+        "weight" : 1.9,
+        "bonus" : 0.3420568910508689,
+        "index" : 1.1185637155508812,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.5270794231707713,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s6a",
+        "estimatedUtility" : 0.5751492121799313,
+        "weight" : 1.9,
+        "bonus" : 0.3420568910508689,
+        "index" : 0.9172061032308002,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 1.6704987309252968,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s6b",
+        "estimatedUtility" : 0.5752478254557649,
+        "weight" : 1.9,
+        "bonus" : 0.3420568910508689,
+        "index" : 0.9173047165066338,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 1.6623619523097104,
+        "admissible" : true,
+        "selected" : true
+      } ]
+    },
+    "Q1" : {
+      "consistent" : true,
+      "newlyUnsatisfiable" : [ ],
+      "disagreement" : false
+    },
+    "Q6" : {
+      "a" : 0.572002007024586,
+      "b" : 0.616,
+      "dataConsistent" : true,
+      "positives" : 1287,
+      "labelled" : 3694,
+      "r" : null,
+      "regles" : 0,
+      "couvertes" : 0,
+      "descripteurs" : 0
+    },
+    "size" : {
+      "activeAxioms" : 806,
+      "objects" : 30,
+      "confirmed" : 12,
+      "tentative" : 15
+    },
+    "e37" : {
+      "candidates" : 29,
+      "quarantineBefore" : 21,
+      "strategyCalls" : 0,
+      "reinjectionCalls" : 24,
+      "unattributedReinjectionCalls" : 0,
+      "justifications" : 0,
+      "justificationCalls" : 0,
+      "sensorRealizations" : 1,
+      "sensorOracleCalls" : 0,
+      "governanceCalls" : 0,
+      "evaluationCalls" : 0,
+      "reinjectionSeconds" : 7.3587328,
+      "sensorSeconds" : 1.1548451,
+      "governanceSeconds" : 9.893E-4
+    }
+  }, {
+    "cycle" : 3,
+    "presentation" : "2013B",
+    "window" : 3,
+    "configuration" : {
+      "strategies" : [ "s3", "s5", "s4a", "s4b", "s1b", "s1a", "s6b", "s6a" ],
+      "policy" : {
+        "family" : null,
+        "reject" : 0.5,
+        "accept" : 0.8500000238418579,
+        "r" : 2,
+        "w" : 3
+      }
+    },
+    "validationRegles" : {
+      "evaluees" : { },
+      "invalidees" : [ ]
+    },
+    "strategies" : {
+      "s3" : {
+        "candidates" : 9,
+        "learningCpuSeconds" : 0.078125,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 950200,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 8,
+        "retainedConcepts" : [ "Diplome", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s5" : {
+        "candidates" : 12,
+        "learningCpuSeconds" : 0.015625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 792698400,
+        "testsRequested" : 3,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 11,
+        "retainedConcepts" : [ "Module", "Programme" ]
+      },
+      "s4a" : {
+        "candidates" : 1,
+        "learningCpuSeconds" : 0.0,
+        "reasonerCalls" : 5,
+        "reinjectionNanos" : 937368500,
+        "testsRequested" : 3,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 1,
+        "retainedConcepts" : [ "EtudiantASuivre", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s4b" : {
+        "candidates" : 1,
+        "learningCpuSeconds" : 0.0,
+        "reasonerCalls" : 4,
+        "reinjectionNanos" : 1010333600,
+        "testsRequested" : 3,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 1,
+        "retainedConcepts" : [ "EtudiantASuivre", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s1b" : {
+        "candidates" : 2,
+        "learningCpuSeconds" : 0.046875,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 383000,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 2,
+        "retainedConcepts" : [ "Diplome" ]
+      },
+      "s1a" : {
+        "candidates" : 3,
+        "learningCpuSeconds" : 0.03125,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 908600,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 3,
+        "retainedConcepts" : [ "Diplome" ]
+      },
+      "s6b" : {
+        "candidates" : 3,
+        "learningCpuSeconds" : 0.4375,
+        "reasonerCalls" : 11,
+        "reinjectionNanos" : 3122708100,
+        "testsRequested" : 9,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 3,
+        "retainedConcepts" : [ "EtudiantASuivre" ]
+      },
+      "s6a" : {
+        "candidates" : 3,
+        "learningCpuSeconds" : 0.359375,
+        "reasonerCalls" : 12,
+        "reinjectionNanos" : 2813978700,
+        "testsRequested" : 9,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 3,
+        "retainedConcepts" : [ "EtudiantASuivre" ]
+      }
+    },
+    "maintenance" : {
+      "tests" : 19,
+      "justifications" : 0
+    },
+    "inscriptions" : 4684,
+    "reinjection" : {
+      "confirmations" : 4,
+      "retirements" : 6,
+      "newObjects" : 13,
+      "reobservations" : 21,
+      "replacements" : 6
+    },
+    "predictions" : {
+      "produites" : 6,
+      "confirmees" : 3,
+      "arbitragesCumules" : 0,
+      "reparationsCumulees" : 0
+    },
+    "sensor" : {
+      "pi:EtudiantASuivre" : 0.24796968056307525,
+      "pi:EtudiantActif" : 0.8175419599350298,
+      "pi:EvaluationEchouee" : 0.045124899274778404,
+      "pi:EnAbandon" : 0.06253383865728208,
+      "pi:Diplome" : 0.0,
+      "pi:Module" : 1.0,
+      "pi:Programme" : 1.0,
+      "pi:Decrocheur" : 0.1621548456957228,
+      "nu:Etudiant" : 0.0
+    },
+    "sensorAlarms" : [ ],
+    "policyIndicators" : {
+      "d" : 0.0,
+      "e" : 0.0,
+      "quarantine" : 21
+    },
+    "governance" : {
+      "alarm" : false,
+      "alarmedSeries" : [ ],
+      "gamma" : 0.9,
+      "next" : [ "s3", "s5", "s4a", "s4b", "s1b", "s1a", "s6b" ],
+      "position" : 2,
+      "nextPosition" : 2,
+      "rule" : "—",
+      "evaluations" : {
+        "s3" : {
+          "candidates" : 9,
+          "conflicts" : 0,
+          "retained" : 8,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 1.0,
+          "cost" : 0.029978435853430675,
+          "utility" : 0.8392532346219854
+        },
+        "s5" : {
+          "candidates" : 12,
+          "conflicts" : 0,
+          "retained" : 11,
+          "coherence" : 1.0,
+          "coverage" : 0.25,
+          "stability" : 0.8461538461538461,
+          "cost" : 0.08092604734811597,
+          "utility" : 0.7618995544362441
+        },
+        "s4a" : {
+          "candidates" : 1,
+          "conflicts" : 0,
+          "retained" : 1,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 0.0,
+          "cost" : 0.08589747129380988,
+          "utility" : 0.5808653793059285
+        },
+        "s4b" : {
+          "candidates" : 1,
+          "conflicts" : 0,
+          "retained" : 1,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 0.0,
+          "cost" : 0.08589747129380988,
+          "utility" : 0.5808653793059285
+        },
+        "s1b" : {
+          "candidates" : 2,
+          "conflicts" : 0,
+          "retained" : 2,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 0.0,
+          "cost" : 0.009992811951143559,
+          "utility" : 0.5297510782073285
+        },
+        "s1a" : {
+          "candidates" : 3,
+          "conflicts" : 0,
+          "retained" : 3,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 0.0,
+          "cost" : 0.017487420914501228,
+          "utility" : 0.5286268868628248
+        },
+        "s6b" : {
+          "candidates" : 3,
+          "conflicts" : 0,
+          "retained" : 3,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 0.0,
+          "cost" : 0.2676852258325732,
+          "utility" : 0.491097216125114
+        },
+        "s6a" : {
+          "candidates" : 3,
+          "conflicts" : 0,
+          "retained" : 3,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 0.0,
+          "cost" : 0.27018342882035906,
+          "utility" : 0.4907224856769461
+        }
+      },
+      "scores" : [ {
+        "strategy" : "s1a",
+        "estimatedUtility" : 0.5599433527494819,
+        "weight" : 2.71,
+        "bonus" : 0.30314809581976687,
+        "index" : 0.8630914485692488,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.11580647645873365,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s1b",
+        "estimatedUtility" : 0.5605448573434045,
+        "weight" : 2.71,
+        "bonus" : 0.30314809581976687,
+        "index" : 0.8636929531631714,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.06617512940499067,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s2",
+        "estimatedUtility" : 0.12988574339086031,
+        "weight" : 0.81,
+        "bonus" : 0.5544941653031009,
+        "index" : 0.6843799086939613,
+        "estimatedCoherence" : 0.0,
+        "estimatedCost" : 4.338950656,
+        "admissible" : false,
+        "selected" : false
+      }, {
+        "strategy" : "s3",
+        "estimatedUtility" : 0.8257766384508778,
+        "weight" : 2.71,
+        "bonus" : 0.30314809581976687,
+        "index" : 1.1289247342706448,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.198525388214972,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4a",
+        "estimatedUtility" : 0.5795306722887739,
+        "weight" : 2.71,
+        "bonus" : 0.30314809581976687,
+        "index" : 0.8826787681085407,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.40256959615296367,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4b",
+        "estimatedUtility" : 0.5795306722887739,
+        "weight" : 2.71,
+        "bonus" : 0.30314809581976687,
+        "index" : 0.8826787681085407,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.40256959615296367,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s5",
+        "estimatedUtility" : 0.7711166879451163,
+        "weight" : 2.71,
+        "bonus" : 0.30314809581976687,
+        "index" : 1.074264783764883,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.7021812975794024,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s6a",
+        "estimatedUtility" : 0.5439954385625936,
+        "weight" : 2.71,
+        "bonus" : 0.30314809581976687,
+        "index" : 0.8471435343823605,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 2.288029185131394,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s6b",
+        "estimatedUtility" : 0.5441959400939012,
+        "weight" : 2.71,
+        "bonus" : 0.30314809581976687,
+        "index" : 0.847344035913668,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 2.2714854027801463,
+        "admissible" : true,
+        "selected" : true
+      } ]
+    },
+    "Q1" : {
+      "consistent" : true,
+      "newlyUnsatisfiable" : [ ],
+      "disagreement" : false
+    },
+    "Q6" : {
+      "a" : 0.6562360303978543,
+      "b" : 0.6345878989995236,
+      "dataConsistent" : true,
+      "positives" : 1337,
+      "labelled" : 3463,
+      "r" : null,
+      "regles" : 0,
+      "couvertes" : 0,
+      "descripteurs" : 0
+    },
+    "size" : {
+      "activeAxioms" : 855,
+      "objects" : 43,
+      "confirmed" : 13,
+      "tentative" : 21
+    },
+    "e37" : {
+      "candidates" : 34,
+      "quarantineBefore" : 15,
+      "strategyCalls" : 0,
+      "reinjectionCalls" : 33,
+      "unattributedReinjectionCalls" : 0,
+      "justifications" : 0,
+      "justificationCalls" : 0,
+      "sensorRealizations" : 1,
+      "sensorOracleCalls" : 0,
+      "governanceCalls" : 0,
+      "evaluationCalls" : 0,
+      "reinjectionSeconds" : 9.491504,
+      "sensorSeconds" : 1.0410759,
+      "governanceSeconds" : 0.001841
+    }
+  }, {
+    "cycle" : 4,
+    "presentation" : "2013B",
+    "window" : 4,
+    "configuration" : {
+      "strategies" : [ "s3", "s5", "s4a", "s4b", "s1b", "s1a", "s6b" ],
+      "policy" : {
+        "family" : null,
+        "reject" : 0.5,
+        "accept" : 0.8500000238418579,
+        "r" : 2,
+        "w" : 3
+      }
+    },
+    "validationRegles" : {
+      "evaluees" : { },
+      "invalidees" : [ ]
+    },
+    "strategies" : {
+      "s3" : {
+        "candidates" : 9,
+        "learningCpuSeconds" : 0.09375,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 915500,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 9,
+        "retainedConcepts" : [ "Diplome", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s5" : {
+        "candidates" : 12,
+        "learningCpuSeconds" : 0.015625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 554234200,
+        "testsRequested" : 3,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 11,
+        "retainedConcepts" : [ "Module", "Programme" ]
+      },
+      "s4a" : {
+        "candidates" : 1,
+        "learningCpuSeconds" : 0.0,
+        "reasonerCalls" : 1,
+        "reinjectionNanos" : 658761300,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 1,
+        "retainedConcepts" : [ "EtudiantASuivre", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s4b" : {
+        "candidates" : 1,
+        "learningCpuSeconds" : 0.0,
+        "reasonerCalls" : 1,
+        "reinjectionNanos" : 627498800,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 1,
+        "retainedConcepts" : [ "EtudiantASuivre", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s1b" : {
+        "candidates" : 2,
+        "learningCpuSeconds" : 0.03125,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 117100,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 2,
+        "retainedConcepts" : [ "Diplome" ]
+      },
+      "s1a" : {
+        "candidates" : 5,
+        "learningCpuSeconds" : 0.0625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 644300,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 5,
+        "retainedConcepts" : [ "Diplome" ]
+      },
+      "s6b" : {
+        "candidates" : 0,
+        "learningCpuSeconds" : 0.0,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 3100,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 0,
+        "retainedConcepts" : [ ]
+      }
+    },
+    "sqlState" : {
+      "structures" : [ ],
+      "withoutSqlEffect" : {
+        "DescriptionCorrespondence" : 2,
+        "RealizationCorrespondence" : 2
+      },
+      "notEvaluable" : [ ]
+    },
+    "appliedStatistics" : [ {
+      "quantity" : "mediane:moyenne_scores_mi_presentation",
+      "kind" : "distribution"
+    }, {
+      "quantity" : "selectivite:W2-02:imd=0-10%",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "selectivite:W2-02:conjointe",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "selectivite:W2-02:etudes=LowerThanALevel",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "selectivite:W2-02:region=Scotland",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "selectivite:W2-01:clics_s1_3<30",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "selectivite:W2-01:conjointe",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "selectivite:W2-01:premierTMA<40",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "regle:EtudiantInactif=>PreditARisque",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "regle:ActiviteReguliere=>PreditSansSuivi",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "regle:ActiviteReguliere&ChargeElevee=>PreditSansSuivi",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "regle:EvaluationReussie=>PreditSansSuivi",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "regle:ChargeElevee&EvaluationReussie=>PreditSansSuivi",
+      "kind" : "correlation"
+    } ],
+    "maintenance" : {
+      "tests" : 29,
+      "justifications" : 0
+    },
+    "inscriptions" : 4684,
+    "reinjection" : {
+      "confirmations" : 7,
+      "retirements" : 0,
+      "newObjects" : 2,
+      "reobservations" : 28,
+      "replacements" : 0
+    },
+    "predictions" : {
+      "produites" : 0,
+      "confirmees" : 0,
+      "arbitragesCumules" : 0,
+      "reparationsCumulees" : 0
+    },
+    "sensor" : {
+      "pi:EtudiantASuivre" : 0.07450187698527289,
+      "pi:EtudiantActif" : 0.764366156511695,
+      "pi:EvaluationEchouee" : 0.052002390914524806,
+      "pi:EnAbandon" : 0.036673404562518046,
+      "pi:Diplome" : 0.6049667917990182,
+      "pi:Module" : 1.0,
+      "pi:Programme" : 1.0,
+      "pi:Decrocheur" : 0.0,
+      "nu:Etudiant" : 0.0
+    },
+    "sensorAlarms" : [ ],
+    "policyIndicators" : {
+      "d" : 0.0,
+      "e" : 0.0,
+      "quarantine" : 17
+    },
+    "governance" : {
+      "alarm" : false,
+      "alarmedSeries" : [ ],
+      "gamma" : 0.9,
+      "next" : [ "s5", "s3", "s4a", "s4b", "s1b", "s6a", "s1a" ],
+      "position" : 2,
+      "nextPosition" : 2,
+      "rule" : "—",
+      "evaluations" : {
+        "s3" : {
+          "candidates" : 9,
+          "conflicts" : 0,
+          "retained" : 9,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 0.8888888888888888,
+          "cost" : 0.044967653780146014,
+          "utility" : 0.8092270741552003
+        },
+        "s5" : {
+          "candidates" : 12,
+          "conflicts" : 0,
+          "retained" : 11,
+          "coherence" : 1.0,
+          "coverage" : 0.25,
+          "stability" : 1.0,
+          "cost" : 0.0809385383630549,
+          "utility" : 0.8003592192455418
+        },
+        "s4a" : {
+          "candidates" : 1,
+          "conflicts" : 0,
+          "retained" : 1,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 1.0,
+          "cost" : 0.007494608963357669,
+          "utility" : 0.8426258086554963
+        },
+        "s4b" : {
+          "candidates" : 1,
+          "conflicts" : 0,
+          "retained" : 1,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 1.0,
+          "cost" : 0.007494608963357669,
+          "utility" : 0.8426258086554963
+        },
+        "s1b" : {
+          "candidates" : 2,
+          "conflicts" : 0,
+          "retained" : 2,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 1.0,
+          "cost" : 0.014989217926715337,
+          "utility" : 0.7790016173109926
+        },
+        "s1a" : {
+          "candidates" : 5,
+          "conflicts" : 0,
+          "retained" : 5,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 0.6,
+          "cost" : 0.02623113137175184,
+          "utility" : 0.6773153302942372
+        },
+        "s6b" : {
+          "candidates" : 0,
+          "conflicts" : 0,
+          "retained" : 0,
+          "coherence" : 1.0,
+          "coverage" : 0.0,
+          "stability" : 0.0,
+          "cost" : 0.03747304481678834,
+          "utility" : 0.4943790432774817
+        }
+      },
+      "scores" : [ {
+        "strategy" : "s1a",
+        "estimatedUtility" : 0.5940730350829379,
+        "weight" : 3.439,
+        "bonus" : 0.2772658931222012,
+        "index" : 0.871338928205139,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.17653662775363463,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s1b",
+        "estimatedUtility" : 0.6240681955136832,
+        "weight" : 3.439,
+        "bonus" : 0.2772658931222012,
+        "index" : 0.9013340886358844,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.10087807300207695,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s2",
+        "estimatedUtility" : 0.12988574339086031,
+        "weight" : 0.7290000000000001,
+        "bonus" : 0.6022111238854362,
+        "index" : 0.7320968672762965,
+        "estimatedCoherence" : 0.0,
+        "estimatedCost" : 4.338950656,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s3",
+        "estimatedUtility" : 0.7773503379140598,
+        "weight" : 3.439,
+        "bonus" : 0.2772658931222012,
+        "index" : 1.054616231036261,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.30263421900623083,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4a",
+        "estimatedUtility" : 0.6560340559371376,
+        "weight" : 3.439,
+        "bonus" : 0.2772658931222012,
+        "index" : 0.9332999490593388,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.3124822684602395,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4b",
+        "estimatedUtility" : 0.6560340559371376,
+        "weight" : 3.439,
+        "bonus" : 0.2772658931222012,
+        "index" : 0.9332999490593388,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.3124822684602395,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s5",
+        "estimatedUtility" : 0.7796198956509686,
+        "weight" : 3.439,
+        "bonus" : 0.2772658931222012,
+        "index" : 1.0568857887731697,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.7892934825263217,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s6a",
+        "estimatedUtility" : 0.5439954385625936,
+        "weight" : 2.439,
+        "bonus" : 0.32923548507955913,
+        "index" : 0.8732309236421527,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 2.2880291851313936,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s6b",
+        "estimatedUtility" : 0.5297100730347504,
+        "weight" : 3.439,
+        "bonus" : 0.2772658931222012,
+        "index" : 0.8069759661569516,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 1.7458416046726382,
+        "admissible" : true,
+        "selected" : false
+      } ]
+    },
+    "Q1" : {
+      "consistent" : true,
+      "newlyUnsatisfiable" : [ ],
+      "disagreement" : false
+    },
+    "Q6" : {
+      "a" : null,
+      "b" : null
+    },
+    "size" : {
+      "activeAxioms" : 855,
+      "objects" : 45,
+      "confirmed" : 20,
+      "tentative" : 17
+    },
+    "e37" : {
+      "candidates" : 30,
+      "quarantineBefore" : 21,
+      "strategyCalls" : 0,
+      "reinjectionCalls" : 7,
+      "unattributedReinjectionCalls" : 0,
+      "justifications" : 0,
+      "justificationCalls" : 0,
+      "sensorRealizations" : 1,
+      "sensorOracleCalls" : 0,
+      "governanceCalls" : 0,
+      "evaluationCalls" : 0,
+      "reinjectionSeconds" : 5.0602099,
+      "sensorSeconds" : 0.9215845,
+      "governanceSeconds" : 0.0038298
+    }
+  }, {
+    "cycle" : 5,
+    "presentation" : "2013J",
+    "window" : 1,
+    "configuration" : {
+      "strategies" : [ "s5", "s3", "s4a", "s4b", "s1b", "s6a", "s1a" ],
+      "policy" : {
+        "family" : null,
+        "reject" : 0.5,
+        "accept" : 0.8500000238418579,
+        "r" : 2,
+        "w" : 3
+      }
+    },
+    "validationRegles" : {
+      "evaluees" : { },
+      "invalidees" : [ ]
+    },
+    "strategies" : {
+      "s5" : {
+        "candidates" : 12,
+        "learningCpuSeconds" : 0.015625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 1809147100,
+        "testsRequested" : 3,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 11,
+        "retainedConcepts" : [ "Module", "Programme" ]
+      },
+      "s3" : {
+        "candidates" : 9,
+        "learningCpuSeconds" : 13.5625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 3093300,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 8,
+        "retainedConcepts" : [ "Diplome", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s4a" : {
+        "candidates" : 1,
+        "learningCpuSeconds" : 0.0,
+        "reasonerCalls" : 4,
+        "reinjectionNanos" : 1822065900,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 1,
+        "retainedConcepts" : [ "EtudiantASuivre", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s4b" : {
+        "candidates" : 1,
+        "learningCpuSeconds" : 0.0,
+        "reasonerCalls" : 1,
+        "reinjectionNanos" : 1818434400,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 1,
+        "retainedConcepts" : [ "EtudiantASuivre", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s1b" : {
+        "candidates" : 2,
+        "learningCpuSeconds" : 0.03125,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 66300,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 2,
+        "retainedConcepts" : [ "Diplome" ]
+      },
+      "s6a" : {
+        "candidates" : 6,
+        "learningCpuSeconds" : 0.921875,
+        "reasonerCalls" : 24,
+        "reinjectionNanos" : 11790543700,
+        "testsRequested" : 18,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 6,
+        "retainedConcepts" : [ "EtudiantASuivre" ]
+      },
+      "s1a" : {
+        "candidates" : 5,
+        "learningCpuSeconds" : 0.03125,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 361800,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 5,
+        "retainedConcepts" : [ "Diplome" ]
+      }
+    },
+    "maintenance" : {
+      "tests" : 23,
+      "justifications" : 0
+    },
+    "inscriptions" : 8845,
+    "reinjection" : {
+      "confirmations" : 8,
+      "retirements" : 3,
+      "newObjects" : 12,
+      "reobservations" : 24,
+      "replacements" : 3
+    },
+    "predictions" : {
+      "produites" : 6,
+      "confirmees" : 6,
+      "arbitragesCumules" : 0,
+      "reparationsCumulees" : 0
+    },
+    "sensor" : {
+      "pi:EtudiantASuivre" : 0.04997173544375353,
+      "pi:EtudiantActif" : 0.8963256076879593,
+      "pi:EvaluationEchouee" : 0.019365390906117108,
+      "pi:EnAbandon" : 0.16404748445449407,
+      "pi:Diplome" : 0.0,
+      "pi:Module" : 1.0,
+      "pi:Programme" : 1.0,
+      "pi:Decrocheur" : 0.019672131147540985,
+      "nu:Etudiant" : 0.0
+    },
+    "sensorAlarms" : [ ],
+    "policyIndicators" : {
+      "d" : 0.0,
+      "e" : 0.0,
+      "quarantine" : 17
+    },
+    "governance" : {
+      "alarm" : false,
+      "alarmedSeries" : [ ],
+      "gamma" : 0.9,
+      "next" : [ "s5", "s3", "s4a", "s4b", "s1b", "s6b", "s1a" ],
+      "position" : 2,
+      "nextPosition" : 2,
+      "rule" : "—",
+      "evaluations" : {
+        "s5" : {
+          "candidates" : 12,
+          "conflicts" : 0,
+          "retained" : 11,
+          "coherence" : 1.0,
+          "coverage" : 0.25,
+          "stability" : 1.0,
+          "cost" : 0.08095102937799381,
+          "utility" : 0.8003573455933009
+        },
+        "s3" : {
+          "candidates" : 9,
+          "conflicts" : 0,
+          "retained" : 8,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 0.21428571428571427,
+          "cost" : 0.05995687170686135,
+          "utility" : 0.6383278978153993
+        },
+        "s4a" : {
+          "candidates" : 1,
+          "conflicts" : 0,
+          "retained" : 1,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 1.0,
+          "cost" : 0.009992811951143559,
+          "utility" : 0.8422510782073285
+        },
+        "s4b" : {
+          "candidates" : 1,
+          "conflicts" : 0,
+          "retained" : 1,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 1.0,
+          "cost" : 0.009992811951143559,
+          "utility" : 0.8422510782073285
+        },
+        "s1b" : {
+          "candidates" : 2,
+          "conflicts" : 0,
+          "retained" : 2,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 1.0,
+          "cost" : 0.019985623902287118,
+          "utility" : 0.778252156414657
+        },
+        "s6a" : {
+          "candidates" : 6,
+          "conflicts" : 0,
+          "retained" : 6,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 0.0,
+          "cost" : 0.5403668576407181,
+          "utility" : 0.45019497135389225
+        },
+        "s1a" : {
+          "candidates" : 5,
+          "conflicts" : 0,
+          "retained" : 5,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 1.0,
+          "cost" : 0.034974841829002457,
+          "utility" : 0.7760037737256495
+        }
+      },
+      "scores" : [ {
+        "strategy" : "s1a",
+        "estimatedUtility" : 0.6384994809921248,
+        "weight" : 4.0951,
+        "bonus" : 0.2596302301578015,
+        "index" : 0.8981297111499263,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.23913338841773632,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s1b",
+        "estimatedUtility" : 0.6617190369829937,
+        "weight" : 4.0951,
+        "bonus" : 0.2596302301578015,
+        "index" : 0.9213492671407952,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.13664765052442077,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s2",
+        "estimatedUtility" : 0.12988574339086031,
+        "weight" : 0.6561000000000001,
+        "bonus" : 0.6486381602052568,
+        "index" : 0.7785239035961171,
+        "estimatedCoherence" : 0.0,
+        "estimatedCost" : 4.338950656,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s3",
+        "estimatedUtility" : 0.7461311991148745,
+        "weight" : 4.0951,
+        "bonus" : 0.2596302301578015,
+        "index" : 1.005761429272676,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.4099429515732623,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4a",
+        "estimatedUtility" : 0.70150718779477,
+        "weight" : 4.0951,
+        "bonus" : 0.2596302301578015,
+        "index" : 0.9611374179525715,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2663775986100952,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4b",
+        "estimatedUtility" : 0.70150718779477,
+        "weight" : 4.0951,
+        "bonus" : 0.2596302301578015,
+        "index" : 0.9611374179525715,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2663775986100952,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s5",
+        "estimatedUtility" : 0.7846838623287865,
+        "weight" : 4.0951,
+        "bonus" : 0.2596302301578015,
+        "index" : 1.0443140924865881,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.8412143679452936,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s6a",
+        "estimatedUtility" : 0.5736499579845463,
+        "weight" : 3.1951,
+        "bonus" : 0.293930928432978,
+        "index" : 0.8675808864175243,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 3.6651326681260565,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s6b",
+        "estimatedUtility" : 0.6218464842970752,
+        "weight" : 3.0951,
+        "bonus" : 0.29864150904768977,
+        "index" : 0.9204879933447649,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 1.7458416046726384,
+        "admissible" : true,
+        "selected" : true
+      } ]
+    },
+    "Q1" : {
+      "consistent" : true,
+      "newlyUnsatisfiable" : [ ],
+      "disagreement" : false
+    },
+    "Q6" : {
+      "a" : 0.25759520753102266,
+      "b" : 0.4868421052631579,
+      "dataConsistent" : true,
+      "positives" : 1911,
+      "labelled" : 7394,
+      "r" : 0.7760241107189594,
+      "regles" : 7,
+      "couvertes" : 25217,
+      "descripteurs" : 7
+    },
+    "size" : {
+      "activeAxioms" : 2440,
+      "objects" : 57,
+      "confirmed" : 28,
+      "tentative" : 17
+    },
+    "e37" : {
+      "candidates" : 36,
+      "quarantineBefore" : 17,
+      "strategyCalls" : 0,
+      "reinjectionCalls" : 31,
+      "unattributedReinjectionCalls" : 0,
+      "justifications" : 0,
+      "justificationCalls" : 0,
+      "sensorRealizations" : 1,
+      "sensorOracleCalls" : 0,
+      "governanceCalls" : 0,
+      "evaluationCalls" : 0,
+      "reinjectionSeconds" : 21.4709255,
+      "sensorSeconds" : 3.4213176,
+      "governanceSeconds" : 0.0041837
+    }
+  }, {
+    "cycle" : 6,
+    "presentation" : "2013J",
+    "window" : 2,
+    "configuration" : {
+      "strategies" : [ "s5", "s3", "s4a", "s4b", "s1b", "s6b", "s1a" ],
+      "policy" : {
+        "family" : null,
+        "reject" : 0.5,
+        "accept" : 0.8500000238418579,
+        "r" : 2,
+        "w" : 3
+      }
+    },
+    "validationRegles" : {
+      "evaluees" : {
+        "s1a-3-1" : 0.7144994034436678,
+        "s1a-3-2" : 0.7868519972399306,
+        "s1a-3-3" : 0.7331205254654941,
+        "s1a-4-4" : 0.6189053615816895,
+        "s1a-4-5" : 0.7440894205961783,
+        "s1b-3-1" : 0.793049354460701,
+        "s1b-3-2" : 0.7425998567003422
+      },
+      "invalidees" : [ ]
+    },
+    "strategies" : {
+      "s5" : {
+        "candidates" : 12,
+        "learningCpuSeconds" : 0.03125,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 2369246200,
+        "testsRequested" : 3,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 11,
+        "retainedConcepts" : [ "Module", "Programme" ]
+      },
+      "s3" : {
+        "candidates" : 9,
+        "learningCpuSeconds" : 0.03125,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 6968200,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 9,
+        "retainedConcepts" : [ "Diplome", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s4a" : {
+        "candidates" : 1,
+        "learningCpuSeconds" : 0.0,
+        "reasonerCalls" : 4,
+        "reinjectionNanos" : 2520285300,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 1,
+        "retainedConcepts" : [ "EtudiantASuivre", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s4b" : {
+        "candidates" : 1,
+        "learningCpuSeconds" : 0.015625,
+        "reasonerCalls" : 1,
+        "reinjectionNanos" : 2373018300,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 1,
+        "retainedConcepts" : [ "EtudiantASuivre", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s1b" : {
+        "candidates" : 2,
+        "learningCpuSeconds" : 0.015625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 581700,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 2,
+        "retainedConcepts" : [ "Diplome" ]
+      },
+      "s6b" : {
+        "candidates" : 6,
+        "learningCpuSeconds" : 0.90625,
+        "reasonerCalls" : 25,
+        "reinjectionNanos" : 13589920000,
+        "testsRequested" : 18,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 6,
+        "retainedConcepts" : [ "EtudiantASuivre" ]
+      },
+      "s1a" : {
+        "candidates" : 3,
+        "learningCpuSeconds" : 0.03125,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 838700,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 3,
+        "retainedConcepts" : [ "Diplome" ]
+      }
+    },
+    "maintenance" : {
+      "tests" : 23,
+      "justifications" : 0
+    },
+    "inscriptions" : 8845,
+    "reinjection" : {
+      "confirmations" : 10,
+      "retirements" : 5,
+      "newObjects" : 7,
+      "reobservations" : 27,
+      "replacements" : 3
+    },
+    "predictions" : {
+      "produites" : 6,
+      "confirmees" : 6,
+      "arbitragesCumules" : 0,
+      "reparationsCumulees" : 0
+    },
+    "sensor" : {
+      "pi:EtudiantASuivre" : 0.1591831214498242,
+      "pi:EtudiantActif" : 0.8761157695428726,
+      "pi:EvaluationEchouee" : 0.032535119004294344,
+      "pi:EnAbandon" : 0.059642953746280765,
+      "pi:Diplome" : 0.0,
+      "pi:Module" : 1.0,
+      "pi:Programme" : 1.0,
+      "pi:Decrocheur" : 0.105220449012713,
+      "nu:Etudiant" : 0.0
+    },
+    "sensorAlarms" : [ ],
+    "policyIndicators" : {
+      "d" : 0.04878048780487805,
+      "e" : 0.0,
+      "quarantine" : 16
+    },
+    "governance" : {
+      "alarm" : false,
+      "alarmedSeries" : [ ],
+      "gamma" : 0.9,
+      "next" : [ "s5", "s3", "s4b", "s1a", "s1b", "s4a" ],
+      "position" : 2,
+      "nextPosition" : 2,
+      "rule" : "—",
+      "evaluations" : {
+        "s5" : {
+          "candidates" : 12,
+          "conflicts" : 0,
+          "retained" : 11,
+          "coherence" : 1.0,
+          "coverage" : 0.25,
+          "stability" : 1.0,
+          "cost" : 0.08097461670231808,
+          "utility" : 0.8003538074946522
+        },
+        "s3" : {
+          "candidates" : 9,
+          "conflicts" : 0,
+          "retained" : 9,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 0.8888888888888888,
+          "cost" : 0.08826166089597261,
+          "utility" : 0.8027329730878263
+        },
+        "s4a" : {
+          "candidates" : 1,
+          "conflicts" : 0,
+          "retained" : 1,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 1.0,
+          "cost" : 0.014710276815995436,
+          "utility" : 0.8415434584776007
+        },
+        "s4b" : {
+          "candidates" : 1,
+          "conflicts" : 0,
+          "retained" : 1,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 1.0,
+          "cost" : 0.014710276815995436,
+          "utility" : 0.8415434584776007
+        },
+        "s1b" : {
+          "candidates" : 2,
+          "conflicts" : 0,
+          "retained" : 2,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 1.0,
+          "cost" : 0.02942055363199087,
+          "utility" : 0.7768369169552013
+        },
+        "s6b" : {
+          "candidates" : 6,
+          "conflicts" : 0,
+          "retained" : 6,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 0.0,
+          "cost" : 0.5589577759894058,
+          "utility" : 0.4474063336015891
+        },
+        "s1a" : {
+          "candidates" : 3,
+          "conflicts" : 0,
+          "retained" : 3,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 0.6,
+          "cost" : 0.05148596885598403,
+          "utility" : 0.6735271046716024
+        }
+      },
+      "scores" : [ {
+        "strategy" : "s1a",
+        "estimatedUtility" : 0.5837307366047015,
+        "weight" : 4.68559,
+        "bonus" : 0.2467385406378839,
+        "index" : 0.8304692772425855,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.32409561322165786,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s1b",
+        "estimatedUtility" : 0.5831128560865481,
+        "weight" : 4.68559,
+        "bonus" : 0.2467385406378839,
+        "index" : 0.829851396724432,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.1851974932695188,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s2",
+        "estimatedUtility" : 0.1298857433908603,
+        "weight" : 0.5904900000000002,
+        "bonus" : 0.6950448987473126,
+        "index" : 0.8249306421381728,
+        "estimatedCoherence" : 0.0,
+        "estimatedCost" : 4.338950655999999,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s3",
+        "estimatedUtility" : 0.7338549312981867,
+        "weight" : 4.68559,
+        "bonus" : 0.2467385406378839,
+        "index" : 0.9805934719360706,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.5555924798085564,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4a",
+        "estimatedUtility" : 0.5739386264373614,
+        "weight" : 4.68559,
+        "bonus" : 0.2467385406378839,
+        "index" : 0.8206771670752453,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.24838382525094874,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4b",
+        "estimatedUtility" : 0.7313937699931337,
+        "weight" : 4.68559,
+        "bonus" : 0.2467385406378839,
+        "index" : 0.9781323106310176,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.24838382525094874,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s5",
+        "estimatedUtility" : 0.7880281466485554,
+        "weight" : 4.68559,
+        "bonus" : 0.2467385406378839,
+        "index" : 1.0347666872864392,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.8755733852848295,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s6a",
+        "estimatedUtility" : 0.5809091665792404,
+        "weight" : 2.8755900000000003,
+        "bonus" : 0.3149601810765421,
+        "index" : 0.8958693476557825,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 3.6651326681260565,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s6b",
+        "estimatedUtility" : 0.6084798889256449,
+        "weight" : 3.78559,
+        "bonus" : 0.274506318868787,
+        "index" : 0.8829862077944319,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 3.112145667498522,
+        "admissible" : true,
+        "selected" : false
+      } ]
+    },
+    "Q1" : {
+      "consistent" : true,
+      "newlyUnsatisfiable" : [ ],
+      "disagreement" : false
+    },
+    "Q6" : {
+      "a" : 0.5571062375391627,
+      "b" : 0.6529088913282107,
+      "dataConsistent" : true,
+      "positives" : 2349,
+      "labelled" : 6953,
+      "r" : 0.7824893516327497,
+      "regles" : 7,
+      "couvertes" : 21130,
+      "descripteurs" : 7
+    },
+    "size" : {
+      "activeAxioms" : 2428,
+      "objects" : 64,
+      "confirmed" : 33,
+      "tentative" : 16
+    },
+    "e37" : {
+      "candidates" : 34,
+      "quarantineBefore" : 17,
+      "strategyCalls" : 0,
+      "reinjectionCalls" : 35,
+      "unattributedReinjectionCalls" : 0,
+      "justifications" : 0,
+      "justificationCalls" : 0,
+      "sensorRealizations" : 1,
+      "sensorOracleCalls" : 0,
+      "governanceCalls" : 0,
+      "evaluationCalls" : 0,
+      "reinjectionSeconds" : 25.0348983,
+      "sensorSeconds" : 1.7401219,
+      "governanceSeconds" : 0.0016804
+    }
+  }, {
+    "cycle" : 7,
+    "presentation" : "2013J",
+    "window" : 3,
+    "configuration" : {
+      "strategies" : [ "s5", "s3", "s4b", "s1a", "s1b", "s4a" ],
+      "policy" : {
+        "family" : null,
+        "reject" : 0.5,
+        "accept" : 0.8500000238418579,
+        "r" : 2,
+        "w" : 3
+      }
+    },
+    "validationRegles" : {
+      "evaluees" : {
+        "s1a-3-1" : 0.9162241261660394,
+        "s1a-3-2" : 0.7958083722275794,
+        "s1a-3-3" : 0.7427454352935463,
+        "s1a-4-4" : 0.6227509496832898,
+        "s1a-4-5" : 0.7409192084990491,
+        "s1b-3-1" : 0.793725827476485,
+        "s1b-3-2" : 0.7468075252104797
+      },
+      "invalidees" : [ ]
+    },
+    "strategies" : {
+      "s5" : {
+        "candidates" : 14,
+        "learningCpuSeconds" : 0.0,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 1299217900,
+        "testsRequested" : 3,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 13,
+        "retainedConcepts" : [ "Module", "Programme" ]
+      },
+      "s3" : {
+        "candidates" : 9,
+        "learningCpuSeconds" : 0.03125,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 8340600,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 9,
+        "retainedConcepts" : [ "Diplome", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s4b" : {
+        "candidates" : 1,
+        "learningCpuSeconds" : 0.0,
+        "reasonerCalls" : 1,
+        "reinjectionNanos" : 1009602400,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 1,
+        "retainedConcepts" : [ "EtudiantASuivre", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s1a" : {
+        "candidates" : 3,
+        "learningCpuSeconds" : 0.03125,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 2282900,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 3,
+        "retainedConcepts" : [ "Diplome" ]
+      },
+      "s1b" : {
+        "candidates" : 2,
+        "learningCpuSeconds" : 0.03125,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 1849700,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 2,
+        "retainedConcepts" : [ "Diplome" ]
+      },
+      "s4a" : {
+        "candidates" : 1,
+        "learningCpuSeconds" : 0.0,
+        "reasonerCalls" : 1,
+        "reinjectionNanos" : 904803200,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 1,
+        "retainedConcepts" : [ "EtudiantASuivre", "EtudiantActif", "EvaluationEchouee" ]
+      }
+    },
+    "maintenance" : {
+      "tests" : 27,
+      "justifications" : 0
+    },
+    "inscriptions" : 8845,
+    "reinjection" : {
+      "confirmations" : 1,
+      "retirements" : 0,
+      "newObjects" : 0,
+      "reobservations" : 30,
+      "replacements" : 0
+    },
+    "predictions" : {
+      "produites" : 0,
+      "confirmees" : 0,
+      "arbitragesCumules" : 0,
+      "reparationsCumulees" : 0
+    },
+    "sensor" : {
+      "pi:EtudiantASuivre" : 0.2144398101538904,
+      "pi:EtudiantActif" : 0.8166259168704156,
+      "pi:EvaluationEchouee" : 0.03758586849852797,
+      "pi:EnAbandon" : 0.048036818639436214,
+      "pi:Diplome" : 0.0,
+      "pi:Module" : 1.0,
+      "pi:Programme" : 1.0,
+      "pi:Decrocheur" : 0.16165683877462966,
+      "nu:Etudiant" : 0.0
+    },
+    "sensorAlarms" : [ ],
+    "policyIndicators" : {
+      "d" : 0.047619047619047616,
+      "e" : 0.0,
+      "quarantine" : 15
+    },
+    "governance" : {
+      "alarm" : false,
+      "alarmedSeries" : [ ],
+      "gamma" : 0.9,
+      "next" : [ "s5", "s3", "s1b", "s1a", "s4a", "s4b" ],
+      "position" : 2,
+      "nextPosition" : 2,
+      "rule" : "—",
+      "evaluations" : {
+        "s5" : {
+          "candidates" : 14,
+          "conflicts" : 0,
+          "retained" : 13,
+          "coherence" : 1.0,
+          "coverage" : 0.25,
+          "stability" : 0.8461538461538461,
+          "cost" : 0.08099820402664233,
+          "utility" : 0.7618887309344652
+        },
+        "s3" : {
+          "candidates" : 9,
+          "conflicts" : 0,
+          "retained" : 9,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 1.0,
+          "cost" : 0.11656645008508387,
+          "utility" : 0.8262650324872374
+        },
+        "s4b" : {
+          "candidates" : 1,
+          "conflicts" : 0,
+          "retained" : 1,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 1.0,
+          "cost" : 0.01942774168084731,
+          "utility" : 0.8408358387478729
+        },
+        "s1a" : {
+          "candidates" : 3,
+          "conflicts" : 0,
+          "retained" : 3,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 1.0,
+          "cost" : 0.0679970958829656,
+          "utility" : 0.7710504356175552
+        },
+        "s1b" : {
+          "candidates" : 2,
+          "conflicts" : 0,
+          "retained" : 2,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 1.0,
+          "cost" : 0.03885548336169462,
+          "utility" : 0.7754216774957458
+        },
+        "s4a" : {
+          "candidates" : 1,
+          "conflicts" : 0,
+          "retained" : 1,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 1.0,
+          "cost" : 0.01942774168084731,
+          "utility" : 0.8408358387478729
+        }
+      },
+      "scores" : [ {
+        "strategy" : "s1a",
+        "estimatedUtility" : 0.5905708925910392,
+        "weight" : 5.217031,
+        "bonus" : 0.2360315373852559,
+        "index" : 0.8266024299762951,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.423288208224952,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s1b",
+        "estimatedUtility" : 0.5950725136058076,
+        "weight" : 5.217031,
+        "bonus" : 0.2360315373852559,
+        "index" : 0.8311040509910634,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.24187897612854398,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s2",
+        "estimatedUtility" : 0.1298857433908603,
+        "weight" : 0.5314410000000002,
+        "bonus" : 0.7395273080029333,
+        "index" : 0.8694130513937937,
+        "estimatedCoherence" : 0.0,
+        "estimatedCost" : 4.338950656,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s3",
+        "estimatedUtility" : 0.734863005866553,
+        "weight" : 5.217031,
+        "bonus" : 0.2360315373852559,
+        "index" : 0.9708945432518088,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.725636928385632,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4a",
+        "estimatedUtility" : 0.5886231180818078,
+        "weight" : 5.217031,
+        "bonus" : 0.2360315373852559,
+        "index" : 0.8246546554670637,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2468636978038552,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4b",
+        "estimatedUtility" : 0.5886231180818078,
+        "weight" : 5.217031,
+        "bonus" : 0.2360315373852559,
+        "index" : 0.8246546554670637,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2468636978038552,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s5",
+        "estimatedUtility" : 0.7830177459601004,
+        "weight" : 5.217031,
+        "bonus" : 0.2360315373852559,
+        "index" : 1.0190492833453564,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.899902392782028,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s6a",
+        "estimatedUtility" : 0.5809091665792404,
+        "weight" : 2.5880310000000004,
+        "bonus" : 0.3351174222837244,
+        "index" : 0.9160265888629648,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 3.665132668126056,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s6b",
+        "estimatedUtility" : 0.608479888925645,
+        "weight" : 3.407031,
+        "bonus" : 0.2920745399163522,
+        "index" : 0.9005544288419971,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 3.112145667498522,
+        "admissible" : true,
+        "selected" : false
+      } ]
+    },
+    "Q1" : {
+      "consistent" : true,
+      "newlyUnsatisfiable" : [ ],
+      "disagreement" : false
+    },
+    "Q6" : {
+      "a" : 0.5826848249027238,
+      "b" : 0.5399484536082474,
+      "dataConsistent" : true,
+      "positives" : 2634,
+      "labelled" : 6619,
+      "r" : 0.748348190875721,
+      "regles" : 7,
+      "couvertes" : 19070,
+      "descripteurs" : 7
+    },
+    "size" : {
+      "activeAxioms" : 2428,
+      "objects" : 64,
+      "confirmed" : 34,
+      "tentative" : 15
+    },
+    "e37" : {
+      "candidates" : 30,
+      "quarantineBefore" : 16,
+      "strategyCalls" : 0,
+      "reinjectionCalls" : 4,
+      "unattributedReinjectionCalls" : 0,
+      "justifications" : 0,
+      "justificationCalls" : 0,
+      "sensorRealizations" : 1,
+      "sensorOracleCalls" : 0,
+      "governanceCalls" : 0,
+      "evaluationCalls" : 0,
+      "reinjectionSeconds" : 5.3026399,
+      "sensorSeconds" : 1.3183571,
+      "governanceSeconds" : 0.0011745
+    }
+  }, {
+    "cycle" : 8,
+    "presentation" : "2013J",
+    "window" : 4,
+    "configuration" : {
+      "strategies" : [ "s5", "s3", "s1b", "s1a", "s4a", "s4b" ],
+      "policy" : {
+        "family" : null,
+        "reject" : 0.5,
+        "accept" : 0.8500000238418579,
+        "r" : 2,
+        "w" : 3
+      }
+    },
+    "validationRegles" : {
+      "evaluees" : {
+        "s1a-3-1" : 0.909118743544567,
+        "s1a-3-2" : 0.7776828660739373,
+        "s1a-3-3" : 0.7438081834475105,
+        "s1a-4-4" : 0.6527917401803799,
+        "s1a-4-5" : 0.7299842326858977,
+        "s1b-3-1" : 0.783032539987207,
+        "s1b-3-2" : 0.7514509585950633
+      },
+      "invalidees" : [ "s1a-4-4" ]
+    },
+    "strategies" : {
+      "s5" : {
+        "candidates" : 14,
+        "learningCpuSeconds" : 0.015625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 1494546900,
+        "testsRequested" : 3,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 13,
+        "retainedConcepts" : [ "Module", "Programme" ]
+      },
+      "s3" : {
+        "candidates" : 9,
+        "learningCpuSeconds" : 0.03125,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 55360000,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 9,
+        "retainedConcepts" : [ "Diplome", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s1b" : {
+        "candidates" : 2,
+        "learningCpuSeconds" : 0.046875,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 149700,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 2,
+        "retainedConcepts" : [ "Diplome" ]
+      },
+      "s1a" : {
+        "candidates" : 3,
+        "learningCpuSeconds" : 0.046875,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 252000,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 3,
+        "retainedConcepts" : [ "Diplome" ]
+      },
+      "s4a" : {
+        "candidates" : 1,
+        "learningCpuSeconds" : 0.0,
+        "reasonerCalls" : 1,
+        "reinjectionNanos" : 1092796000,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 1,
+        "retainedConcepts" : [ "EtudiantASuivre", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s4b" : {
+        "candidates" : 1,
+        "learningCpuSeconds" : 0.0,
+        "reasonerCalls" : 1,
+        "reinjectionNanos" : 1110196800,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 1,
+        "retainedConcepts" : [ "EtudiantASuivre", "EtudiantActif", "EvaluationEchouee" ]
+      }
+    },
+    "sqlState" : {
+      "structures" : [ ],
+      "withoutSqlEffect" : {
+        "DescriptionCorrespondence" : 2,
+        "RealizationCorrespondence" : 2
+      },
+      "notEvaluable" : [ ]
+    },
+    "appliedStatistics" : [ {
+      "quantity" : "mediane:moyenne_scores_mi_presentation",
+      "kind" : "distribution"
+    }, {
+      "quantity" : "selectivite:W2-02:etudes=LowerThanALevel",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "selectivite:W2-01:conjointe",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "regle:EtudiantInactif=>PreditARisque",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "regle:ActiviteReguliere=>PreditSansSuivi",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "regle:ActiviteReguliere&ChargeElevee=>PreditSansSuivi",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "regle:EvaluationReussie=>PreditSansSuivi",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "regle:ChargeElevee&EvaluationReussie=>PreditSansSuivi",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "regle:EtudiantActif=>PreditSansSuivi",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "selectivite:W2-01:clics_s1_3<30",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "selectivite:W2-02:region=Scotland",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "selectivite:W2-02:imd=0-10%",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "selectivite:W2-01:premierTMA<40",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "selectivite:W2-02:conjointe",
+      "kind" : "selectivity"
+    } ],
+    "maintenance" : {
+      "tests" : 51,
+      "justifications" : 0
+    },
+    "inscriptions" : 8845,
+    "reinjection" : {
+      "confirmations" : 8,
+      "retirements" : 12,
+      "newObjects" : 0,
+      "reobservations" : 30,
+      "replacements" : 0
+    },
+    "predictions" : {
+      "produites" : 0,
+      "confirmees" : 0,
+      "arbitragesCumules" : 0,
+      "reparationsCumulees" : 0
+    },
+    "sensor" : {
+      "pi:EtudiantASuivre" : 0.05061187490557486,
+      "pi:EtudiantActif" : 0.7835020395830186,
+      "pi:EvaluationEchouee" : 0.038386733544886885,
+      "pi:EnAbandon" : 0.022964193987007102,
+      "pi:Diplome" : 0.676084000604321,
+      "pi:Module" : 1.0,
+      "pi:Programme" : 1.0,
+      "pi:Decrocheur" : 0.0,
+      "nu:Etudiant" : 0.0
+    },
+    "sensorAlarms" : [ ],
+    "policyIndicators" : {
+      "d" : 0.19047619047619047,
+      "e" : 0.3333333333333333,
+      "quarantine" : 17
+    },
+    "governance" : {
+      "alarm" : false,
+      "alarmedSeries" : [ ],
+      "gamma" : 0.9,
+      "next" : [ "s5", "s3", "s1b", "s1a" ],
+      "position" : 2,
+      "nextPosition" : 3,
+      "rule" : "durcir",
+      "evaluations" : {
+        "s5" : {
+          "candidates" : 14,
+          "conflicts" : 0,
+          "retained" : 13,
+          "coherence" : 1.0,
+          "coverage" : 0.25,
+          "stability" : 1.0,
+          "cost" : 0.0810217913509666,
+          "utility" : 0.800346731297355
+        },
+        "s3" : {
+          "candidates" : 9,
+          "conflicts" : 0,
+          "retained" : 9,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 1.0,
+          "cost" : 0.14487123927419512,
+          "utility" : 0.8220193141088707
+        },
+        "s1b" : {
+          "candidates" : 2,
+          "conflicts" : 0,
+          "retained" : 2,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 1.0,
+          "cost" : 0.04829041309139838,
+          "utility" : 0.7740064380362902
+        },
+        "s1a" : {
+          "candidates" : 3,
+          "conflicts" : 0,
+          "retained" : 3,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 1.0,
+          "cost" : 0.08450822290994715,
+          "utility" : 0.768573766563508
+        },
+        "s4a" : {
+          "candidates" : 1,
+          "conflicts" : 0,
+          "retained" : 1,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 1.0,
+          "cost" : 0.02414520654569919,
+          "utility" : 0.8401282190181452
+        },
+        "s4b" : {
+          "candidates" : 1,
+          "conflicts" : 0,
+          "retained" : 1,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 1.0,
+          "cost" : 0.02414520654569919,
+          "utility" : 0.8401282190181452
+        }
+      },
+      "scores" : [ {
+        "strategy" : "s1a",
+        "estimatedUtility" : 0.5993908250558357,
+        "weight" : 5.6953279000000006,
+        "bonus" : 0.2276670814144714,
+        "index" : 0.8270579064703072,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.532615217313732,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s1b",
+        "estimatedUtility" : 0.603753941568275,
+        "weight" : 5.6953279000000006,
+        "bonus" : 0.2276670814144714,
+        "index" : 0.8314210229827463,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.30435155275070397,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s2",
+        "estimatedUtility" : 0.1298857433908603,
+        "weight" : 0.47829690000000014,
+        "bonus" : 0.7856169113435002,
+        "index" : 0.9155026547343605,
+        "estimatedCoherence" : 0.0,
+        "estimatedCost" : 4.338950656,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s3",
+        "estimatedUtility" : 0.7439036789342468,
+        "weight" : 5.6953279000000006,
+        "bonus" : 0.2276670814144714,
+        "index" : 0.9715707603487183,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.9130546582521119,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4a",
+        "estimatedUtility" : 0.5765445147528627,
+        "weight" : 5.6953279000000006,
+        "bonus" : 0.2276670814144714,
+        "index" : 0.8042115961673342,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2559898965905755,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s4b",
+        "estimatedUtility" : 0.5667969871109603,
+        "weight" : 5.6953279000000006,
+        "bonus" : 0.2276670814144714,
+        "index" : 0.7944640685254316,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2559898965905755,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s5",
+        "estimatedUtility" : 0.7860604127988711,
+        "weight" : 5.6953279000000006,
+        "bonus" : 0.2276670814144714,
+        "index" : 1.0137274942133425,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.9179677467383148,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s6a",
+        "estimatedUtility" : 0.5545316216288546,
+        "weight" : 2.3292279000000002,
+        "bonus" : 0.3560029648437144,
+        "index" : 0.910534586472569,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 3.665132668126057,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s6b",
+        "estimatedUtility" : 0.608479888925645,
+        "weight" : 3.0663279,
+        "bonus" : 0.31027751842025053,
+        "index" : 0.9187574073458955,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 3.112145667498522,
+        "admissible" : true,
+        "selected" : false
+      } ]
+    },
+    "Q1" : {
+      "consistent" : true,
+      "newlyUnsatisfiable" : [ ],
+      "disagreement" : false
+    },
+    "Q6" : {
+      "a" : null,
+      "b" : null
+    },
+    "size" : {
+      "activeAxioms" : 2428,
+      "objects" : 64,
+      "confirmed" : 30,
+      "tentative" : 17
+    },
+    "e37" : {
+      "candidates" : 30,
+      "quarantineBefore" : 15,
+      "strategyCalls" : 0,
+      "reinjectionCalls" : 10,
+      "unattributedReinjectionCalls" : 0,
+      "justifications" : 0,
+      "justificationCalls" : 0,
+      "sensorRealizations" : 1,
+      "sensorOracleCalls" : 0,
+      "governanceCalls" : 0,
+      "evaluationCalls" : 0,
+      "reinjectionSeconds" : 13.0702453,
+      "sensorSeconds" : 1.8365353,
+      "governanceSeconds" : 0.0015707
+    }
+  }, {
+    "cycle" : 9,
+    "presentation" : "2014B",
+    "window" : 1,
+    "configuration" : {
+      "strategies" : [ "s5", "s3", "s1b", "s1a" ],
+      "policy" : {
+        "family" : null,
+        "reject" : 0.6000000238418579,
+        "accept" : 0.8999999761581421,
+        "r" : 3,
+        "w" : 2
+      }
+    },
+    "validationRegles" : {
+      "evaluees" : {
+        "s1a-3-1" : 0.909118743544567,
+        "s1a-3-2" : 0.7776828660739373,
+        "s1a-3-3" : 0.7438081834475105,
+        "s1a-4-5" : 0.7299842326858977,
+        "s1b-3-1" : 0.783032539987207,
+        "s1b-3-2" : 0.7514509585950633
+      },
+      "invalidees" : [ ]
+    },
+    "strategies" : {
+      "s5" : {
+        "candidates" : 12,
+        "learningCpuSeconds" : 0.015625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 1859882400,
+        "testsRequested" : 3,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 11,
+        "retainedConcepts" : [ "Module", "Programme" ]
+      },
+      "s3" : {
+        "candidates" : 9,
+        "learningCpuSeconds" : 12.875,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 4652400,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 8,
+        "retainedConcepts" : [ "Diplome", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s1b" : {
+        "candidates" : 2,
+        "learningCpuSeconds" : 0.03125,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 520400,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 2,
+        "retainedConcepts" : [ "Diplome" ]
+      },
+      "s1a" : {
+        "candidates" : 3,
+        "learningCpuSeconds" : 0.03125,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 3853300,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 3,
+        "retainedConcepts" : [ "Diplome" ]
+      }
+    },
+    "maintenance" : {
+      "tests" : 23,
+      "justifications" : 0
+    },
+    "inscriptions" : 7804,
+    "reinjection" : {
+      "confirmations" : 0,
+      "retirements" : 7,
+      "newObjects" : 5,
+      "reobservations" : 21,
+      "replacements" : 0
+    },
+    "predictions" : {
+      "produites" : 0,
+      "confirmees" : 0,
+      "arbitragesCumules" : 0,
+      "reparationsCumulees" : 0
+    },
+    "sensor" : {
+      "pi:EtudiantASuivre" : 0.07906201947719119,
+      "pi:EtudiantActif" : 0.8751922091235264,
+      "pi:EvaluationEchouee" : 0.04537582265327329,
+      "pi:EnAbandon" : 0.20630445925166582,
+      "pi:Diplome" : 0.0,
+      "pi:Module" : 1.0,
+      "pi:Programme" : 1.0,
+      "pi:Decrocheur" : 0.019349051768323935,
+      "nu:Etudiant" : 0.0
+    },
+    "sensorAlarms" : [ ],
+    "policyIndicators" : {
+      "d" : 0.3125,
+      "e" : 0.0,
+      "quarantine" : 27
+    },
+    "governance" : {
+      "alarm" : false,
+      "alarmedSeries" : [ ],
+      "gamma" : 0.9,
+      "next" : [ "s5", "s3", "s1a", "s1b" ],
+      "position" : 3,
+      "nextPosition" : 3,
+      "rule" : "durcir",
+      "evaluations" : {
+        "s5" : {
+          "candidates" : 12,
+          "conflicts" : 0,
+          "retained" : 11,
+          "coherence" : 1.0,
+          "coverage" : 0.25,
+          "stability" : 0.8461538461538461,
+          "cost" : 0.08104537867529085,
+          "utility" : 0.7618816547371678
+        },
+        "s3" : {
+          "candidates" : 9,
+          "conflicts" : 0,
+          "retained" : 8,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 0.21428571428571427,
+          "cost" : 0.1731760284633064,
+          "utility" : 0.6213450243019325
+        },
+        "s1b" : {
+          "candidates" : 2,
+          "conflicts" : 0,
+          "retained" : 2,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 1.0,
+          "cost" : 0.05772534282110213,
+          "utility" : 0.7725911985768347
+        },
+        "s1a" : {
+          "candidates" : 3,
+          "conflicts" : 0,
+          "retained" : 3,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 1.0,
+          "cost" : 0.10101934993692874,
+          "utility" : 0.7660970975094606
+        }
+      },
+      "scores" : [ {
+        "strategy" : "s1a",
+        "estimatedUtility" : 0.6122499317285532,
+        "weight" : 6.12579511,
+        "bonus" : 0.21951875932183113,
+        "index" : 0.8317686910503843,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.6497724287611204,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s1b",
+        "estimatedUtility" : 0.6102464021531011,
+        "weight" : 6.12579511,
+        "bonus" : 0.21951875932183113,
+        "index" : 0.8297651614749322,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.37129853072064023,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s2",
+        "estimatedUtility" : 0.12988574339086026,
+        "weight" : 0.43046721000000016,
+        "bonus" : 0.8281000962893633,
+        "index" : 0.9579858396802235,
+        "estimatedCoherence" : 0.0,
+        "estimatedCost" : 4.338950656,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s3",
+        "estimatedUtility" : 0.7289724484586416,
+        "weight" : 6.12579511,
+        "bonus" : 0.21951875932183113,
+        "index" : 0.9484912077804728,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 1.1138955921619207,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4a",
+        "estimatedUtility" : 0.5651753910453031,
+        "weight" : 5.12579511,
+        "bonus" : 0.23997845428101972,
+        "index" : 0.8051538453263228,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2559898965905755,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s4b",
+        "estimatedUtility" : 0.5559664008421797,
+        "weight" : 5.12579511,
+        "bonus" : 0.23997845428101972,
+        "index" : 0.7959448551231995,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2559898965905755,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s5",
+        "estimatedUtility" : 0.7821133728428281,
+        "weight" : 6.12579511,
+        "bonus" : 0.21951875932183113,
+        "index" : 1.0016321321646593,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.9318622199489973,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s6a",
+        "estimatedUtility" : 0.5545316216288546,
+        "weight" : 2.0963051100000003,
+        "bonus" : 0.3752542558716367,
+        "index" : 0.9297858775004912,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 3.665132668126057,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s6b",
+        "estimatedUtility" : 0.6097082458126806,
+        "weight" : 2.75969511,
+        "bonus" : 0.3270561506126875,
+        "index" : 0.936764396425368,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 3.1121456674985226,
+        "admissible" : true,
+        "selected" : false
+      } ]
+    },
+    "Q1" : {
+      "consistent" : true,
+      "newlyUnsatisfiable" : [ ],
+      "disagreement" : false
+    },
+    "Q6" : {
+      "a" : 0.3424124513618677,
+      "b" : 0.0,
+      "dataConsistent" : true,
+      "positives" : 1788,
+      "labelled" : 6194,
+      "r" : 0.7697741152233095,
+      "regles" : 5,
+      "couvertes" : 13591,
+      "descripteurs" : 5
+    },
+    "size" : {
+      "activeAxioms" : 1678,
+      "objects" : 69,
+      "confirmed" : 23,
+      "tentative" : 27
+    },
+    "e37" : {
+      "candidates" : 26,
+      "quarantineBefore" : 17,
+      "strategyCalls" : 0,
+      "reinjectionCalls" : 4,
+      "unattributedReinjectionCalls" : 0,
+      "justifications" : 0,
+      "justificationCalls" : 0,
+      "sensorRealizations" : 1,
+      "sensorOracleCalls" : 0,
+      "governanceCalls" : 0,
+      "evaluationCalls" : 0,
+      "reinjectionSeconds" : 8.2057433,
+      "sensorSeconds" : 2.5313427,
+      "governanceSeconds" : 0.0018286
+    }
+  }, {
+    "cycle" : 10,
+    "presentation" : "2014B",
+    "window" : 2,
+    "configuration" : {
+      "strategies" : [ "s5", "s3", "s1a", "s1b" ],
+      "policy" : {
+        "family" : null,
+        "reject" : 0.6000000238418579,
+        "accept" : 0.8999999761581421,
+        "r" : 3,
+        "w" : 2
+      }
+    },
+    "validationRegles" : {
+      "evaluees" : {
+        "s1a-3-1" : 0.9075949072772224,
+        "s1a-3-2" : 0.7767908090205004,
+        "s1a-3-3" : 0.7368880077372498,
+        "s1b-3-1" : 0.783494349402919,
+        "s1b-3-2" : 0.7442598090466077
+      },
+      "invalidees" : [ ]
+    },
+    "strategies" : {
+      "s5" : {
+        "candidates" : 12,
+        "learningCpuSeconds" : 0.015625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 1301055600,
+        "testsRequested" : 3,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 11,
+        "retainedConcepts" : [ "Module", "Programme" ]
+      },
+      "s3" : {
+        "candidates" : 9,
+        "learningCpuSeconds" : 0.03125,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 2697700,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 9,
+        "retainedConcepts" : [ "Diplome", "EtudiantActif", "EvaluationEchouee" ]
+      },
+      "s1a" : {
+        "candidates" : 3,
+        "learningCpuSeconds" : 0.0625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 653700,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 3,
+        "retainedConcepts" : [ "Diplome" ]
+      },
+      "s1b" : {
+        "candidates" : 2,
+        "learningCpuSeconds" : 0.046875,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 414900,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 2,
+        "retainedConcepts" : [ "Diplome" ]
+      }
+    },
+    "maintenance" : {
+      "tests" : 35,
+      "justifications" : 0
+    },
+    "inscriptions" : 7804,
+    "reinjection" : {
+      "confirmations" : 0,
+      "retirements" : 0,
+      "newObjects" : 2,
+      "reobservations" : 24,
+      "replacements" : 0
+    },
+    "predictions" : {
+      "produites" : 0,
+      "confirmees" : 0,
+      "arbitragesCumules" : 0,
+      "reparationsCumulees" : 0
+    },
+    "sensor" : {
+      "pi:EtudiantASuivre" : 0.16903454956409428,
+      "pi:EtudiantActif" : 0.8642234420406846,
+      "pi:EvaluationEchouee" : 0.04060626625947291,
+      "pi:EnAbandon" : 0.0636099451081692,
+      "pi:Diplome" : 0.0,
+      "pi:Module" : 1.0,
+      "pi:Programme" : 1.0,
+      "pi:Decrocheur" : 0.11624152405553762,
+      "nu:Etudiant" : 0.0
+    },
+    "sensorAlarms" : [ ],
+    "policyIndicators" : {
+      "d" : 0.32142857142857145,
+      "e" : 0.0,
+      "quarantine" : 28
+    },
+    "governance" : {
+      "alarm" : false,
+      "alarmedSeries" : [ ],
+      "gamma" : 0.9,
+      "next" : [ "s2" ],
+      "position" : 3,
+      "nextPosition" : 3,
+      "rule" : "durcir",
+      "evaluations" : {
+        "s5" : {
+          "candidates" : 12,
+          "conflicts" : 0,
+          "retained" : 11,
+          "coherence" : 1.0,
+          "coverage" : 0.25,
+          "stability" : 1.0,
+          "cost" : 0.08106618992221302,
+          "utility" : 0.800340071511668
+        },
+        "s3" : {
+          "candidates" : 9,
+          "conflicts" : 0,
+          "retained" : 9,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 0.5454545454545454,
+          "cost" : 0.19814952476990044,
+          "utility" : 0.7003912076481512
+        },
+        "s1a" : {
+          "candidates" : 3,
+          "conflicts" : 0,
+          "retained" : 3,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 1.0,
+          "cost" : 0.11558722278244192,
+          "utility" : 0.7639119165826337
+        },
+        "s1b" : {
+          "candidates" : 2,
+          "conflicts" : 0,
+          "retained" : 2,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 1.0,
+          "cost" : 0.06604984158996681,
+          "utility" : 0.7713425237615049
+        }
+      },
+      "scores" : [ {
+        "strategy" : "s1a",
+        "estimatedUtility" : 0.6213979263982882,
+        "weight" : 6.5132155990000005,
+        "bonus" : 0.21288697186235686,
+        "index" : 0.834284898260645,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.7696559944598346,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s1b",
+        "estimatedUtility" : 0.6152216635818512,
+        "weight" : 6.5132155990000005,
+        "bonus" : 0.21288697186235686,
+        "index" : 0.828108635444208,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.43980342540561973,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s2",
+        "estimatedUtility" : 0.12988574339086026,
+        "weight" : 0.38742048900000015,
+        "bonus" : 0.8728819625762427,
+        "index" : 1.002767705967103,
+        "estimatedCoherence" : 0.0,
+        "estimatedCost" : 4.338950656,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s3",
+        "estimatedUtility" : 0.7175001310829305,
+        "weight" : 6.5132155990000005,
+        "bonus" : 0.21288697186235686,
+        "index" : 0.9303871029452874,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 1.3194102762168591,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s4a",
+        "estimatedUtility" : 0.5735350635122588,
+        "weight" : 4.613215599,
+        "bonus" : 0.2529559712496803,
+        "index" : 0.8264910347619391,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2559898965905756,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s4b",
+        "estimatedUtility" : 0.5685987605172461,
+        "weight" : 4.613215599,
+        "bonus" : 0.2529559712496803,
+        "index" : 0.8215547317669264,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2559898965905756,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s5",
+        "estimatedUtility" : 0.7849117906737437,
+        "weight" : 6.5132155990000005,
+        "bonus" : 0.21288697186235686,
+        "index" : 0.9977987625361006,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.9428364919339787,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s6a",
+        "estimatedUtility" : 0.5545316216288546,
+        "weight" : 1.8866745990000002,
+        "bonus" : 0.3955471962846686,
+        "index" : 0.9500788179135232,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 3.6651326681260574,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s6b",
+        "estimatedUtility" : 0.6097082458126806,
+        "weight" : 2.483725599,
+        "bonus" : 0.34474264149786793,
+        "index" : 0.9544508873105485,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 3.1121456674985226,
+        "admissible" : true,
+        "selected" : false
+      } ]
+    },
+    "Q1" : {
+      "consistent" : true,
+      "newlyUnsatisfiable" : [ ],
+      "disagreement" : false
+    },
+    "Q6" : {
+      "a" : 0.5685785536159601,
+      "b" : 0.0,
+      "dataConsistent" : true,
+      "positives" : 2185,
+      "labelled" : 5800,
+      "r" : 0.7958443854995579,
+      "regles" : 5,
+      "couvertes" : 11310,
+      "descripteurs" : 5
+    },
+    "size" : {
+      "activeAxioms" : 1678,
+      "objects" : 71,
+      "confirmed" : 23,
+      "tentative" : 28
+    },
+    "e37" : {
+      "candidates" : 26,
+      "quarantineBefore" : 27,
+      "strategyCalls" : 0,
+      "reinjectionCalls" : 10,
+      "unattributedReinjectionCalls" : 0,
+      "justifications" : 0,
+      "justificationCalls" : 0,
+      "sensorRealizations" : 1,
+      "sensorOracleCalls" : 0,
+      "governanceCalls" : 0,
+      "evaluationCalls" : 0,
+      "reinjectionSeconds" : 13.3327228,
+      "sensorSeconds" : 1.740589,
+      "governanceSeconds" : 0.0015417
+    }
+  }, {
+    "cycle" : 11,
+    "presentation" : "2014B",
+    "window" : 3,
+    "configuration" : {
+      "strategies" : [ "s2" ],
+      "policy" : {
+        "family" : null,
+        "reject" : 0.6000000238418579,
+        "accept" : 0.8999999761581421,
+        "r" : 3,
+        "w" : 2
+      }
+    },
+    "validationRegles" : {
+      "evaluees" : {
+        "s1a-3-1" : 0.9257207290052138,
+        "s1a-3-2" : 0.7803650516488981,
+        "s1a-3-3" : 0.7398324519612625,
+        "s1b-3-1" : 0.7825513404337996,
+        "s1b-3-2" : 0.7449962570253157
+      },
+      "invalidees" : [ ]
+    },
+    "strategies" : {
+      "s2" : {
+        "candidates" : 1,
+        "learningCpuSeconds" : 0.265625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 1114500,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 1,
+        "retainedClasses" : 0,
+        "retainedConcepts" : [ ]
+      }
+    },
+    "maintenance" : {
+      "tests" : 35,
+      "justifications" : 0
+    },
+    "inscriptions" : 7804,
+    "reinjection" : {
+      "confirmations" : 0,
+      "retirements" : 7,
+      "newObjects" : 0,
+      "reobservations" : 0,
+      "replacements" : 0
+    },
+    "predictions" : {
+      "produites" : 0,
+      "confirmees" : 0,
+      "arbitragesCumules" : 0,
+      "reparationsCumulees" : 0
+    },
+    "sensor" : {
+      "pi:EtudiantASuivre" : 0.24655172413793103,
+      "pi:EtudiantActif" : 0.7898275862068965,
+      "pi:EvaluationEchouee" : 0.04523580365736285,
+      "pi:EnAbandon" : 0.0603448275862069,
+      "pi:Diplome" : 0.0,
+      "pi:Module" : 1.0,
+      "pi:Programme" : 1.0,
+      "pi:Decrocheur" : 0.1832758620689655,
+      "nu:Etudiant" : 0.0
+    },
+    "sensorAlarms" : [ ],
+    "policyIndicators" : {
+      "d" : 0.6666666666666666,
+      "e" : 1.0,
+      "quarantine" : 31
+    },
+    "governance" : {
+      "alarm" : false,
+      "alarmedSeries" : [ ],
+      "gamma" : 0.9,
+      "next" : [ "s5", "s3" ],
+      "position" : 3,
+      "nextPosition" : 3,
+      "rule" : "durcir",
+      "evaluations" : {
+        "s2" : {
+          "candidates" : 1,
+          "conflicts" : 1,
+          "retained" : 0,
+          "coherence" : 0.0,
+          "coverage" : 0.0,
+          "stability" : 0.0,
+          "cost" : 0.22312302107649445,
+          "utility" : 0.11653154683852582
+        }
+      },
+      "scores" : [ {
+        "strategy" : "s1a",
+        "estimatedUtility" : 0.6229130037543779,
+        "weight" : 5.861894039100001,
+        "bonus" : 0.222018455967712,
+        "index" : 0.8449314597220898,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.7696559944598345,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s1b",
+        "estimatedUtility" : 0.6152216635818512,
+        "weight" : 5.861894039100001,
+        "bonus" : 0.222018455967712,
+        "index" : 0.8372401195495631,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.4398034254056197,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s2",
+        "estimatedUtility" : 0.11998405285049377,
+        "weight" : 1.3486784401,
+        "bonus" : 0.4628644777794323,
+        "index" : 0.582848530629926,
+        "estimatedCoherence" : 0.0,
+        "estimatedCost" : 3.1693600391117487,
+        "admissible" : false,
+        "selected" : false
+      }, {
+        "strategy" : "s3",
+        "estimatedUtility" : 0.7143461768485821,
+        "weight" : 5.861894039100001,
+        "bonus" : 0.222018455967712,
+        "index" : 0.9363646328162941,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 1.3194102762168591,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4a",
+        "estimatedUtility" : 0.5790571049739475,
+        "weight" : 4.1518940391,
+        "bonus" : 0.2638061581381225,
+        "index" : 0.84286326311207,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2559898965905756,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s4b",
+        "estimatedUtility" : 0.5761224657375061,
+        "weight" : 4.1518940391,
+        "bonus" : 0.2638061581381225,
+        "index" : 0.8399286238756287,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2559898965905756,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s5",
+        "estimatedUtility" : 0.7849117906737437,
+        "weight" : 5.861894039100001,
+        "bonus" : 0.222018455967712,
+        "index" : 1.0069302466414558,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.9428364919339786,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s6a",
+        "estimatedUtility" : 0.5545316216288547,
+        "weight" : 1.6980071391000002,
+        "bonus" : 0.41251363112186734,
+        "index" : 0.9670452527507221,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 3.6651326681260574,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s6b",
+        "estimatedUtility" : 0.6097082458126806,
+        "weight" : 2.2353530391,
+        "bonus" : 0.35952988716037515,
+        "index" : 0.9692381329730557,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 3.112145667498522,
+        "admissible" : true,
+        "selected" : false
+      } ]
+    },
+    "Q1" : {
+      "consistent" : true,
+      "newlyUnsatisfiable" : [ ],
+      "disagreement" : false
+    },
+    "Q6" : {
+      "a" : 0.60262891809909,
+      "b" : 0.0,
+      "dataConsistent" : true,
+      "positives" : 2549,
+      "labelled" : 5450,
+      "r" : 0.7276024308959028,
+      "regles" : 5,
+      "couvertes" : 10202,
+      "descripteurs" : 5
+    },
+    "size" : {
+      "activeAxioms" : 1678,
+      "objects" : 71,
+      "confirmed" : 16,
+      "tentative" : 31
+    },
+    "e37" : {
+      "candidates" : 1,
+      "quarantineBefore" : 28,
+      "strategyCalls" : 0,
+      "reinjectionCalls" : 10,
+      "unattributedReinjectionCalls" : 0,
+      "justifications" : 0,
+      "justificationCalls" : 0,
+      "sensorRealizations" : 1,
+      "sensorOracleCalls" : 0,
+      "governanceCalls" : 0,
+      "evaluationCalls" : 0,
+      "reinjectionSeconds" : 12.5193259,
+      "sensorSeconds" : 1.667838,
+      "governanceSeconds" : 0.0013755
+    }
+  }, {
+    "cycle" : 12,
+    "presentation" : "2014B",
+    "window" : 4,
+    "configuration" : {
+      "strategies" : [ "s5", "s3" ],
+      "policy" : {
+        "family" : null,
+        "reject" : 0.6000000238418579,
+        "accept" : 0.8999999761581421,
+        "r" : 3,
+        "w" : 2
+      }
+    },
+    "validationRegles" : {
+      "evaluees" : {
+        "s1a-3-1" : 0.9292193024177581,
+        "s1a-3-2" : 0.7698172792287183,
+        "s1a-3-3" : 0.7375448596719749,
+        "s1b-3-1" : 0.7721366669648585,
+        "s1b-3-2" : 0.7401583054079554
+      },
+      "invalidees" : [ ]
+    },
+    "strategies" : {
+      "s5" : {
+        "candidates" : 14,
+        "learningCpuSeconds" : 0.015625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 1484629600,
+        "testsRequested" : 3,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 13,
+        "retainedConcepts" : [ "Module", "Programme" ]
+      },
+      "s3" : {
+        "candidates" : 9,
+        "learningCpuSeconds" : 0.015625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 2667700,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 9,
+        "retainedConcepts" : [ "Diplome", "EtudiantActif", "EvaluationEchouee" ]
+      }
+    },
+    "sqlState" : {
+      "structures" : [ ],
+      "withoutSqlEffect" : {
+        "DescriptionCorrespondence" : 2
+      },
+      "notEvaluable" : [ ]
+    },
+    "appliedStatistics" : [ {
+      "quantity" : "mediane:moyenne_scores_mi_presentation",
+      "kind" : "distribution"
+    }, {
+      "quantity" : "selectivite:W2-02:imd=0-10%",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "selectivite:W2-02:etudes=LowerThanALevel",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "regle:EtudiantInactif=>PreditARisque",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "regle:ActiviteReguliere=>PreditSansSuivi",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "regle:ActiviteReguliere&ChargeElevee=>PreditSansSuivi",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "regle:EvaluationReussie=>PreditSansSuivi",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "regle:ChargeElevee&EvaluationReussie=>PreditSansSuivi",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "selectivite:W2-02:region=Scotland",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "selectivite:W2-01:clics_s1_3<30",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "selectivite:W2-02:conjointe",
+      "kind" : "selectivity"
+    } ],
+    "maintenance" : {
+      "tests" : 39,
+      "justifications" : 0
+    },
+    "inscriptions" : 7804,
+    "reinjection" : {
+      "confirmations" : 3,
+      "retirements" : 0,
+      "newObjects" : 0,
+      "reobservations" : 23,
+      "replacements" : 0
+    },
+    "predictions" : {
+      "produites" : 0,
+      "confirmees" : 0,
+      "arbitragesCumules" : 0,
+      "reparationsCumulees" : 0
+    },
+    "sensor" : {
+      "pi:EtudiantASuivre" : 0.07321100917431193,
+      "pi:EtudiantActif" : 0.7488073394495413,
+      "pi:EvaluationEchouee" : 0.05185995623632385,
+      "pi:EnAbandon" : 0.04752293577981651,
+      "pi:Diplome" : 0.6161467889908256,
+      "pi:Module" : 1.0,
+      "pi:Programme" : 1.0,
+      "pi:Decrocheur" : 0.0,
+      "nu:Etudiant" : 0.0
+    },
+    "sensorAlarms" : [ "pi:EtudiantASuivre" ],
+    "policyIndicators" : {
+      "d" : 0.75,
+      "e" : 0.0,
+      "quarantine" : 29
+    },
+    "governance" : {
+      "alarm" : true,
+      "alarmedSeries" : [ "pi:EtudiantASuivre" ],
+      "gamma" : 0.6,
+      "next" : [ "s6a" ],
+      "position" : 3,
+      "nextPosition" : 3,
+      "rule" : "durcir",
+      "evaluations" : {
+        "s5" : {
+          "candidates" : 14,
+          "conflicts" : 0,
+          "retained" : 13,
+          "coherence" : 1.0,
+          "coverage" : 0.2222222222222222,
+          "stability" : 0.8461538461538461,
+          "cost" : 0.08110781241605734,
+          "utility" : 0.7549278452316085
+        },
+        "s3" : {
+          "candidates" : 9,
+          "conflicts" : 0,
+          "retained" : 9,
+          "coherence" : 1.0,
+          "coverage" : 0.3333333333333333,
+          "stability" : 1.0,
+          "cost" : 0.24809651738308852,
+          "utility" : 0.79611885572587
+        }
+      },
+      "scores" : [ {
+        "strategy" : "s1a",
+        "estimatedUtility" : 0.6243780878039913,
+        "weight" : 3.5171364234600007,
+        "bonus" : 0.26924876102713313,
+        "index" : 0.8936268488311244,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.7696559944598345,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s1b",
+        "estimatedUtility" : 0.615221663581851,
+        "weight" : 3.5171364234600007,
+        "bonus" : 0.26924876102713313,
+        "index" : 0.8844704246089842,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.4398034254056197,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s2",
+        "estimatedUtility" : 0.11998405285049378,
+        "weight" : 0.80920706406,
+        "bonus" : 0.5613303030253817,
+        "index" : 0.6813143558758754,
+        "estimatedCoherence" : 0.0,
+        "estimatedCost" : 3.1693600391117487,
+        "admissible" : false,
+        "selected" : false
+      }, {
+        "strategy" : "s3",
+        "estimatedUtility" : 0.724535800974583,
+        "weight" : 4.51713642346,
+        "bonus" : 0.2375837413452372,
+        "index" : 0.9621195423198202,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 1.707096309128116,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s4a",
+        "estimatedUtility" : 0.5790571049739475,
+        "weight" : 2.49113642346,
+        "bonus" : 0.31992602110676427,
+        "index" : 0.8989831260807117,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2559898965905756,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s4b",
+        "estimatedUtility" : 0.5761224657375061,
+        "weight" : 2.49113642346,
+        "bonus" : 0.31992602110676427,
+        "index" : 0.8960484868442704,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2559898965905756,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s5",
+        "estimatedUtility" : 0.7782739691356534,
+        "weight" : 4.51713642346,
+        "bonus" : 0.2375837413452372,
+        "index" : 1.0158577104808906,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.9563447580248977,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s6a",
+        "estimatedUtility" : 0.5545316216288547,
+        "weight" : 1.0188042834600002,
+        "bonus" : 0.5002682484311992,
+        "index" : 1.0547998700600538,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 3.665132668126057,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s6b",
+        "estimatedUtility" : 0.6097082458126806,
+        "weight" : 1.34121182346,
+        "bonus" : 0.4360131965075641,
+        "index" : 1.0457214423202448,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 3.112145667498522,
+        "admissible" : true,
+        "selected" : false
+      } ]
+    },
+    "Q1" : {
+      "consistent" : true,
+      "newlyUnsatisfiable" : [ ],
+      "disagreement" : false
+    },
+    "Q6" : {
+      "a" : null,
+      "b" : null
+    },
+    "size" : {
+      "activeAxioms" : 1678,
+      "objects" : 71,
+      "confirmed" : 19,
+      "tentative" : 29
+    },
+    "e37" : {
+      "candidates" : 23,
+      "quarantineBefore" : 31,
+      "strategyCalls" : 0,
+      "reinjectionCalls" : 10,
+      "unattributedReinjectionCalls" : 0,
+      "justifications" : 0,
+      "justificationCalls" : 0,
+      "sensorRealizations" : 1,
+      "sensorOracleCalls" : 0,
+      "governanceCalls" : 0,
+      "evaluationCalls" : 0,
+      "reinjectionSeconds" : 13.2368622,
+      "sensorSeconds" : 1.7590654,
+      "governanceSeconds" : 0.0020491
+    }
+  }, {
+    "cycle" : 13,
+    "presentation" : "2014J",
+    "window" : 1,
+    "configuration" : {
+      "strategies" : [ "s6a" ],
+      "policy" : {
+        "family" : null,
+        "reject" : 0.6000000238418579,
+        "accept" : 0.8999999761581421,
+        "r" : 3,
+        "w" : 2
+      }
+    },
+    "validationRegles" : {
+      "evaluees" : {
+        "s1a-3-1" : 0.9292193024177581,
+        "s1a-3-2" : 0.7698172792287183,
+        "s1a-3-3" : 0.7375448596719749,
+        "s1b-3-1" : 0.7721366669648585,
+        "s1b-3-2" : 0.7401583054079554
+      },
+      "invalidees" : [ ]
+    },
+    "strategies" : {
+      "s6a" : {
+        "candidates" : 7,
+        "learningCpuSeconds" : 23.25,
+        "reasonerCalls" : 21,
+        "reinjectionNanos" : 19147732600,
+        "testsRequested" : 21,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 7,
+        "retainedConcepts" : [ "EtudiantASuivre" ]
+      }
+    },
+    "maintenance" : {
+      "tests" : 39,
+      "justifications" : 0
+    },
+    "inscriptions" : 11260,
+    "reinjection" : {
+      "confirmations" : 0,
+      "retirements" : 6,
+      "newObjects" : 7,
+      "reobservations" : 0,
+      "replacements" : 6
+    },
+    "predictions" : {
+      "produites" : 7,
+      "confirmees" : 0,
+      "arbitragesCumules" : 0,
+      "reparationsCumulees" : 0
+    },
+    "sensor" : {
+      "pi:EtudiantASuivre" : 0.11234458259325045,
+      "pi:EtudiantActif" : 0.8978685612788633,
+      "pi:EvaluationEchouee" : 0.06445793012957192,
+      "pi:EnAbandon" : 0.22069271758436945,
+      "pi:Diplome" : 0.0,
+      "pi:Module" : 1.0,
+      "pi:Programme" : 1.0,
+      "pi:Decrocheur" : 0.01261101243339254,
+      "nu:Etudiant" : 0.0
+    },
+    "sensorAlarms" : [ ],
+    "policyIndicators" : {
+      "d" : 0.5,
+      "e" : 1.0,
+      "quarantine" : 35
+    },
+    "governance" : {
+      "alarm" : false,
+      "alarmedSeries" : [ ],
+      "gamma" : 0.6,
+      "next" : [ "s6b" ],
+      "position" : 3,
+      "nextPosition" : 3,
+      "rule" : "durcir",
+      "evaluations" : {
+        "s6a" : {
+          "candidates" : 7,
+          "conflicts" : 0,
+          "retained" : 7,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 0.0,
+          "cost" : 0.8166216364432091,
+          "utility" : 0.4087567545335186
+        }
+      },
+      "scores" : [ {
+        "strategy" : "s1a",
+        "estimatedUtility" : 0.6256312380912474,
+        "weight" : 2.110281854076,
+        "bonus" : 0.3224631313448239,
+        "index" : 0.9480943694360713,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.7696559944598345,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s1b",
+        "estimatedUtility" : 0.615221663581851,
+        "weight" : 2.110281854076,
+        "bonus" : 0.3224631313448239,
+        "index" : 0.9376847949266749,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.4398034254056197,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s2",
+        "estimatedUtility" : 0.11998405285049378,
+        "weight" : 0.48552423843599996,
+        "bonus" : 0.672271718323943,
+        "index" : 0.7922557711744367,
+        "estimatedCoherence" : 0.0,
+        "estimatedCost" : 3.1693600391117487,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s3",
+        "estimatedUtility" : 0.7305048208956878,
+        "weight" : 2.710281854076,
+        "bonus" : 0.28453983185862625,
+        "index" : 1.015044652754314,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 1.707096309128116,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s4a",
+        "estimatedUtility" : 0.5790571049739475,
+        "weight" : 1.4946818540759998,
+        "bonus" : 0.3831562536118085,
+        "index" : 0.962213358585756,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2559898965905756,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s4b",
+        "estimatedUtility" : 0.5761224657375061,
+        "weight" : 1.4946818540759998,
+        "bonus" : 0.3831562536118085,
+        "index" : 0.9592787193493146,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2559898965905756,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s5",
+        "estimatedUtility" : 0.7782739691356535,
+        "weight" : 2.710281854076,
+        "bonus" : 0.28453983185862625,
+        "index" : 1.0628138009942798,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.9563447580248978,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s6a",
+        "estimatedUtility" : 0.5085330113803505,
+        "weight" : 1.611282570076,
+        "bonus" : 0.3690323549623147,
+        "index" : 0.8775653663426651,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 7.663208562101872,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s6b",
+        "estimatedUtility" : 0.6097082458126806,
+        "weight" : 0.804727094076,
+        "bonus" : 0.5221869178418489,
+        "index" : 1.1318951636545296,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 3.112145667498522,
+        "admissible" : true,
+        "selected" : true
+      } ]
+    },
+    "Q1" : {
+      "consistent" : true,
+      "newlyUnsatisfiable" : [ ],
+      "disagreement" : false
+    },
+    "Q6" : {
+      "a" : 0.2687140115163148,
+      "b" : 0.0,
+      "dataConsistent" : true,
+      "positives" : 1999,
+      "labelled" : 8775,
+      "r" : 0.8162358449997611,
+      "regles" : 5,
+      "couvertes" : 20929,
+      "descripteurs" : 5
+    },
+    "size" : {
+      "activeAxioms" : 93,
+      "objects" : 78,
+      "confirmed" : 13,
+      "tentative" : 35
+    },
+    "e37" : {
+      "candidates" : 7,
+      "quarantineBefore" : 29,
+      "strategyCalls" : 0,
+      "reinjectionCalls" : 30,
+      "unattributedReinjectionCalls" : 0,
+      "justifications" : 0,
+      "justificationCalls" : 0,
+      "sensorRealizations" : 1,
+      "sensorOracleCalls" : 0,
+      "governanceCalls" : 0,
+      "evaluationCalls" : 0,
+      "reinjectionSeconds" : 46.5514631,
+      "sensorSeconds" : 4.2787087,
+      "governanceSeconds" : 0.0022096
+    }
+  }, {
+    "cycle" : 14,
+    "presentation" : "2014J",
+    "window" : 2,
+    "configuration" : {
+      "strategies" : [ "s6b" ],
+      "policy" : {
+        "family" : null,
+        "reject" : 0.6000000238418579,
+        "accept" : 0.8999999761581421,
+        "r" : 3,
+        "w" : 2
+      }
+    },
+    "validationRegles" : {
+      "evaluees" : {
+        "s1a-3-1" : 0.9252875147469168,
+        "s1a-3-2" : 0.7807354934114841,
+        "s1a-3-3" : 0.7456438212084436,
+        "s1b-3-1" : 0.7838323385880276,
+        "s1b-3-2" : 0.7505532060542998
+      },
+      "invalidees" : [ ]
+    },
+    "strategies" : {
+      "s6b" : {
+        "candidates" : 7,
+        "learningCpuSeconds" : 1.421875,
+        "reasonerCalls" : 21,
+        "reinjectionNanos" : 12914677200,
+        "testsRequested" : 21,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 7,
+        "retainedConcepts" : [ "EtudiantASuivre" ]
+      }
+    },
+    "maintenance" : {
+      "tests" : 41,
+      "justifications" : 0
+    },
+    "inscriptions" : 11260,
+    "reinjection" : {
+      "confirmations" : 0,
+      "retirements" : 6,
+      "newObjects" : 7,
+      "reobservations" : 0,
+      "replacements" : 6
+    },
+    "predictions" : {
+      "produites" : 7,
+      "confirmees" : 0,
+      "arbitragesCumules" : 0,
+      "reparationsCumulees" : 0
+    },
+    "sensor" : {
+      "pi:EtudiantASuivre" : 0.12467236467236467,
+      "pi:EtudiantActif" : 0.8993732193732193,
+      "pi:EvaluationEchouee" : 0.03862183939983329,
+      "pi:EnAbandon" : 0.06951566951566951,
+      "pi:Diplome" : 0.0,
+      "pi:Module" : 1.0,
+      "pi:Programme" : 1.0,
+      "pi:Decrocheur" : 0.08022792022792023,
+      "nu:Etudiant" : 0.0
+    },
+    "sensorAlarms" : [ ],
+    "policyIndicators" : {
+      "d" : 0.4,
+      "e" : 0.0,
+      "quarantine" : 36
+    },
+    "governance" : {
+      "alarm" : false,
+      "alarmedSeries" : [ ],
+      "gamma" : 0.9,
+      "next" : [ "s5" ],
+      "position" : 3,
+      "nextPosition" : 3,
+      "rule" : "durcir",
+      "evaluations" : {
+        "s6b" : {
+          "candidates" : 7,
+          "conflicts" : 0,
+          "retained" : 7,
+          "coherence" : 1.0,
+          "coverage" : 0.125,
+          "stability" : 0.0,
+          "cost" : 0.8238933058572725,
+          "utility" : 0.4076660041214091
+        }
+      },
+      "scores" : [ {
+        "strategy" : "s1a",
+        "estimatedUtility" : 0.6256312380912474,
+        "weight" : 1.8992536686684003,
+        "bonus" : 0.3376513912561588,
+        "index" : 0.9632826293474062,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.7696559944598343,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s1b",
+        "estimatedUtility" : 0.6152216635818512,
+        "weight" : 1.8992536686684003,
+        "bonus" : 0.3376513912561588,
+        "index" : 0.95287305483801,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.4398034254056197,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s2",
+        "estimatedUtility" : 0.11998405285049378,
+        "weight" : 0.4369718145924,
+        "bonus" : 0.7039362300042723,
+        "index" : 0.823920282854766,
+        "estimatedCoherence" : 0.0,
+        "estimatedCost" : 3.1693600391117487,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s3",
+        "estimatedUtility" : 0.7305048208956878,
+        "weight" : 2.4392536686684,
+        "bonus" : 0.29794187538333233,
+        "index" : 1.0284466962790202,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 1.707096309128116,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s4a",
+        "estimatedUtility" : 0.5790571049739475,
+        "weight" : 1.3452136686684,
+        "bonus" : 0.4012032059633518,
+        "index" : 0.9802603109372993,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2559898965905756,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s4b",
+        "estimatedUtility" : 0.5761224657375061,
+        "weight" : 1.3452136686684,
+        "bonus" : 0.4012032059633518,
+        "index" : 0.9773256717008579,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2559898965905756,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s5",
+        "estimatedUtility" : 0.7782739691356535,
+        "weight" : 2.4392536686684,
+        "bonus" : 0.29794187538333233,
+        "index" : 1.0762158445189858,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.9563447580248977,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s6a",
+        "estimatedUtility" : 0.5085330113803505,
+        "weight" : 1.4501543130684,
+        "bonus" : 0.3864140608940418,
+        "index" : 0.8949470722743922,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 7.663208562101873,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s6b",
+        "estimatedUtility" : 0.5689880818206461,
+        "weight" : 1.7242543846684,
+        "bonus" : 0.3543719684501128,
+        "index" : 0.9233600502707588,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 7.221177990938617,
+        "admissible" : true,
+        "selected" : false
+      } ]
+    },
+    "Q1" : {
+      "consistent" : true,
+      "newlyUnsatisfiable" : [ ],
+      "disagreement" : false
+    },
+    "Q6" : {
+      "a" : 0.5444546287809349,
+      "b" : 0.0,
+      "dataConsistent" : true,
+      "positives" : 2211,
+      "labelled" : 8165,
+      "r" : 0.8592396109637489,
+      "regles" : 5,
+      "couvertes" : 16965,
+      "descripteurs" : 5
+    },
+    "size" : {
+      "activeAxioms" : 93,
+      "objects" : 85,
+      "confirmed" : 13,
+      "tentative" : 36
+    },
+    "e37" : {
+      "candidates" : 7,
+      "quarantineBefore" : 35,
+      "strategyCalls" : 0,
+      "reinjectionCalls" : 31,
+      "unattributedReinjectionCalls" : 0,
+      "justifications" : 0,
+      "justificationCalls" : 0,
+      "sensorRealizations" : 1,
+      "sensorOracleCalls" : 0,
+      "governanceCalls" : 0,
+      "evaluationCalls" : 0,
+      "reinjectionSeconds" : 33.8583383,
+      "sensorSeconds" : 2.7598724,
+      "governanceSeconds" : 0.0020998
+    }
+  }, {
+    "cycle" : 15,
+    "presentation" : "2014J",
+    "window" : 3,
+    "configuration" : {
+      "strategies" : [ "s5" ],
+      "policy" : {
+        "family" : null,
+        "reject" : 0.6000000238418579,
+        "accept" : 0.8999999761581421,
+        "r" : 3,
+        "w" : 2
+      }
+    },
+    "validationRegles" : {
+      "evaluees" : {
+        "s1a-3-1" : 0.9259116598039957,
+        "s1a-3-2" : 0.7926347677122035,
+        "s1a-3-3" : 0.7594748744171844,
+        "s1b-3-1" : 0.7936583737107143,
+        "s1b-3-2" : 0.763742922622775
+      },
+      "invalidees" : [ ]
+    },
+    "strategies" : {
+      "s5" : {
+        "candidates" : 14,
+        "learningCpuSeconds" : 0.015625,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 2187319200,
+        "testsRequested" : 3,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 13,
+        "retainedConcepts" : [ "Module", "Programme" ]
+      }
+    },
+    "maintenance" : {
+      "tests" : 55,
+      "justifications" : 0
+    },
+    "inscriptions" : 11260,
+    "reinjection" : {
+      "confirmations" : 0,
+      "retirements" : 0,
+      "newObjects" : 0,
+      "reobservations" : 14,
+      "replacements" : 0
+    },
+    "predictions" : {
+      "produites" : 0,
+      "confirmees" : 0,
+      "arbitragesCumules" : 0,
+      "reparationsCumulees" : 0
+    },
+    "sensor" : {
+      "pi:EtudiantASuivre" : 0.18567054500918556,
+      "pi:EtudiantActif" : 0.8649112063686467,
+      "pi:EvaluationEchouee" : 0.05279579604236801,
+      "pi:EnAbandon" : 0.06270667483159828,
+      "pi:Diplome" : 0.0,
+      "pi:Module" : 1.0,
+      "pi:Programme" : 1.0,
+      "pi:Decrocheur" : 0.11635027556644213,
+      "nu:Etudiant" : 0.0
+    },
+    "sensorAlarms" : [ "pi:EtudiantActif" ],
+    "policyIndicators" : {
+      "d" : 0.0,
+      "e" : 0.0,
+      "quarantine" : 36
+    },
+    "governance" : {
+      "alarm" : true,
+      "alarmedSeries" : [ "pi:EtudiantActif" ],
+      "gamma" : 0.6,
+      "next" : [ "s3" ],
+      "position" : 3,
+      "nextPosition" : 3,
+      "rule" : "—",
+      "evaluations" : {
+        "s5" : {
+          "candidates" : 14,
+          "conflicts" : 0,
+          "retained" : 13,
+          "coherence" : 1.0,
+          "coverage" : 0.2222222222222222,
+          "stability" : 1.0,
+          "cost" : 0.08118867867075592,
+          "utility" : 0.7933772537549422
+        }
+      },
+      "scores" : [ {
+        "strategy" : "s1a",
+        "estimatedUtility" : 0.6256312380912474,
+        "weight" : 1.1395522012010402,
+        "bonus" : 0.40194421900171057,
+        "index" : 1.027575457092958,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.7696559944598343,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s1b",
+        "estimatedUtility" : 0.615221663581851,
+        "weight" : 1.1395522012010402,
+        "bonus" : 0.40194421900171057,
+        "index" : 1.0171658825835617,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.4398034254056197,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s2",
+        "estimatedUtility" : 0.11998405285049378,
+        "weight" : 0.26218308875544,
+        "bonus" : 0.837974033346782,
+        "index" : 0.9579580861972757,
+        "estimatedCoherence" : 0.0,
+        "estimatedCost" : 3.1693600391117487,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s3",
+        "estimatedUtility" : 0.7107619804644113,
+        "weight" : 1.46355220120104,
+        "bonus" : 0.35467354055119454,
+        "index" : 1.065435521015606,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 1.707096309128116,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4a",
+        "estimatedUtility" : 0.5790571049739475,
+        "weight" : 0.80712820120104,
+        "bonus" : 0.47759705263462454,
+        "index" : 1.056654157608572,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2559898965905756,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s4b",
+        "estimatedUtility" : 0.5761224657375061,
+        "weight" : 0.80712820120104,
+        "bonus" : 0.47759705263462454,
+        "index" : 1.0537195183721306,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2559898965905756,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s5",
+        "estimatedUtility" : 0.7844046631034637,
+        "weight" : 2.46355220120104,
+        "bonus" : 0.27337073117722155,
+        "index" : 1.0577753942806853,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.9760363562478473,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s6a",
+        "estimatedUtility" : 0.5085330113803506,
+        "weight" : 0.87009258784104,
+        "bonus" : 0.4599918790191037,
+        "index" : 0.9685248903994543,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 7.663208562101872,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s6b",
+        "estimatedUtility" : 0.5689880818206461,
+        "weight" : 1.03455263080104,
+        "bonus" : 0.4218485923154962,
+        "index" : 0.9908366741361423,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 7.221177990938617,
+        "admissible" : true,
+        "selected" : false
+      } ]
+    },
+    "Q1" : {
+      "consistent" : true,
+      "newlyUnsatisfiable" : [ ],
+      "disagreement" : false
+    },
+    "Q6" : {
+      "a" : 0.5301088270858525,
+      "b" : 0.0,
+      "dataConsistent" : true,
+      "positives" : 2670,
+      "labelled" : 7653,
+      "r" : 0.7880533466908772,
+      "regles" : 5,
+      "couvertes" : 15971,
+      "descripteurs" : 5
+    },
+    "size" : {
+      "activeAxioms" : 93,
+      "objects" : 85,
+      "confirmed" : 13,
+      "tentative" : 36
+    },
+    "e37" : {
+      "candidates" : 14,
+      "quarantineBefore" : 36,
+      "strategyCalls" : 0,
+      "reinjectionCalls" : 17,
+      "unattributedReinjectionCalls" : 0,
+      "justifications" : 0,
+      "justificationCalls" : 0,
+      "sensorRealizations" : 1,
+      "sensorOracleCalls" : 0,
+      "governanceCalls" : 0,
+      "evaluationCalls" : 0,
+      "reinjectionSeconds" : 32.3897619,
+      "sensorSeconds" : 2.9752261,
+      "governanceSeconds" : 0.0029414
+    }
+  }, {
+    "cycle" : 16,
+    "presentation" : "2014J",
+    "window" : 4,
+    "configuration" : {
+      "strategies" : [ "s3" ],
+      "policy" : {
+        "family" : null,
+        "reject" : 0.6000000238418579,
+        "accept" : 0.8999999761581421,
+        "r" : 3,
+        "w" : 2
+      }
+    },
+    "validationRegles" : {
+      "evaluees" : {
+        "s1a-3-1" : 0.9241220605286111,
+        "s1a-3-2" : 0.7894000158791931,
+        "s1a-3-3" : 0.7640518493465084,
+        "s1b-3-1" : 0.7918155364076507,
+        "s1b-3-2" : 0.7669976603155915
+      },
+      "invalidees" : [ ]
+    },
+    "strategies" : {
+      "s3" : {
+        "candidates" : 9,
+        "learningCpuSeconds" : 0.03125,
+        "reasonerCalls" : 0,
+        "reinjectionNanos" : 2274200,
+        "testsRequested" : 0,
+        "justifications" : 0,
+        "conflicts" : 0,
+        "retainedClasses" : 9,
+        "retainedConcepts" : [ "Diplome", "EtudiantActif", "EvaluationEchouee" ]
+      }
+    },
+    "sqlState" : {
+      "structures" : [ ],
+      "withoutSqlEffect" : {
+        "DescriptionCorrespondence" : 2
+      },
+      "notEvaluable" : [ ]
+    },
+    "appliedStatistics" : [ {
+      "quantity" : "mediane:moyenne_scores_mi_presentation",
+      "kind" : "distribution"
+    }, {
+      "quantity" : "selectivite:W2-02:imd=0-10%",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "selectivite:W2-02:etudes=LowerThanALevel",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "regle:EtudiantInactif=>PreditARisque",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "regle:ActiviteReguliere=>PreditSansSuivi",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "regle:ActiviteReguliere&ChargeElevee=>PreditSansSuivi",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "regle:EvaluationReussie=>PreditSansSuivi",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "regle:ChargeElevee&EvaluationReussie=>PreditSansSuivi",
+      "kind" : "correlation"
+    }, {
+      "quantity" : "selectivite:W2-02:region=Scotland",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "selectivite:W2-01:clics_s1_3<30",
+      "kind" : "selectivity"
+    }, {
+      "quantity" : "selectivite:W2-02:conjointe",
+      "kind" : "selectivity"
+    } ],
+    "maintenance" : {
+      "tests" : 55,
+      "justifications" : 0
+    },
+    "inscriptions" : 11260,
+    "reinjection" : {
+      "confirmations" : 0,
+      "retirements" : 0,
+      "newObjects" : 5,
+      "reobservations" : 4,
+      "replacements" : 0
+    },
+    "predictions" : {
+      "produites" : 0,
+      "confirmees" : 0,
+      "arbitragesCumules" : 0,
+      "reparationsCumulees" : 0
+    },
+    "sensor" : {
+      "pi:EtudiantASuivre" : 0.06298183718803084,
+      "pi:EtudiantActif" : 0.8320919900692539,
+      "pi:EvaluationEchouee" : 0.053597650513950074,
+      "pi:EnAbandon" : 0.028616228929831438,
+      "pi:Diplome" : 0.7130537044296354,
+      "pi:Module" : 1.0,
+      "pi:Programme" : 1.0,
+      "pi:Decrocheur" : 0.0,
+      "nu:Etudiant" : 0.0
+    },
+    "sensorAlarms" : [ ],
+    "policyIndicators" : {
+      "d" : 0.0,
+      "e" : 0.0,
+      "quarantine" : 41
+    },
+    "governance" : {
+      "alarm" : false,
+      "alarmedSeries" : [ ],
+      "gamma" : 0.6,
+      "next" : [ "s4a" ],
+      "position" : 3,
+      "nextPosition" : 3,
+      "rule" : "—",
+      "evaluations" : {
+        "s3" : {
+          "candidates" : 9,
+          "conflicts" : 0,
+          "retained" : 9,
+          "coherence" : 1.0,
+          "coverage" : 0.375,
+          "stability" : 0.125,
+          "cost" : 0.38116902768721544,
+          "utility" : 0.5678246458469176
+        }
+      },
+      "scores" : [ {
+        "strategy" : "s1a",
+        "estimatedUtility" : 0.6256312380912474,
+        "weight" : 0.683731320720624,
+        "bonus" : 0.47702595531349645,
+        "index" : 1.102657193404744,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.7696559944598345,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s1b",
+        "estimatedUtility" : 0.615221663581851,
+        "weight" : 0.683731320720624,
+        "bonus" : 0.47702595531349645,
+        "index" : 1.0922476188953474,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.4398034254056197,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s2",
+        "estimatedUtility" : 0.11998405285049378,
+        "weight" : 0.157309853253264,
+        "bonus" : 0.9945045727438394,
+        "index" : 1.1144886255943331,
+        "estimatedCoherence" : 0.0,
+        "estimatedCost" : 3.1693600391117487,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s3",
+        "estimatedUtility" : 0.6369688465440124,
+        "weight" : 1.878131320720624,
+        "bonus" : 0.28782053073659547,
+        "index" : 0.924789377280608,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 3.310049457045315,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s4a",
+        "estimatedUtility" : 0.5790571049739474,
+        "weight" : 0.484276920720624,
+        "bonus" : 0.5668104665214067,
+        "index" : 1.1458675714953541,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2559898965905756,
+        "admissible" : true,
+        "selected" : true
+      }, {
+        "strategy" : "s4b",
+        "estimatedUtility" : 0.576122465737506,
+        "weight" : 0.484276920720624,
+        "bonus" : 0.5668104665214067,
+        "index" : 1.1429329322589128,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.2559898965905756,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s5",
+        "estimatedUtility" : 0.7844046631034637,
+        "weight" : 1.478131320720624,
+        "bonus" : 0.3244354018038711,
+        "index" : 1.1088400649073349,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 0.9760363562478472,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s6a",
+        "estimatedUtility" : 0.5337734219667931,
+        "weight" : 0.522055552704624,
+        "bonus" : 0.5459167097129076,
+        "index" : 1.0796901316797007,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 7.663208562101871,
+        "admissible" : true,
+        "selected" : false
+      }, {
+        "strategy" : "s6b",
+        "estimatedUtility" : 0.5689880818206461,
+        "weight" : 0.620731578480624,
+        "bonus" : 0.5006483940650901,
+        "index" : 1.0696364758857362,
+        "estimatedCoherence" : 1.0,
+        "estimatedCost" : 7.221177990938617,
+        "admissible" : true,
+        "selected" : false
+      } ]
+    },
+    "Q1" : {
+      "consistent" : true,
+      "newlyUnsatisfiable" : [ ],
+      "disagreement" : false
+    },
+    "Q6" : {
+      "a" : null,
+      "b" : null
+    },
+    "size" : {
+      "activeAxioms" : 93,
+      "objects" : 90,
+      "confirmed" : 13,
+      "tentative" : 41
+    },
+    "e37" : {
+      "candidates" : 9,
+      "quarantineBefore" : 36,
+      "strategyCalls" : 0,
+      "reinjectionCalls" : 17,
+      "unattributedReinjectionCalls" : 0,
+      "justifications" : 0,
+      "justificationCalls" : 0,
+      "sensorRealizations" : 1,
+      "sensorOracleCalls" : 0,
+      "governanceCalls" : 0,
+      "evaluationCalls" : 0,
+      "reinjectionSeconds" : 28.8486738,
+      "sensorSeconds" : 2.3726039,
+      "governanceSeconds" : 0.0014959
+    }
+  } ],
+  "disagreements" : [ ]
+}

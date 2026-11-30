@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:acquiredExplicit="http://www.univ-fianarantsoa.mg/these/cwmk/AcquiredExplicit" xmlns:dL="http://www.univ-fianarantsoa.mg/these/cwmk/DL" xmlns:ontology="http://www.univ-fianarantsoa.mg/these/cwmk/Ontology">
+  <ontology:Ontology name="S32" uri="http://www.univ-fianarantsoa.mg/these/e14/synth/S32">
+    <element xsi:type="ontology:AtomicClass" name="A" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#A"/>
+    <element xsi:type="ontology:DataTypeProperty" name="u" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#u"/>
+    <element xsi:type="ontology:Datatype" name="integer" uri="http://www.w3.org/2001/XMLSchema#integer"/>
+    <element xsi:type="ontology:DatatypeRestriction" name="ce1-DatatypeRestriction" onDatatype="/0/@element.2">
+      <facet name="facet2" facet="http://www.w3.org/2001/XMLSchema#minInclusive">
+        <value name="lit3" lexicalForm="0" datatype="/0/@element.2"/>
+      </facet>
+      <facet name="facet4" facet="http://www.w3.org/2001/XMLSchema#maxInclusive">
+        <value name="lit5" lexicalForm="20" datatype="/0/@element.2"/>
+      </facet>
+    </element>
+    <element xsi:type="ontology:AllValuesFrom" name="ce6-AllValuesFrom" onProperty="/0/@element.1" allValuesFrom="/0/@element.3"/>
+    <element xsi:type="dL:SubClassOf" name="ax7-SubClassOf" subClass="/0/@element.0" superClass="/0/@element.4"/>
+  </ontology:Ontology>
+  <acquiredExplicit:ExplicitKnowledge name="explicite-S32" content="/0/@element.5" source="OWL : http://www.univ-fianarantsoa.mg/these/e14/synth/S32"/>
+</xmi:XMI>

@@ -1,0 +1,7 @@
+element,cible
+Dimension:Module,http://fianarantsoa.mg/these/education#Module
+Level:Module/Programme,http://fianarantsoa.mg/these/education#Programme
+Level:Module/Domaine,http://fianarantsoa.mg/these/education#Domaine
+Association:Module/Module,http://fianarantsoa.mg/these/education#releveDe
+Association:Module/Programme,http://fianarantsoa.mg/these/education#rattacheA
+Table:studentInfo,http://fianarantsoa.mg/these/education#Etudiant

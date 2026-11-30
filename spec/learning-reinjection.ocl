@@ -1,0 +1,36 @@
+-- Invariants des paquetages Learning et Reinjection (chapitre 5, section 5.4.5)
+-- Codes 5.1 à 5.4 de la thèse (version compilée du 25/10/2026). Noms de paquetages
+-- à adapter à la conversion Ecore du CWM utilisée par E1 (écarts D-4, D-5, D-20).
+
+-- Code 5.1 — La stratégie d'une provenance est un modèle d'apprentissage ou un modèle de fouille.
+context AcquiredExplicit::Provenance inv strategieApprentissage:
+  self.strategy->isEmpty() or
+  self.strategy->forAll(s | s.oclIsKindOf(Learning::MLModel) or
+                            s.oclIsKindOf(DataMining::MiningModel))
+
+-- Code 5.2 — Une unité de connaissance acquise sans axiome est une connaissance statistique.
+context AcquiredExplicit::AcquiredKnowledge inv uniteStatistique:
+  self.content->isEmpty() implies
+    Learning::StatisticalDescriptor.allInstances()->exists(d | d.unit = self)
+
+-- Code 5.3 — Statut courant et justification des rejets.
+context Reinjection::ReinjectionDecision
+  inv statutCourant:
+    let derniere : Integer = Reinjection::ReinjectionDecision.allInstances()
+          ->select(d | d.knowledge = self.knowledge)->collect(d | d.cycle)->max()
+    in self.cycle = derniere implies self.knowledge.status = self.status
+  inv rejetJustifie:
+    (self.reason = DecisionReason::domainConflict or
+     self.reason = DecisionReason::dataConflict) implies self.justification->notEmpty()
+
+-- Code 5.4 — Support et mode des actions de réinjection.
+context Reinjection::ReinjectionAction
+  inv supportConfirme:
+    self.mode = ActionMode::applied implies
+      self.support->forAll(k | k.status = KnowledgeStatus::confirmed)
+  inv propositionPortee:
+    self.mode = ActionMode::proposed implies self.changeRequest->notEmpty()
+
+-- Remarque (consigne 4 de la section 5.4) : statutCourant suppose au plus une décision
+-- par objet et par cycle ; ajouter un invariant d'unicité si l'implémentation en
+-- enregistre plusieurs (réobservation + changement de statut dans le même cycle).

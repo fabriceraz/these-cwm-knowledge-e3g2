@@ -1,0 +1,51 @@
+// Politique de gouvernance d'E3 (figure 6.3, GovernancePolicy) et paramètres des méthodes et des scénarios, à valider
+// par l'auteur avant le gel (prompt 4, docs/E3-criteres.md). Lue une fois au début d'un run et écrite dans le
+// référentiel (règle 14 de CLAUDE.md) ; les services lisent ensuite la configuration du cycle dans le référentiel.
+{
+  "poids": { "coherence": 0.35, "couverture": 0.25, "stabilite": 0.25, "cout": 0.15 },
+  // B = part × somme des coûts a priori (moyennes des appels au raisonneur, D3-6, D3-8, D3-9), lus dans
+  // results/E3/E3-phase0-synthese.json.
+  "budgetPart": 0.75,
+  "etaCoh": 0.6,
+  "qMin": 0.5,
+  "xi": 0.02,
+  "gammaNom": 0.9,
+  "gammaBas": 0.6,
+  "L": 2,
+  "lambda": 1.0,
+  "zeta": 0.01,
+  "Lambda": 0.08,
+  "epsPlus": 0.15,
+  "epsMoins": 0.05,
+  "epsE": 0.4,
+  "h": 3,
+  "H": 3,
+  "W": 4,
+  // D3-7 : test de Page–Hinkley sur la série par position de fenêtre (période 4).
+  "periodeCapteur": 4,
+  // Chaîne de politiques (définition 6.9) : (θ_rej, θ_acc, r, w) ; position initiale 2 = θ0 (section 5.6).
+  "chaine": [[0.5, 0.80, 2, 4], [0.5, 0.85, 2, 3], [0.6, 0.90, 3, 2]],
+  "positionInitiale": 2,
+  // D2-5, D3-2, D3-15 : politique de la famille assertion, r = 1.
+  "politiqueAssertions": { "r": 1 },
+  "cibles": ["EtudiantASuivre", "EtudiantActif", "EvaluationEchouee", "EnAbandon", "Diplome", "Module", "Programme"],
+  // D3-19 : concepts cibles des connaissances qui ne les nomment pas (cib, éq. 6.3).
+  "ciblesConcepts": {
+    "http://fianarantsoa.mg/these/appris#suivre_fenetre_suivante": ["EtudiantASuivre"],
+    "EtudiantEnDifficulte": ["EtudiantASuivre"],
+    "PreditARisque": ["EtudiantASuivre"]
+  },
+  "ciblesTables": {
+    "studentVle": ["EtudiantActif"],
+    "studentAssessment": ["EvaluationEchouee"],
+    "studentRegistration": ["EnAbandon"],
+    "studentInfo": ["Diplome"],
+    "Module": ["Module", "Programme"]
+  },
+  "M1": ["s1a", "s4a", "s6a"],
+  "M1ind": ["s1a", "s6a"],
+  "F": [["s1a", "s4a", "s6a"], ["s1a", "s6a"], ["s1b", "s4a", "s6b"], ["s3", "s4a", "s6b"], ["s1a", "s3", "s4b"],
+        ["s1b", "s4b", "s6a"]],
+  "Q4horizon": 2,
+  "scenario": { "cStar": 9, "rampe": 6, "extensionnelle": 0.30, "bruit": 0.10, "contradictions": 0.05 }
+}

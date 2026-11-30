@@ -1,0 +1,2 @@
+commit f027ba6287e7bc7a378a4708ff27581ebdb5cb64 ; 1302 s ; seul (1 JVM)
+/c/Program Files/Java/jdk-21/bin/java -Xmx4g -Doracle.single=true -Dg2.ontologie=v2 -Dg2.traces=true -Dg2.lots=C,O,Q,B,G,V,R,A,D,M -Dg2.condition=C2 -De3.cycles=8 -Dg2.lastCycle=8 -De3.home=cwmk-g2 -De3.refDir=runs-reglage-E3G2 -De3.scenario=S0 -De3.method=M0 -De3.seed=0 -De3.replica=0 -De3.out=results/G2/reglage-E3G2 -De3.dbSuffix=-w1 -cp CLASSPATH mg.univfianar.these.cwmk.experiments.e3.E3Run C:/Users/fabri/OneDrive/Bureau/Thèse/Lab Application/CWM_EMF-master 

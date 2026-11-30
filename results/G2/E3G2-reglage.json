@@ -1,0 +1,198 @@
+{
+  "experience": "E3G2-reglage",
+  "date": "2026-11-08T07:33:30+03:00",
+  "commit": "f027ba6287e7bc7a378a4708ff27581ebdb5cb64",
+  "gitStatus": "?? CWM_EMF-master/results/G2/reglage-E3G2/",
+  "python": "3.14.0",
+  "script": "scripts/g2_pilote.py couts-e3g2",
+  "criteres": "section 4 de docs/G2-criteres.md (D5-26), décision 4 du 08/11/2026",
+  "source": "results/G2/reglage-E3G2/S0-M0-g0.json",
+  "sourceSha256": "7a655d325edbfadc3dbb161605f8a7dc7b28cc304749b3b6660edde79c128ad5",
+  "commitPilote": "f027ba6287e7bc7a378a4708ff27581ebdb5cb64",
+  "pilotWorkingTreeModified": false,
+  "lancement": "commit f027ba6287e7bc7a378a4708ff27581ebdb5cb64 ; 1302 s ; seul (1 JVM)\n/c/Program Files/Java/jdk-21/bin/java -Xmx4g -Doracle.single=true -Dg2.ontologie=v2 -Dg2.traces=true -Dg2.lots=C,O,Q,B,G,V,R,A,D,M -Dg2.condition=C2 -De3.cycles=8 -Dg2.lastCycle=8 -De3.home=cwmk-g2 -De3.refDir=runs-reglage-E3G2 -De3.scenario=S0 -De3.method=M0 -De3.seed=0 -De3.replica=0 -De3.out=results/G2/reglage-E3G2 -De3.dbSuffix=-w1 -cp CLASSPATH mg.univfianar.these.cwmk.experiments.e3.E3Run C:/Users/fabri/OneDrive/Bureau/Thèse/Lab Application/CWM_EMF-master",
+  "garde2013": {
+    "cycles": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "lastCycle": 8
+  },
+  "derivation": "a_L = temps CPU d'apprentissage / Σ lignes × attributs lus ; a_V = secondes de réinjection / tests demandés, maintenance comprise ; a_J = 10 × a_V ; coût a priori = moyenne par cycle de a_L·u + a_V·v + a_J·j ; B = 0,4 × Σ coûts a priori + maintenance moyenne (C6-1, C6-2 ; même règle que G2.5)",
+  "propose": {
+    "coutApprentissage": 3.3005720259637484e-06,
+    "coutTest": 0.3337654350769231,
+    "coutJustification": 3.3376543507692307,
+    "coutAPriori": {
+      "s1a": 0.4509,
+      "s1b": 0.2576,
+      "s2": 1.3153,
+      "s3": 0.7729,
+      "s4a": 0.254,
+      "s4b": 0.254,
+      "s5": 0.8768,
+      "s6a": 3.7124,
+      "s6b": 3.648
+    },
+    "budget": 10.9166
+  },
+  "actuel": {
+    "coutApprentissage": 2.5533985708693778e-06,
+    "coutTest": 6.532390681005587,
+    "coutJustification": 65.32390681005587,
+    "coutAPriori": {
+      "s1a": 24.8453,
+      "s1b": 7.5483,
+      "s2": 11.2131,
+      "s3": 0.5979,
+      "s4a": 2.5493,
+      "s4b": 2.5493,
+      "s5": 17.148,
+      "s6a": 20.9618,
+      "s6b": 20.912
+    },
+    "budget": 449.9713
+  },
+  "rapport": {
+    "budget": 0.024260658401991417,
+    "coutTest": 0.05109391819558834,
+    "coutApprentissage": 1.2926192031352057
+  },
+  "inchanges": {
+    "qMinParFamille": {
+      "assertion": 0.41,
+      "correspondence": 0.45,
+      "logical": 0.36,
+      "statistical": 0.6,
+      "structural": 0.17
+    },
+    "seuilsParFamille": {
+      "assertion": [
+        [
+          0.41,
+          0.71
+        ],
+        [
+          0.41,
+          0.76
+        ],
+        [
+          0.51,
+          0.81
+        ]
+      ],
+      "correspondence": [
+        [
+          0.45,
+          0.75
+        ],
+        [
+          0.45,
+          0.8
+        ],
+        [
+          0.55,
+          0.85
+        ]
+      ],
+      "logical": [
+        [
+          0.36,
+          0.66
+        ],
+        [
+          0.36,
+          0.71
+        ],
+        [
+          0.46,
+          0.76
+        ]
+      ],
+      "statistical": [
+        [
+          0.6,
+          0.9
+        ],
+        [
+          0.6,
+          0.95
+        ],
+        [
+          0.7,
+          1.0
+        ]
+      ],
+      "structural": [
+        [
+          0.17,
+          0.47
+        ],
+        [
+          0.17,
+          0.52
+        ],
+        [
+          0.27,
+          0.57
+        ]
+      ]
+    },
+    "motif": "q_min^f = θ_rej de la position 2 (règle des seuils) : ne dépend pas des coûts"
+  },
+  "mesures": {
+    "a_L": 3.3005720259637484e-06,
+    "a_V": 0.3337654350769231,
+    "a_J": 3.3376543507692307,
+    "tests": 325,
+    "justifications": 1,
+    "secondesReinjection": 108.4737664,
+    "secondesApprentissage": 30.921875,
+    "coutAPriori": {
+      "s1a": 0.4509,
+      "s1b": 0.2576,
+      "s2": 1.3153,
+      "s3": 0.7729,
+      "s4a": 0.254,
+      "s4b": 0.254,
+      "s5": 0.8768,
+      "s6a": 3.7124,
+      "s6b": 3.648
+    },
+    "maintenanceMoyenne": 6.299822587076923,
+    "budget": 10.916582587076924,
+    "reinjectionParCycle": [
+      5,
+      6,
+      9,
+      2,
+      26,
+      20,
+      26,
+      14
+    ]
+  },
+  "resumePilote": {
+    "Q1allConsistent": true,
+    "Q2": 0.9712230215827338,
+    "Q3jaccard": 0.6661751724776935,
+    "Q3demotions": 12,
+    "Q3flapping": 2,
+    "Q4": 0.8983050847457628,
+    "Q4evaluated": 59,
+    "Q4assertionsPrecision": 0.6574132492113565,
+    "Q5reasonerCalls": 413,
+    "Q5seconds": 152.8836778,
+    "Q5governanceShare": 0.08822417536059564,
+    "Q6aMeanF1": 0.49368301040707596,
+    "Q6bMeanF1": 0.3250045778297958,
+    "firstAlarm": null
+  },
+  "configurationModifiee": false
+}

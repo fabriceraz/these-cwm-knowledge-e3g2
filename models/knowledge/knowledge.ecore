@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore">
+  <ecore:EPackage name="CoreExtension" nsURI="http://www.univ-fianarantsoa.mg/these/cwmk/CoreExtension"
+      nsPrefix="coreExtension">
+    <eClassifiers xsi:type="ecore:EClass" name="AnnotatedElement" abstract="true"
+        eSuperTypes="../cwm/cwm.ecore#//Core/ModelElement"/>
+  </ecore:EPackage>
+  <ecore:EPackage name="Ontology" nsURI="http://www.univ-fianarantsoa.mg/these/cwmk/Ontology"
+      nsPrefix="ontology">
+    <eClassifiers xsi:type="ecore:EClass" name="KnowledgeElement" abstract="true"
+        eSuperTypes="#/0/AnnotatedElement"/>
+    <eClassifiers xsi:type="ecore:EClass" name="Ontology" eSuperTypes="#/0/AnnotatedElement">
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="uri" lowerBound="1" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="versionInfo" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="element" ordered="false"
+          upperBound="-1" eType="#/1/KnowledgeElement" containment="true"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="annotation" ordered="false"
+          upperBound="-1" eType="#/1/Annotation" containment="true"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="OntologyElement" abstract="true" eSuperTypes="#/1/KnowledgeElement">
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="uri" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="Class" abstract="true" eSuperTypes="#/1/OntologyElement"/>
+    <eClassifiers xsi:type="ecore:EClass" name="Property" abstract="true" eSuperTypes="#/1/OntologyElement">
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="functional" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Boolean"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="deprecated" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Boolean"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="DataRange" abstract="true" eSuperTypes="#/1/OntologyElement"/>
+    <eClassifiers xsi:type="ecore:EClass" name="Individual" eSuperTypes="#/1/OntologyElement"/>
+    <eClassifiers xsi:type="ecore:EClass" name="AnnotationProperty" eSuperTypes="#/1/OntologyElement"/>
+    <eClassifiers xsi:type="ecore:EClass" name="Annotation" eSuperTypes="#/0/AnnotatedElement">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="subject" ordered="false"
+          lowerBound="1" eType="#/0/AnnotatedElement"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="property" ordered="false"
+          lowerBound="1" eType="#/1/AnnotationProperty"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="value" ordered="false"
+          eType="#/1/Literal" containment="true"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="valueUri" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="Literal" eSuperTypes="#/0/AnnotatedElement">
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="lexicalForm" lowerBound="1"
+          eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="datatype" ordered="false"
+          eType="#/1/Datatype"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="language" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="FacetRestriction" eSuperTypes="#/0/AnnotatedElement">
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="facet" lowerBound="1"
+          eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="value" ordered="false"
+          lowerBound="1" eType="#/1/Literal" containment="true"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="AtomicClass" eSuperTypes="#/1/Class"/>
+    <eClassifiers xsi:type="ecore:EClass" name="Restriction" abstract="true" eSuperTypes="#/1/Class">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="onProperty" ordered="false"
+          lowerBound="1" eType="#/1/Property"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="SomeValuesFrom" eSuperTypes="#/1/Restriction">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="someValuesFrom" ordered="false"
+          lowerBound="1" eType="#/1/OntologyElement"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="AllValuesFrom" eSuperTypes="#/1/Restriction">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="allValuesFrom" ordered="false"
+          lowerBound="1" eType="#/1/OntologyElement"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="CardinalityRestriction" eSuperTypes="#/1/Restriction">
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="kind" lowerBound="1"
+          eType="#/1/CardinalityKind"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="cardinality" lowerBound="1"
+          eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="onClass" ordered="false"
+          eType="#/1/OntologyElement"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="BooleanCombination" abstract="true"
+        eSuperTypes="#/1/Class"/>
+    <eClassifiers xsi:type="ecore:EClass" name="Intersection" eSuperTypes="#/1/BooleanCombination">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="operand" ordered="false"
+          lowerBound="2" upperBound="-1" eType="#/1/Class"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="Union" eSuperTypes="#/1/BooleanCombination">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="operand" ordered="false"
+          lowerBound="2" upperBound="-1" eType="#/1/Class"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="Complement" eSuperTypes="#/1/BooleanCombination">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="operand" ordered="false"
+          lowerBound="1" eType="#/1/Class"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="EnumeratedClass" eSuperTypes="#/1/Class">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="oneOf" ordered="false"
+          lowerBound="1" upperBound="-1" eType="#/1/Individual"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="ObjectProperty" eSuperTypes="#/1/Property">
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="transitive" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Boolean"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="symmetric" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Boolean"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="inverseFunctional" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Boolean"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="DataTypeProperty" eSuperTypes="#/1/Property"/>
+    <eClassifiers xsi:type="ecore:EClass" name="Datatype" eSuperTypes="#/1/DataRange"/>
+    <eClassifiers xsi:type="ecore:EClass" name="DatatypeRestriction" eSuperTypes="#/1/DataRange">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="onDatatype" ordered="false"
+          lowerBound="1" eType="#/1/Datatype"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="facet" ordered="false"
+          lowerBound="1" upperBound="-1" eType="#/1/FacetRestriction" containment="true"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="DataOneOf" eSuperTypes="#/1/DataRange">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="value" ordered="false"
+          lowerBound="1" upperBound="-1" eType="#/1/Literal" containment="true"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EEnum" name="CardinalityKind">
+      <eLiterals name="min" literal="min"/>
+      <eLiterals name="max" value="1" literal="max"/>
+      <eLiterals name="exact" value="2" literal="exact"/>
+    </eClassifiers>
+  </ecore:EPackage>
+  <ecore:EPackage name="DL" nsURI="http://www.univ-fianarantsoa.mg/these/cwmk/DL"
+      nsPrefix="dL">
+    <eClassifiers xsi:type="ecore:EClass" name="Axiom" abstract="true" eSuperTypes="#/1/KnowledgeElement"/>
+    <eClassifiers xsi:type="ecore:EClass" name="TBoxAxiom" abstract="true" eSuperTypes="#/2/Axiom"/>
+    <eClassifiers xsi:type="ecore:EClass" name="ABoxAxiom" abstract="true" eSuperTypes="#/2/Axiom"/>
+    <eClassifiers xsi:type="ecore:EClass" name="SubClassOf" eSuperTypes="#/2/TBoxAxiom">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="subClass" ordered="false"
+          lowerBound="1" eType="#/1/Class"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="superClass" ordered="false"
+          lowerBound="1" eType="#/1/Class"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="EquivalentClasses" eSuperTypes="#/2/TBoxAxiom">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="classes" ordered="false"
+          lowerBound="2" upperBound="-1" eType="#/1/Class"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="DisjointClasses" eSuperTypes="#/2/TBoxAxiom">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="classes" ordered="false"
+          lowerBound="2" upperBound="-1" eType="#/1/Class"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="SubPropertyOf" eSuperTypes="#/2/TBoxAxiom">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="subProperty" ordered="false"
+          lowerBound="1" eType="#/1/Property"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="superProperty" ordered="false"
+          lowerBound="1" eType="#/1/Property"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="PropertyChain" eSuperTypes="#/2/TBoxAxiom">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="properties" unique="false"
+          lowerBound="2" upperBound="-1" eType="#/1/ObjectProperty"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="superProperty" ordered="false"
+          lowerBound="1" eType="#/1/ObjectProperty"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="HasKey" eSuperTypes="#/2/TBoxAxiom">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="keyClass" ordered="false"
+          lowerBound="1" eType="#/1/Class"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="properties" ordered="false"
+          lowerBound="1" upperBound="-1" eType="#/1/Property"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="ClassAssertion" eSuperTypes="#/2/ABoxAxiom">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="individual" ordered="false"
+          lowerBound="1" eType="#/1/Individual"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="type" ordered="false"
+          lowerBound="1" eType="#/1/Class"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="ObjectPropertyAssertion" eSuperTypes="#/2/ABoxAxiom">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="subject" ordered="false"
+          lowerBound="1" eType="#/1/Individual"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="property" ordered="false"
+          lowerBound="1" eType="#/1/ObjectProperty"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="object" ordered="false"
+          lowerBound="1" eType="#/1/Individual"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="DataPropertyAssertion" eSuperTypes="#/2/ABoxAxiom">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="subject" ordered="false"
+          lowerBound="1" eType="#/1/Individual"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="property" ordered="false"
+          lowerBound="1" eType="#/1/DataTypeProperty"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="value" ordered="false"
+          lowerBound="1" eType="#/1/Literal" containment="true"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="SameIndividual" eSuperTypes="#/2/ABoxAxiom">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="individuals" ordered="false"
+          lowerBound="2" upperBound="-1" eType="#/1/Individual"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="DifferentIndividuals" eSuperTypes="#/2/ABoxAxiom">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="individuals" ordered="false"
+          lowerBound="2" upperBound="-1" eType="#/1/Individual"/>
+    </eClassifiers>
+  </ecore:EPackage>
+  <ecore:EPackage name="AcquiredExplicit" nsURI="http://www.univ-fianarantsoa.mg/these/cwmk/AcquiredExplicit"
+      nsPrefix="acquiredExplicit">
+    <eClassifiers xsi:type="ecore:EEnum" name="KnowledgeKind">
+      <eLiterals name="domain" literal="domain"/>
+      <eLiterals name="technical" value="1" literal="technical"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EEnum" name="KnowledgeStatus">
+      <eLiterals name="tentative" literal="tentative"/>
+      <eLiterals name="confirmed" value="1" literal="confirmed"/>
+      <eLiterals name="rejected" value="2" literal="rejected"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="KnowledgeUnit" abstract="true" eSuperTypes="#/0/AnnotatedElement">
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="kind" lowerBound="1"
+          eType="#/3/KnowledgeKind"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="content" ordered="false"
+          upperBound="-1" eType="#/2/Axiom"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="ExplicitKnowledge" eSuperTypes="#/3/KnowledgeUnit">
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="author" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="source" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="AcquiredKnowledge" eSuperTypes="#/3/KnowledgeUnit">
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="confidence" lowerBound="1"
+          eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="support" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="status" lowerBound="1"
+          eType="#/3/KnowledgeStatus"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="provenance" ordered="false"
+          lowerBound="1" eType="#/3/Provenance" containment="true"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="Provenance" eSuperTypes="#/0/AnnotatedElement">
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="cycle" lowerBound="1"
+          eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="timestamp" lowerBound="1"
+          eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Time"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="strategy" ordered="false"
+          eType="ecore:EClass ../cwm/cwm.ecore#//Core/ModelElement"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="data" ordered="false"
+          upperBound="-1" eType="ecore:EClass ../cwm/cwm.ecore#//Core/ModelElement"/>
+    </eClassifiers>
+  </ecore:EPackage>
+  <ecore:EPackage name="Mapping" nsURI="http://www.univ-fianarantsoa.mg/these/cwmk/Mapping"
+      nsPrefix="mapping">
+    <eClassifiers xsi:type="ecore:EEnum" name="AlignmentDegree">
+      <eLiterals name="unchecked" literal="unchecked"/>
+      <eLiterals name="aligned" value="1" literal="aligned"/>
+      <eLiterals name="compatible" value="2" literal="compatible"/>
+      <eLiterals name="conflict" value="3" literal="conflict"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EEnum" name="TraceKind">
+      <eLiterals name="k2md" literal="k2md"/>
+      <eLiterals name="md2k" value="1" literal="md2k"/>
+      <eLiterals name="createCorrespondence" value="2" literal="createCorrespondence"/>
+      <eLiterals name="deleteCorrespondence" value="3" literal="deleteCorrespondence"/>
+      <eLiterals name="revision" value="4" literal="revision"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="Correspondence" abstract="true" eSuperTypes="#/0/AnnotatedElement">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="source" ordered="false"
+          lowerBound="1" eType="ecore:EClass ../cwm/cwm.ecore#//Core/ModelElement"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="target" ordered="false"
+          lowerBound="1" eType="#/1/KnowledgeElement"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="RealizationCorrespondence" eSuperTypes="#/4/Correspondence"/>
+    <eClassifiers xsi:type="ecore:EClass" name="DescriptionCorrespondence" eSuperTypes="#/4/Correspondence">
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="alignment" lowerBound="1"
+          eType="#/4/AlignmentDegree"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="ConstraintCorrespondence" eSuperTypes="#/4/Correspondence">
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="lastCheck" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Time"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="violations" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="TransformationTrace" eSuperTypes="#/0/AnnotatedElement">
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="timestamp" lowerBound="1"
+          eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Time"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="operation" lowerBound="1"
+          eType="#/4/TraceKind"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="inputs" ordered="false"
+          upperBound="-1" eType="ecore:EClass ../cwm/cwm.ecore#//Core/ModelElement"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="outputs" ordered="false"
+          upperBound="-1" eType="ecore:EClass ../cwm/cwm.ecore#//Core/ModelElement"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="produced" ordered="false"
+          upperBound="-1" eType="#/4/Correspondence"/>
+    </eClassifiers>
+  </ecore:EPackage>
+</xmi:XMI>

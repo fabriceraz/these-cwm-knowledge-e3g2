@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:acquiredExplicit="http://www.univ-fianarantsoa.mg/these/cwmk/AcquiredExplicit" xmlns:ontology="http://www.univ-fianarantsoa.mg/these/cwmk/Ontology">
+  <ontology:Ontology name="S51" uri="http://www.univ-fianarantsoa.mg/these/e14/synth/S51">
+    <element xsi:type="ontology:DataTypeProperty" name="u" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#u"/>
+    <element xsi:type="ontology:Individual" name="i" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#i"/>
+  </ontology:Ontology>
+  <acquiredExplicit:ExplicitKnowledge name="explicite-S51" source="OWL : http://www.univ-fianarantsoa.mg/these/e14/synth/S51"/>
+</xmi:XMI>

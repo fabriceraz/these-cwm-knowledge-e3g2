@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:acquiredExplicit="http://www.univ-fianarantsoa.mg/these/cwmk/AcquiredExplicit" xmlns:dL="http://www.univ-fianarantsoa.mg/these/cwmk/DL" xmlns:ontology="http://www.univ-fianarantsoa.mg/these/cwmk/Ontology">
+  <ontology:Ontology name="S20" uri="http://www.univ-fianarantsoa.mg/these/e14/synth/S20">
+    <element xsi:type="ontology:AtomicClass" name="A" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#A"/>
+    <element xsi:type="ontology:AtomicClass" name="B" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#B"/>
+    <element xsi:type="ontology:AtomicClass" name="C" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#C"/>
+    <element xsi:type="ontology:Intersection" name="ce1-Intersection" operand="/0/@element.1 /0/@element.2"/>
+    <element xsi:type="dL:SubClassOf" name="ax2-SubClassOf" subClass="/0/@element.0" superClass="/0/@element.3"/>
+  </ontology:Ontology>
+  <acquiredExplicit:ExplicitKnowledge name="explicite-S20" content="/0/@element.4" source="OWL : http://www.univ-fianarantsoa.mg/these/e14/synth/S20"/>
+</xmi:XMI>

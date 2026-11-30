@@ -1,0 +1,240 @@
+{
+  "metadata" : {
+    "date" : "2026-11-08T07:05:41+03:00",
+    "gitCommit" : "c162950ac66c01c9045d7dde1de94a41da145cc7",
+    "gitStatus" : "M CWM_EMF-master/scripts/g2_campagne.py\n M CWM_EMF-master/scripts/g2_pilote.py\n?? CWM_EMF-master/scripts/G2DonneesS2.java\n?? CWM_EMF-master/scripts/g2_q4v.py\n?? CWM_EMF-master/scripts/test_g2_q4v.py",
+    "java" : "21.0.4",
+    "program" : "scripts/G2DonneesS2.java",
+    "generator" : "mg.univfianar.these.cwmk.scenarios.ScenarioGenerator",
+    "source" : "C:\\Users\\fabri\\OneDrive\\Bureau\\Thèse\\Lab Application\\CWM_EMF-master\\data\\oulad",
+    "sourceSha256SUMS" : "1ba679f35a4285eddfedaf8eacf99c48349030ba098ebb3cacba74ae98d2e244",
+    "params" : {
+      "scenario" : "S2",
+      "cStar" : 9,
+      "ramp" : 6,
+      "extensional" : 0.3,
+      "noise" : 0.1,
+      "contradictions" : 0.05
+    },
+    "seeds" : [ 15, 16, 17, 18, 19 ],
+    "criteria" : "section 4 de docs/G2-criteres.md (D5-26), décision 3 du 08/11/2026"
+  },
+  "datasets" : [ {
+    "seed" : 15,
+    "dataDirectory" : "C:\\Users\\fabri\\AppData\\Local\\cwmk-g2\\data\\S2-g15",
+    "manifestSha256" : "9be205119af0a83f02ee5a979f3600b961e7b5f8ff809c0d247975521ac64c65",
+    "csvSha256" : {
+      "assessments.csv" : "9ce92381e4a0ac457f8e251b2eb2c179ed51e023ab30d1d671a0268bd62316ba",
+      "courses.csv" : "4f16eee7454b15e109b0a21a0e43be820e6846ed6f9301bb7feb5ab5ad737a75",
+      "hierarchie-module.csv" : "cd32784dc2440697622f6b869f6611f3eddb14c5ea7636c05eef669f4eb21d1b",
+      "studentAssessment.csv" : "b1839e17618a5de36b6d189a242d3123f7939a56c8c9ccef0c17b9199c614a6b",
+      "studentInfo.csv" : "815fbc3e2de29f79900bc63f0345a35db62c9146afaa1d86e7107b8b3beffc60",
+      "studentRegistration.csv" : "bbc87a0de1fe2a9ec6decce1ca6c1a02cf17b54ad3bdcc673fc6413b41c61d47",
+      "studentVle.csv" : "381ad035b42cdda09050c1f4c2832aede3f461dec00fccdad2bc0429ab8d18fd",
+      "vle.csv" : "d7a146497edd0e47ef536144b58796c07b554002d3753e848b8e4cd8a56f4c38"
+    },
+    "statistics" : {
+      "rowsUnchanged" : 4875652,
+      "rowsRemoved" : 1727543
+    },
+    "generationSeconds" : 9.0,
+    "h2Directory" : "C:\\Users\\fabri\\AppData\\Local\\cwmk-g2\\h2\\S2-g15",
+    "h2Bytes" : 258203648,
+    "h2BuildSeconds" : 175.2,
+    "h2RowCounts" : {
+      "Module" : 7,
+      "courses" : 22,
+      "assessments" : 206,
+      "vle" : 6364,
+      "studentInfo" : 32593,
+      "studentRegistration" : 32593,
+      "studentAssessment" : 173912,
+      "studentVle" : 8927737
+    },
+    "csvRemovedAfterLoad" : [ "assessments.csv", "courses.csv", "hierarchie-module.csv", "studentAssessment.csv", "studentInfo.csv", "studentRegistration.csv", "studentVle.csv", "vle.csv" ]
+  }, {
+    "seed" : 16,
+    "dataDirectory" : "C:\\Users\\fabri\\AppData\\Local\\cwmk-g2\\data\\S2-g16",
+    "manifestSha256" : "111b9a6115b018ffcc831f2440df110f359742c3a4495b52b622dc997a007981",
+    "csvSha256" : {
+      "assessments.csv" : "9ce92381e4a0ac457f8e251b2eb2c179ed51e023ab30d1d671a0268bd62316ba",
+      "courses.csv" : "4f16eee7454b15e109b0a21a0e43be820e6846ed6f9301bb7feb5ab5ad737a75",
+      "hierarchie-module.csv" : "cd32784dc2440697622f6b869f6611f3eddb14c5ea7636c05eef669f4eb21d1b",
+      "studentAssessment.csv" : "b1839e17618a5de36b6d189a242d3123f7939a56c8c9ccef0c17b9199c614a6b",
+      "studentInfo.csv" : "815fbc3e2de29f79900bc63f0345a35db62c9146afaa1d86e7107b8b3beffc60",
+      "studentRegistration.csv" : "bbc87a0de1fe2a9ec6decce1ca6c1a02cf17b54ad3bdcc673fc6413b41c61d47",
+      "studentVle.csv" : "e2462ebf1d605227048051c21c828458f02f883380bfc577001e972613d78e15",
+      "vle.csv" : "d7a146497edd0e47ef536144b58796c07b554002d3753e848b8e4cd8a56f4c38"
+    },
+    "statistics" : {
+      "rowsUnchanged" : 4875652,
+      "rowsRemoved" : 1744112
+    },
+    "generationSeconds" : 12.9,
+    "h2Directory" : "C:\\Users\\fabri\\AppData\\Local\\cwmk-g2\\h2\\S2-g16",
+    "h2Bytes" : 257736704,
+    "h2BuildSeconds" : 190.5,
+    "h2RowCounts" : {
+      "Module" : 7,
+      "courses" : 22,
+      "assessments" : 206,
+      "vle" : 6364,
+      "studentInfo" : 32593,
+      "studentRegistration" : 32593,
+      "studentAssessment" : 173912,
+      "studentVle" : 8911168
+    },
+    "csvRemovedAfterLoad" : [ "assessments.csv", "courses.csv", "hierarchie-module.csv", "studentAssessment.csv", "studentInfo.csv", "studentRegistration.csv", "studentVle.csv", "vle.csv" ]
+  }, {
+    "seed" : 17,
+    "dataDirectory" : "C:\\Users\\fabri\\AppData\\Local\\cwmk-g2\\data\\S2-g17",
+    "manifestSha256" : "2847c8871a20299a86cae2eb1d3840821e2052d9716732792724ecefafe198d6",
+    "csvSha256" : {
+      "assessments.csv" : "9ce92381e4a0ac457f8e251b2eb2c179ed51e023ab30d1d671a0268bd62316ba",
+      "courses.csv" : "4f16eee7454b15e109b0a21a0e43be820e6846ed6f9301bb7feb5ab5ad737a75",
+      "hierarchie-module.csv" : "cd32784dc2440697622f6b869f6611f3eddb14c5ea7636c05eef669f4eb21d1b",
+      "studentAssessment.csv" : "b1839e17618a5de36b6d189a242d3123f7939a56c8c9ccef0c17b9199c614a6b",
+      "studentInfo.csv" : "815fbc3e2de29f79900bc63f0345a35db62c9146afaa1d86e7107b8b3beffc60",
+      "studentRegistration.csv" : "bbc87a0de1fe2a9ec6decce1ca6c1a02cf17b54ad3bdcc673fc6413b41c61d47",
+      "studentVle.csv" : "b61c2c7f770e65a52472621468226664266036b41848d692c2b5abe11d3493a7",
+      "vle.csv" : "d7a146497edd0e47ef536144b58796c07b554002d3753e848b8e4cd8a56f4c38"
+    },
+    "statistics" : {
+      "rowsUnchanged" : 4875652,
+      "rowsRemoved" : 1735374
+    },
+    "generationSeconds" : 12.8,
+    "h2Directory" : "C:\\Users\\fabri\\AppData\\Local\\cwmk-g2\\h2\\S2-g17",
+    "h2Bytes" : 257953792,
+    "h2BuildSeconds" : 181.9,
+    "h2RowCounts" : {
+      "Module" : 7,
+      "courses" : 22,
+      "assessments" : 206,
+      "vle" : 6364,
+      "studentInfo" : 32593,
+      "studentRegistration" : 32593,
+      "studentAssessment" : 173912,
+      "studentVle" : 8919906
+    },
+    "csvRemovedAfterLoad" : [ "assessments.csv", "courses.csv", "hierarchie-module.csv", "studentAssessment.csv", "studentInfo.csv", "studentRegistration.csv", "studentVle.csv", "vle.csv" ]
+  }, {
+    "seed" : 18,
+    "dataDirectory" : "C:\\Users\\fabri\\AppData\\Local\\cwmk-g2\\data\\S2-g18",
+    "manifestSha256" : "6f803345f3c231e55344f086d4beaf03ac052317416e82aa59071e3588fef3af",
+    "csvSha256" : {
+      "assessments.csv" : "9ce92381e4a0ac457f8e251b2eb2c179ed51e023ab30d1d671a0268bd62316ba",
+      "courses.csv" : "4f16eee7454b15e109b0a21a0e43be820e6846ed6f9301bb7feb5ab5ad737a75",
+      "hierarchie-module.csv" : "cd32784dc2440697622f6b869f6611f3eddb14c5ea7636c05eef669f4eb21d1b",
+      "studentAssessment.csv" : "b1839e17618a5de36b6d189a242d3123f7939a56c8c9ccef0c17b9199c614a6b",
+      "studentInfo.csv" : "815fbc3e2de29f79900bc63f0345a35db62c9146afaa1d86e7107b8b3beffc60",
+      "studentRegistration.csv" : "bbc87a0de1fe2a9ec6decce1ca6c1a02cf17b54ad3bdcc673fc6413b41c61d47",
+      "studentVle.csv" : "6ee18903eb4fc98efc0d38b7435643c10743a4cc5b637d5d5e5854c940873492",
+      "vle.csv" : "d7a146497edd0e47ef536144b58796c07b554002d3753e848b8e4cd8a56f4c38"
+    },
+    "statistics" : {
+      "rowsUnchanged" : 4875652,
+      "rowsRemoved" : 1737977
+    },
+    "generationSeconds" : 13.3,
+    "h2Directory" : "C:\\Users\\fabri\\AppData\\Local\\cwmk-g2\\h2\\S2-g18",
+    "h2Bytes" : 257896448,
+    "h2BuildSeconds" : 177.4,
+    "h2RowCounts" : {
+      "Module" : 7,
+      "courses" : 22,
+      "assessments" : 206,
+      "vle" : 6364,
+      "studentInfo" : 32593,
+      "studentRegistration" : 32593,
+      "studentAssessment" : 173912,
+      "studentVle" : 8917303
+    },
+    "csvRemovedAfterLoad" : [ "assessments.csv", "courses.csv", "hierarchie-module.csv", "studentAssessment.csv", "studentInfo.csv", "studentRegistration.csv", "studentVle.csv", "vle.csv" ]
+  }, {
+    "seed" : 19,
+    "dataDirectory" : "C:\\Users\\fabri\\AppData\\Local\\cwmk-g2\\data\\S2-g19",
+    "manifestSha256" : "46035b5a8ea7443b9171023f8126e502cb26bb07341ab6fb0f62b169f9833742",
+    "csvSha256" : {
+      "assessments.csv" : "9ce92381e4a0ac457f8e251b2eb2c179ed51e023ab30d1d671a0268bd62316ba",
+      "courses.csv" : "4f16eee7454b15e109b0a21a0e43be820e6846ed6f9301bb7feb5ab5ad737a75",
+      "hierarchie-module.csv" : "cd32784dc2440697622f6b869f6611f3eddb14c5ea7636c05eef669f4eb21d1b",
+      "studentAssessment.csv" : "b1839e17618a5de36b6d189a242d3123f7939a56c8c9ccef0c17b9199c614a6b",
+      "studentInfo.csv" : "815fbc3e2de29f79900bc63f0345a35db62c9146afaa1d86e7107b8b3beffc60",
+      "studentRegistration.csv" : "bbc87a0de1fe2a9ec6decce1ca6c1a02cf17b54ad3bdcc673fc6413b41c61d47",
+      "studentVle.csv" : "753c1b88c650e65b0d3b261bf3e51cfedb72beda23fc7e9c7a91327ea4a2de5d",
+      "vle.csv" : "d7a146497edd0e47ef536144b58796c07b554002d3753e848b8e4cd8a56f4c38"
+    },
+    "statistics" : {
+      "rowsUnchanged" : 4875652,
+      "rowsRemoved" : 1744821
+    },
+    "generationSeconds" : 12.5,
+    "h2Directory" : "C:\\Users\\fabri\\AppData\\Local\\cwmk-g2\\h2\\S2-g19",
+    "h2Bytes" : 257716224,
+    "h2BuildSeconds" : 173.5,
+    "h2RowCounts" : {
+      "Module" : 7,
+      "courses" : 22,
+      "assessments" : 206,
+      "vle" : 6364,
+      "studentInfo" : 32593,
+      "studentRegistration" : 32593,
+      "studentAssessment" : 173912,
+      "studentVle" : 8910459
+    },
+    "csvRemovedAfterLoad" : [ "assessments.csv", "courses.csv", "hierarchie-module.csv", "studentAssessment.csv", "studentInfo.csv", "studentRegistration.csv", "studentVle.csv", "vle.csv" ]
+  } ],
+  "determinism" : {
+    "seed" : 15,
+    "directory" : "C:\\Users\\fabri\\AppData\\Local\\Temp\\claude\\c58f208d1b25955e\\5e14772a-b5dd-4102-854b-661de1c1d2a8\\scratchpad\\donnees-s2\\S2-g15-bis",
+    "identicalSha256AndStatistics" : true,
+    "manifestSha256Bis" : "9be205119af0a83f02ee5a979f3600b961e7b5f8ff809c0d247975521ac64c65"
+  },
+  "distinctStudentVle" : "5 empreintes distinctes sur 5",
+  "e2g2v2SeedsBefore" : {
+    "S2-g10" : {
+      "manifestSha256" : null,
+      "h2" : false
+    },
+    "S2-g11" : {
+      "manifestSha256" : null,
+      "h2" : false
+    },
+    "S2-g12" : {
+      "manifestSha256" : null,
+      "h2" : false
+    },
+    "S2-g13" : {
+      "manifestSha256" : null,
+      "h2" : false
+    },
+    "S2-g14" : {
+      "manifestSha256" : null,
+      "h2" : false
+    }
+  },
+  "e2g2v2SeedsAfter" : {
+    "S2-g10" : {
+      "manifestSha256" : null,
+      "h2" : false
+    },
+    "S2-g11" : {
+      "manifestSha256" : null,
+      "h2" : false
+    },
+    "S2-g12" : {
+      "manifestSha256" : null,
+      "h2" : false
+    },
+    "S2-g13" : {
+      "manifestSha256" : null,
+      "h2" : false
+    },
+    "S2-g14" : {
+      "manifestSha256" : null,
+      "h2" : false
+    }
+  },
+  "e2g2v2SeedsUnchanged" : true
+}

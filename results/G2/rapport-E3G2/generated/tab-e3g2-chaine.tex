@@ -1,0 +1,28 @@
+{\small
+\begin{table}[!htbp]
+\centering
+\caption{Alarmes, positions de la chaîne de politiques et oubli accéléré, par exécution de M4}\label{tab-e3g2-chaine}
+\begin{tabularx}{\linewidth}{@{}lYlrrL{2.9cm}@{}}
+\toprule
+Exécution & Alarmes & Positions, cycles 1 à 16 & Pos. 3 & Durc. & Oubli accéléré \\
+\midrule
+S0-M4-g0 & 12, 15 & \texttt{2222222222222333} & \num{3} & \num{1} & 12, 13, 15, 16 \\
+S0-M4-g1 & 12, 15 & \texttt{2222222233333333} & \num{8} & \num{1} & 12, 13, 15, 16 \\
+S0-M4-g2 & 12, 15 & \texttt{2222222233333333} & \num{8} & \num{1} & 12, 13, 15, 16 \\
+S0-M4-g3 & 12, 15 & \texttt{2222222233333333} & \num{8} & \num{1} & 12, 13, 15, 16 \\
+S0-M4-g4 & 12, 15 & \texttt{2222222222222333} & \num{3} & \num{1} & 12, 13, 15, 16 \\
+S2-M4-g15 & 9, 12, 13 & \texttt{2222222233333333} & \num{8} & \num{1} & 9, 10, 12, 13, 14 \\
+S2-M4-g16 & 9, 12, 13 & \texttt{2222222233333333} & \num{8} & \num{1} & 9, 10, 12, 13, 14 \\
+S2-M4-g17 & 9, 12, 13 & \texttt{2222222233333333} & \num{8} & \num{1} & 9, 10, 12, 13, 14 \\
+S2-M4-g18 & 9, 12, 13 & \texttt{2222222233333333} & \num{8} & \num{1} & 9, 10, 12, 13, 14 \\
+S2-M4-g19 & 9, 12, 13 & \texttt{2222222233333333} & \num{8} & \num{1} & 9, 10, 12, 13, 14 \\
+S4-M4-g0 & aucune & \texttt{2222222222222333} & \num{3} & \num{1} & aucun \\
+S4-M4-g1 & aucune & \texttt{2222222233333333} & \num{8} & \num{1} & aucun \\
+S4-M4-g2 & aucune & \texttt{2222222233333333} & \num{8} & \num{1} & aucun \\
+S4-M4-g3 & aucune & \texttt{2222222233333333} & \num{8} & \num{1} & aucun \\
+S4-M4-g4 & aucune & \texttt{2222222222222333} & \num{3} & \num{1} & aucun \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\footnotesize Positions : une par cycle. En position 3, le seuil d'acceptation de la famille statistique vaut 1,00 et aucune règle à exceptions n'est confirmée. Oubli accéléré : cycles où le facteur d'oubli est sous sa valeur nominale (\num{0.9}).
+\end{table}
+}

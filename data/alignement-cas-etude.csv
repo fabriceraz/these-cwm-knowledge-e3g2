@@ -1,0 +1,9 @@
+element,cible
+Dimension:Module,http://fianarantsoa.mg/these/education#Module
+Level:Module/Programme,http://fianarantsoa.mg/these/education#Programme
+Association:Module/Module,http://fianarantsoa.mg/these/education#releveDe
+Association:Module/Programme,http://fianarantsoa.mg/these/education#rattacheA
+Column:Evaluation.note,http://fianarantsoa.mg/these/education#note
+Table:Etudiant,http://fianarantsoa.mg/these/education#Etudiant
+Table:Module,http://fianarantsoa.mg/these/education#Module
+ForeignKey:Evaluation(id_etudiant),new:concerne

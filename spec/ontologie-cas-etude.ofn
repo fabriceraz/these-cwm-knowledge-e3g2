@@ -1,0 +1,69 @@
+Prefix(:=<http://fianarantsoa.mg/these/education#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+
+# Ontologie du cas d'étude (version de travail pour E1).
+# Sources : exemple 2.1 (base de connaissances), exemple 4.1 (contrainte sur les notes),
+# exemple 4.4 (alpha1), section 4.6 (beta1-beta3). IRIs sans accents.
+# À remplacer par l'ontologie définitive de l'annexe C quand elle existera.
+
+Ontology(<http://fianarantsoa.mg/these/education>
+
+Declaration(Class(:Etudiant))
+Declaration(Class(:EtudiantActif))
+Declaration(Class(:EtudiantASuivre))
+Declaration(Class(:Activite))
+Declaration(Class(:Evaluation))
+Declaration(Class(:EvaluationEchouee))
+Declaration(Class(:Diplome))
+Declaration(Class(:EnAbandon))
+Declaration(Class(:Module))
+Declaration(Class(:Programme))
+Declaration(Class(:ProgrammeBidisciplinaire))
+Declaration(Class(:Domaine))
+Declaration(Class(:STEM))
+Declaration(Class(:SciencesSociales))
+Declaration(ObjectProperty(:aActivite))
+Declaration(ObjectProperty(:aPasse))
+Declaration(ObjectProperty(:releveDe))
+Declaration(ObjectProperty(:rattacheA))
+Declaration(DataProperty(:note))
+Declaration(NamedIndividual(:e1042))
+Declaration(NamedIndividual(:act77))
+Declaration(NamedIndividual(:ev5))
+
+# --- Exemple 2.1 (TBox)
+EquivalentClasses(:EtudiantActif ObjectIntersectionOf(:Etudiant ObjectSomeValuesFrom(:aActivite :Activite)))
+SubClassOf(ObjectIntersectionOf(:EtudiantActif ObjectSomeValuesFrom(:aPasse :EvaluationEchouee)) :EtudiantASuivre)
+DisjointClasses(:Diplome :EnAbandon)
+# alpha1 (exemple 4.4)
+SubClassOf(:Module ObjectSomeValuesFrom(:releveDe :Programme))
+
+# --- Ajouts de travail (cohérents avec le chapitre 4)
+SubClassOf(:EvaluationEchouee :Evaluation)
+SubClassOf(:STEM :Domaine)
+SubClassOf(:SciencesSociales :Domaine)
+
+# alpha3 (exemple 4.1) : une note est comprise entre 0 et 20
+DataPropertyRange(:note DatatypeRestriction(xsd:decimal xsd:minInclusive "0"^^xsd:decimal xsd:maxInclusive "20"^^xsd:decimal))
+
+# --- Section 4.6 : programmes bidisciplinaires (beta1-beta3)
+# Domaines renommés Sciences -> STEM et Lettres -> SciencesSociales (décision D-10, 22/10/2026),
+# pour concorder avec la répartition des modules OULAD (data/oulad/hierarchie-module.csv).
+SubClassOf(:ProgrammeBidisciplinaire :Programme)
+SubClassOf(:ProgrammeBidisciplinaire ObjectIntersectionOf(ObjectSomeValuesFrom(:rattacheA :STEM) ObjectSomeValuesFrom(:rattacheA :SciencesSociales)))
+DisjointClasses(:STEM :SciencesSociales)
+
+# --- Exemple 2.1 (ABox)
+ClassAssertion(:Etudiant :e1042)
+ObjectPropertyAssertion(:aActivite :e1042 :act77)
+ClassAssertion(:Activite :act77)
+ObjectPropertyAssertion(:aPasse :e1042 :ev5)
+ClassAssertion(:EvaluationEchouee :ev5)
+
+# NB : alpha5 = SubClassOf(:Programme ObjectMaxCardinality(1 :rattacheA)) n'est PAS ici.
+# Il est produit par la règle O3 depuis la hiérarchie stricte Programme -> Domaine (E1.7)
+# et doit rendre :ProgrammeBidisciplinaire insatisfiable.
+)

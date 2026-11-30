@@ -1,0 +1,59 @@
+-- Invariants OCL de la couche Knowledge (chapitre 4, section 4.4, codes 4.1 à 4.7)
+-- Les noms de paquetages/classes du CWM sont à aligner sur le .ecore réel (phase 0).
+-- Toute adaptation doit être consignée dans DEVIATIONS.md.
+
+-- Code 4.1 — simplicité des rôles dans les restrictions de cardinalité (approximation)
+context Ontology::CardinalityRestriction inv roleSimple:
+  not self.onProperty.oclAsType(Ontology::ObjectProperty).transitive
+  and DL::PropertyChain.allInstances()
+        ->forAll(pc | pc.superProperty <> self.onProperty)
+
+-- Code 4.2 — partition des axiomes entre connaissance explicite et acquise
+context DL::Axiom inv partition:
+  AcquiredExplicit::KnowledgeUnit.allInstances()
+    ->select(u | u.content->includes(self))->size() = 1
+
+-- Code 4.3 — bornes de la confiance
+context AcquiredExplicit::AcquiredKnowledge inv confianceBornee:
+  self.confidence >= 0.0 and self.confidence <= 1.0
+
+-- Code 4.4 — bon typage des correspondances « réalise »
+context Mapping::RealizationCorrespondence inv bienType:
+  ( self.target.oclIsKindOf(Ontology::Class) and
+    ( self.source.oclIsKindOf(Relational::Table) or
+      self.source.oclIsKindOf(OLAP::Dimension) or
+      self.source.oclIsKindOf(OLAP::Level) or
+      self.source.oclIsKindOf(OLAP::MemberSelection) ) )
+  or
+  ( self.target.oclIsKindOf(Ontology::ObjectProperty) and
+    ( self.source.oclIsKindOf(Relational::ForeignKey) or
+      self.source.oclIsKindOf(OLAP::HierarchyLevelAssociation) ) )
+  or
+  ( self.target.oclIsKindOf(Ontology::DataTypeProperty) and
+    self.source.oclIsKindOf(Relational::Column) )
+
+-- Code 4.5 — bon typage des correspondances « décrit »
+context Mapping::DescriptionCorrespondence inv bienType:
+  self.target.oclIsKindOf(DL::TBoxAxiom) and
+  ( self.source.oclIsKindOf(OLAP::Hierarchy) or
+    self.source.oclIsKindOf(OLAP::HierarchyLevelAssociation) or
+    self.source.oclIsKindOf(Relational::ForeignKey) or
+    self.source.oclIsKindOf(Relationships::Association) )
+
+-- Code 4.6 — bon typage des correspondances « contraint »
+context Mapping::ConstraintCorrespondence inv bienType:
+  self.target.oclIsKindOf(DL::Axiom) and
+  ( self.source.oclIsKindOf(Core::Constraint) or
+    self.source.oclIsKindOf(KeysIndexes::UniqueKey) or
+    self.source.oclIsKindOf(KeysIndexes::KeyRelationship) or
+    ( self.source.oclIsKindOf(Relational::Column) and
+      self.source.oclAsType(Relational::Column).isNullable
+        = Relational::NullableType::columnNoNulls ) )
+
+-- Code 4.7 — tout élément produit est relié à sa source par une correspondance de la même trace
+context Mapping::TransformationTrace inv sourceTracee:
+  (self.operation = Mapping::TraceKind::k2md or
+   self.operation = Mapping::TraceKind::md2k)
+  implies
+  self.outputs->forAll(o |
+    self.produced->exists(c | c.source = o or c.target = o))

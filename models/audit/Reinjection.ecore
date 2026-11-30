@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" name="Reinjection" nsURI="http://www.univ-fianarantsoa.mg/these/cwmk/Reinjection"
+    nsPrefix="reinjection">
+  <eClassifiers xsi:type="ecore:EEnum" name="ActionKind">
+    <eLiterals name="structure" literal="structure"/>
+    <eLiterals name="statistics" value="1" literal="statistics"/>
+    <eLiterals name="rewriting" value="2" literal="rewriting"/>
+    <eLiterals name="scheduling" value="3" literal="scheduling"/>
+    <eLiterals name="physicalDesign" value="4" literal="physicalDesign"/>
+    <eLiterals name="nomenclature" value="5" literal="nomenclature"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="ActionMode">
+    <eLiterals name="applied" literal="applied"/>
+    <eLiterals name="proposed" value="1" literal="proposed"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="DecisionReason">
+    <eLiterals name="accepted" literal="accepted"/>
+    <eLiterals name="quarantined" value="1" literal="quarantined"/>
+    <eLiterals name="domainConflict" value="2" literal="domainConflict"/>
+    <eLiterals name="dataConflict" value="3" literal="dataConflict"/>
+    <eLiterals name="acquiredConflict" value="4" literal="acquiredConflict"/>
+    <eLiterals name="lowQuality" value="5" literal="lowQuality"/>
+    <eLiterals name="expired" value="6" literal="expired"/>
+    <eLiterals name="demoted" value="7" literal="demoted"/>
+    <eLiterals name="invalidated" value="8" literal="invalidated"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ReinjectionDecision" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="cycle" lowerBound="1" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="status" lowerBound="1"
+        eType="ecore:EEnum ../knowledge/knowledge.ecore#/3/KnowledgeStatus"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="reason" lowerBound="1"
+        eType="#//DecisionReason"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="entryLevel" lowerBound="1"
+        eType="ecore:EEnum Learning.ecore#//ReinjectionLevel"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="quality" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="stability" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="knowledge" ordered="false"
+        lowerBound="1" eType="ecore:EClass ../knowledge/knowledge.ecore#/3/AcquiredKnowledge"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="justification" ordered="false"
+        upperBound="-1" eType="ecore:EClass ../knowledge/knowledge.ecore#/2/Axiom"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="policy" ordered="false"
+        eType="#//ReinjectionPolicy"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="testV1e" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Boolean"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="testV1" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Boolean"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="testV2" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Boolean"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="testV3" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Boolean"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ReinjectionAction" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="kind" lowerBound="1" eType="#//ActionKind"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="level" lowerBound="1" eType="ecore:EEnum Learning.ecore#//ReinjectionLevel"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="mode" lowerBound="1" eType="#//ActionMode"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="target" ordered="false"
+        lowerBound="1" upperBound="-1" eType="ecore:EClass ../cwm/cwm.ecore#//Core/ModelElement"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="support" ordered="false"
+        lowerBound="1" upperBound="-1" eType="ecore:EClass ../knowledge/knowledge.ecore#/3/AcquiredKnowledge"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="changeRequest" ordered="false"
+        eType="ecore:EClass ../cwm/cwm.ecore#//WarehouseOperation/ChangeRequest"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="CriterionKind">
+    <eLiterals name="coherence" literal="coherence"/>
+    <eLiterals name="coverage" value="1" literal="coverage"/>
+    <eLiterals name="stability" value="2" literal="stability"/>
+    <eLiterals name="cost" value="3" literal="cost"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="IndicatorScope">
+    <eLiterals name="domain" literal="domain"/>
+    <eLiterals name="policy" value="1" literal="policy"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="IndicatorKind">
+    <eLiterals name="proportion" literal="proportion"/>
+    <eLiterals name="novelty" value="1" literal="novelty"/>
+    <eLiterals name="drift" value="2" literal="drift"/>
+    <eLiterals name="confirmationRate" value="3" literal="confirmationRate"/>
+    <eLiterals name="quarantineSize" value="4" literal="quarantineSize"/>
+    <eLiterals name="expirationRate" value="5" literal="expirationRate"/>
+    <eLiterals name="demotionRate" value="6" literal="demotionRate"/>
+    <eLiterals name="invalidationRate" value="7" literal="invalidationRate"/>
+    <eLiterals name="refusedRows" value="8" literal="refusedRows"/>
+    <eLiterals name="reasoningTime" value="9" literal="reasoningTime"/>
+    <eLiterals name="operationalGain" value="10" literal="operationalGain"/>
+    <eLiterals name="repositorySize" value="11" literal="repositorySize"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="LearningStrategy" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="model" ordered="false"
+        lowerBound="1" eType="ecore:EClass Learning.ecore#//MLModel"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="aprioriCost" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="base" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ReinjectionPolicy" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="family" upperBound="-1"
+        eType="ecore:EEnum Learning.ecore#//KnowledgeFamily"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="rejectThreshold" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="acceptThreshold" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="stabilityThreshold" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="window" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="reinforced" ordered="false"
+        upperBound="-1" eType="ecore:EClass ../knowledge/knowledge.ecore#/1/Class"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="LearningConfiguration" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="cycle" lowerBound="1" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="strategies" ordered="false"
+        lowerBound="1" upperBound="-1" eType="#//LearningStrategy"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="policies" ordered="false"
+        lowerBound="1" upperBound="-1" eType="#//ReinjectionPolicy"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="governance" ordered="false"
+        lowerBound="1" eType="#//GovernancePolicy"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="GovernancePolicy" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="discount" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="driftDiscount" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="exploration" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="admissibilityThreshold"
+        lowerBound="1" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="relevanceThreshold" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="driftWeight" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="budget" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="phTolerance" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="phThreshold" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="driftDuration" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="hysteresis" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="tightenRate" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="relaxRate" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="expiryRate" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="policyChain" lowerBound="1"
+        upperBound="-1" eType="#//ReinjectionPolicy"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="criteria" ordered="false"
+        lowerBound="4" upperBound="4" eType="#//EvaluationCriterion"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="targets" ordered="false"
+        lowerBound="1" upperBound="-1" eType="ecore:EClass ../knowledge/knowledge.ecore#/1/Class"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="referenceClasses" ordered="false"
+        upperBound="-1" eType="ecore:EClass ../knowledge/knowledge.ecore#/1/Class"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="sensorPeriod" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="horizon" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="signalWindow" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="controllerMode" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="fixedPosition" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Boolean"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="deltaHold" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Boolean"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="targetedForgetting" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Boolean"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="observingCounters" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Boolean"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="EvaluationCriterion" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="kind" lowerBound="1" eType="#//CriterionKind"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="weight" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="definition" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="GovernanceDecision" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="cycle" lowerBound="1" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="observed" ordered="false"
+        lowerBound="1" eType="#//LearningConfiguration"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="chosen" ordered="false"
+        lowerBound="1" eType="#//LearningConfiguration"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="evaluations" ordered="false"
+        upperBound="-1" eType="#//StrategyEvaluation" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="scores" ordered="false"
+        lowerBound="1" upperBound="-1" eType="#//StrategyScore" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="indicators" ordered="false"
+        upperBound="-1" eType="#//Indicator" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="signals" ordered="false"
+        upperBound="-1" eType="#//RevisionSignal" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="arbitrations" ordered="false"
+        upperBound="-1" eType="#//ArbitrationSignal" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="discountUsed" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="rules" upperBound="-1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="StrategyEvaluation" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="strategy" ordered="false"
+        lowerBound="1" eType="#//LearningStrategy"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="cycle" lowerBound="1" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="candidates" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="conflicts" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="retained" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="coherence" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="coverage" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="cost" lowerBound="1" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="utility" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="stability" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="evidence" ordered="false"
+        upperBound="-1" eType="#//ReinjectionDecision"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="observedCost" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="StrategyScore" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="strategy" ordered="false"
+        lowerBound="1" eType="#//LearningStrategy"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="estimatedUtility" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="weight" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="bonus" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="index" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="admissible" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Boolean"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="selected" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Boolean"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="estimatedCost" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="discount" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Indicator" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="kind" lowerBound="1" eType="#//IndicatorKind"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="scope" lowerBound="1" eType="#//IndicatorScope"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" lowerBound="1" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="concept" ordered="false"
+        eType="ecore:EClass ../knowledge/knowledge.ecore#/1/Class"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="RevisionSignal" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="axiom" ordered="false"
+        lowerBound="1" eType="ecore:EClass ../knowledge/knowledge.ecore#/2/Axiom"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="strategies" ordered="false"
+        lowerBound="2" upperBound="-1" eType="#//LearningStrategy"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="evidence" ordered="false"
+        lowerBound="1" upperBound="-1" eType="#//ReinjectionDecision"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="request" ordered="false"
+        lowerBound="1" eType="ecore:EClass ../cwm/cwm.ecore#//WarehouseOperation/ChangeRequest"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ArbitrationSignal" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="confirmed" ordered="false"
+        lowerBound="1" eType="ecore:EClass ../knowledge/knowledge.ecore#/3/AcquiredKnowledge"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="challenger" ordered="false"
+        lowerBound="1" eType="ecore:EClass ../knowledge/knowledge.ecore#/3/AcquiredKnowledge"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="strategies" ordered="false"
+        lowerBound="1" upperBound="2" eType="#//LearningStrategy"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="openedAt" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="request" ordered="false"
+        lowerBound="1" eType="ecore:EClass ../cwm/cwm.ecore#//WarehouseOperation/ChangeRequest"/>
+  </eClassifiers>
+</ecore:EPackage>

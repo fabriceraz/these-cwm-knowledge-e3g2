@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-19T23:50:29+03:00",
+  "commit": "efde2f8",
+  "arbreModifie": false,
+  "python": "3.14.0",
+  "campagne": "E3G2",
+  "entrees": {
+    "results/G2/E3G2-verdict.json": "2d301a30e2e8b126294fa8b2b1e5e7396173e519250d928969c88191051dab5c",
+    "results/G2/E3G2-Q4v.json": "0678d8d14899aaaf2bb9a73d99f5ad43f16ee36afd78a28a93dbd961f6b6cbd7"
+  },
+  "sortiesDesRuns": 155,
+  "entreesDescriptives": {
+    "scripts/g2_verdict_e3g2.py": "105003d78f6727d7f5f88f883db867a7f3e7d6deaf87277856ac251a36aa7424",
+    "results/G2/E3G2/journal.txt": "c03e3f4bd410eec56079be5519a2afbd80dc89dd5a842c2525aaf3019c45f703",
+    "results/G2/E3G2-blanc-rapport.json": "4a7a7b986e38084ab0668b24b691c4d5b6f410abdf97b8f6837a4ae7a13ac896",
+    "results/E3/E3.3-principale.json": "51e81255092146d72062ed80eeb9fbc112b8f9d3b3769f6258391fb83626310b",
+    "results/E3/E3.3-runs.csv": "5e5315fdeb0959396aab5a44c89783b78f06561163e5a303ffeb5d310341a0fb",
+    "results/E3/E3.4-ablations.json": "ad03a4d34c86f9a94bdd3fab87178c7fa0fa18a4e1e6b2cffe30fe554117a5a7"
+  },
+  "sorties": {
+    "results/G2/rapport-E3G2/generated/chiffres-e3g2.tex": "fe19fb575df93c98861f77b9a4adebc32fc79bf9ac3cb64a69757f064faa46a7",
+    "results/G2/RAPPORT-E3G2.md": "36dedf182612d1afce35928af15c0f39124e1b50f781cd29c773d759aec25296",
+    "results/G2/rapport-E3G2/generated/tab-e3g2-exercice.tex": "c4ca05c690e65138101fc13ccef989d2b04e3889e078b9c216e8166a74f033ac",
+    "results/G2/rapport-E3G2/generated/tab-e3g2-budget.tex": "87d78dbe5347281725356d4507fddf21489464b4836935feba9eb690110d4044",
+    "results/G2/rapport-E3G2/generated/tab-e3g2-paires.tex": "4c5697e92ee36afa4bd6b67f5bde7babd932d04116b7811802fe2790c68be27f",
+    "results/G2/rapport-E3G2/generated/tab-e3g2-indicateurs.tex": "b802192e9b199bfa78f17b6a6e34bb958ddf172812fb74060042b80e7bfe870c",
+    "results/G2/rapport-E3G2/generated/tab-e3g2-cout.tex": "5ae0682d72793b59d13fdd9087d647ecb16810f6313f301da3b046472fa01d4b",
+    "results/G2/rapport-E3G2/generated/tab-e3g2-strategies.tex": "3737ca099f0debb79fe94b0fd1a35bcbf888d7939c52aac881a5115d825f44fa",
+    "results/G2/rapport-E3G2/generated/tab-e3g2-chaine.tex": "16785c3dfe78d71d260e9673e04fbba180261935f67d41a60944accaadbbb8f0",
+    "results/G2/rapport-E3G2/generated/tab-e3g2-capteur.tex": "71c7ac5fcbefa35efb476276d17e65c6f7ed16ba24e6af0179ed7ae123844c54",
+    "results/G2/rapport-E3G2/generated/tab-e3g2-validite.tex": "5ac1bdcbea31bd9c222a02d85d2ccdcab6fa941d3da8972022790e38ed64c141",
+    "results/G2/rapport-E3G2/generated/tab-e3g2-predictions.tex": "d69bd72806af3753f9c5aafad9962fadc8520bfce407f534d638bda5aecff0e5",
+    "results/G2/rapport-E3G2/generated/tab-e3g2-ablations.tex": "caa71169131d1451d38fa1d499e516b5a570f117a48a41cf733e37444dde2d77",
+    "results/G2/rapport-E3G2/generated/tab-e3g2-durees.tex": "712cd894b1e6e279c5f366ebefd0e32e43ae169ae17b55f0f9ae379904deb465",
+    "results/G2/rapport-E3G2/generated/plot-e3g2-paires.dat": "c9f5d8823d5f2e5131e890fbe83cd5805aa3203e78c2311f8a124e8360286b40",
+    "results/G2/rapport-E3G2/generated/plot-e3g2-strategies.dat": "1f6798345110694add4e8d6fc9b7f974f9dad4e38bf5ed342767cae0e5f87533",
+    "results/G2/rapport-E3G2/generated/plot-e3g2-contributions.dat": "785993d959ce73367a0ce06e4b4bc91f85bf544f5bec6095ba1284fe6c6ffb19",
+    "results/G2/rapport-E3G2/generated/tab-e3g2-criteres.tex": "9e1a4d5bebfd80200050e55b8ef2607e837e8c506f65ae93f99fde34426081b5",
+    "results/G2/rapport-E3G2/generated/tab-e3g2-position.tex": "c41ac0a4a757c0582fea1a4f3820cc0ea0b96f6b80fd8d3f4604b7afd5156226",
+    "results/G2/rapport-E3G2/generated/plot-e3g2-maintenance.dat": "b8ad21fc804f472a58c63873ecebf49d27562a2a70f5bbf11aebc47ddadd8c7f",
+    "results/G2/rapport-E3G2/generated/tab-e3g2-reglage.tex": "f60350a1a90d87f9d7aaa312168e615aa66ca15529b0af41375a5120f80ed873",
+    "results/G2/rapport-E3G2/generated/plot-e3g2-reglage.dat": "330511f37b6e1365952431183f7b8b8a697342eaa7588a49165e48f323133f34",
+    "results/G2/rapport-E3G2/generated/plot-e3g2-evaluables.dat": "ca8acb8b0abf026705951d8af6a995ae4165af0e82c83394cefa2905102a01e5",
+    "results/G2/rapport-E3G2/generated/tab-e3g2-etrois-fixes.tex": "cfbd6428147c9349cae13a98e22c7c67ab4d753a2b7e96d9b8cd139b01210354"
+  },
+  "macros": 238
+}

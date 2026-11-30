@@ -1,0 +1,16 @@
+{\small
+\begin{table}[!htbp]
+\centering
+\caption{Alarmes du capteur par scénario (exécutions de M4)}\label{tab-e3g2-capteur}
+\begin{tabularx}{\linewidth}{@{}lrrlrY@{}}
+\toprule
+Scénario & Exécutions & Avec alarme & Cycles d'alarme & Avant $c^{*}$ & Séries en alarme \\
+\midrule
+S0 & \num{5} & \num{5} & 12, 15 & \num{0} & \cls{EtudiantASuivre}, \cls{EtudiantActif} \\
+S2 & \num{5} & \num{5} & 9, 12, 13 & \num{0} & \cls{Decrocheur}, \cls{EtudiantASuivre}, \cls{EtudiantActif} \\
+S4 & \num{5} & \num{0} & aucun & \num{0} & aucun \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\footnotesize $c^{*}=\num{9}$. Le capteur ne dépend pas des décisions : paires dont les alarmes diffèrent d'une méthode à l'autre : \num{0}. Ablations dont les alarmes diffèrent de celles de M4 de même paire : sans O, 10 exécutions (sous S0, alarmes aux cycles 13 et 15 ; sous S2, alarmes aux cycles 9 et 13).
+\end{table}
+}

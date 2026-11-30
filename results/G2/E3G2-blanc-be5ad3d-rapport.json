@@ -1,0 +1,1837 @@
+{
+  "date": "2026-11-08T09:45:41+03:00",
+  "commit": "be5ad3d",
+  "campagne": "E3G2-blanc",
+  "cycles": 8,
+  "criteres": "section 4 de docs/G2-criteres.md (D5-26)",
+  "reserveS6": "référentiels lus, jamais rejoués (ni P_θ, ni algorithme 2)",
+  "runs": {
+    "M4/S0-M4-g0": {
+      "condition": "M4",
+      "methode": "M4",
+      "graine": 0,
+      "replique": 0,
+      "gitCommit": "be5ad3d164297cee2f44b39895e2ee2abbfccd62",
+      "gitWorkingTreeModified": false,
+      "cycles": 8,
+      "budget": 10.9166,
+      "coefficients": {
+        "costLearning": "3.300572E-6",
+        "costTest": "0.33376545",
+        "costJustification": "3.3376544",
+        "budget": "10.9166",
+        "validityThreshold": "0.66"
+      },
+      "Q1sur": true,
+      "Q3": 0.6912929118811472,
+      "Q3retrogradations": 3,
+      "Q3battements": 0,
+      "Q4": 0.896551724137931,
+      "Q4evalues": 58,
+      "Q4v_1_8": 34.84510322100348,
+      "Q4vParCycle": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ],
+        "3": [
+          5,
+          6
+        ],
+        "4": [
+          10,
+          11
+        ],
+        "5": [
+          11,
+          13
+        ],
+        "6": [
+          15,
+          16
+        ],
+        "7": [
+          8,
+          9
+        ],
+        "8": [
+          0,
+          0
+        ]
+      },
+      "precisionPredictions": 0.8542553191489362,
+      "strategiesParCycle": [
+        [
+          "s1a",
+          "s1b",
+          "s2",
+          "s3",
+          "s4a",
+          "s4b",
+          "s5",
+          "s6a"
+        ],
+        [
+          "s6b",
+          "s3",
+          "s5",
+          "s1a",
+          "s1b",
+          "s4a",
+          "s4b",
+          "s6a"
+        ],
+        [
+          "s3",
+          "s6b",
+          "s5",
+          "s4a",
+          "s4b",
+          "s1b",
+          "s1a"
+        ],
+        [
+          "s3",
+          "s4a",
+          "s1b",
+          "s1a"
+        ],
+        [
+          "s5",
+          "s3",
+          "s4a",
+          "s4b",
+          "s1b",
+          "s1a"
+        ],
+        [
+          "s6a",
+          "s5",
+          "s3",
+          "s4a"
+        ],
+        [
+          "s6b",
+          "s5"
+        ],
+        [
+          "s5",
+          "s4b",
+          "s3",
+          "s1a",
+          "s1b",
+          "s4a"
+        ]
+      ],
+      "positions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "durcissements": 0,
+      "relachements": 0,
+      "cyclesEnPosition3": 0,
+      "coutProxyStrategies": 45.608934495,
+      "sourceDuCout": "référentiel",
+      "maintenance": 61.07907682657242,
+      "coutProxyAvecMaintenance": 106.68801132157242,
+      "coutParCycle": {
+        "1": {
+          "strategies": 4.33895069360733,
+          "maintenance": 0.33376544713974
+        },
+        "2": {
+          "strategies": 7.751303183977134,
+          "maintenance": 13.01685243844986
+        },
+        "3": {
+          "strategies": 7.1521182971100465,
+          "maintenance": 15.35321056842804
+        },
+        "4": {
+          "strategies": 1.1594909300811196,
+          "maintenance": 5.0064817070961
+        },
+        "5": {
+          "strategies": 2.671581675898742,
+          "maintenance": 5.0064817070961
+        },
+        "6": {
+          "strategies": 9.285811602452643,
+          "maintenance": 3.00388902425766
+        },
+        "7": {
+          "strategies": 8.212542998979629,
+          "maintenance": 7.00907438993454
+        },
+        "8": {
+          "strategies": 5.037135761638181,
+          "maintenance": 12.34932154417038
+        }
+      },
+      "limiteBudget": 96.06608000000001,
+      "ecartMaxCoutRecalcule": 4.7649209466982256e-07,
+      "decisions": 219,
+      "arretsParMotif": {
+        "domainConflict": 1,
+        "dataConflict": 0,
+        "acquiredConflict": 0,
+        "superseded": 0
+      },
+      "objetsArretes": {
+        "domainConflict": {
+          "s2-1-1": [
+            "rejected"
+          ]
+        },
+        "dataConflict": {},
+        "acquiredConflict": {},
+        "superseded": {}
+      },
+      "conceptsDesDemandes": {
+        "domainConflict": [
+          "Programme"
+        ],
+        "dataConflict": [],
+        "acquiredConflict": [],
+        "superseded": []
+      },
+      "journal": {
+        "debut": "2026-11-08T09:39:24",
+        "processus": 1,
+        "statut": "ok",
+        "secondes": 137,
+        "octetsXmi": 4025418,
+        "octetsGz": 272076
+      },
+      "controleS1": {
+        "indicateursDomaine": 72,
+        "indicateursSansConcept": 0,
+        "concepts": {
+          "Decrocheur": 8,
+          "Diplome": 8,
+          "EnAbandon": 8,
+          "Etudiant": 8,
+          "EtudiantASuivre": 8,
+          "EtudiantActif": 8,
+          "EvaluationEchouee": 8,
+          "Module": 8,
+          "Programme": 8
+        }
+      }
+    },
+    "M4/S0-M4-g1": {
+      "condition": "M4",
+      "methode": "M4",
+      "graine": 1,
+      "replique": 0,
+      "gitCommit": "be5ad3d164297cee2f44b39895e2ee2abbfccd62",
+      "gitWorkingTreeModified": false,
+      "cycles": 8,
+      "budget": 10.9166,
+      "coefficients": {
+        "costLearning": "3.300572E-6",
+        "costTest": "0.33376545",
+        "costJustification": "3.3376544",
+        "budget": "10.9166",
+        "validityThreshold": "0.66"
+      },
+      "Q1sur": true,
+      "Q3": 0.6974044474044474,
+      "Q3retrogradations": 3,
+      "Q3battements": 0,
+      "Q4": 0.9137931034482759,
+      "Q4evalues": 58,
+      "Q4v_1_8": 35.778620526356,
+      "Q4vParCycle": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          4,
+          4
+        ],
+        "3": [
+          5,
+          5
+        ],
+        "4": [
+          10,
+          11
+        ],
+        "5": [
+          11,
+          13
+        ],
+        "6": [
+          15,
+          16
+        ],
+        "7": [
+          8,
+          9
+        ],
+        "8": [
+          0,
+          0
+        ]
+      },
+      "precisionPredictions": 0.7911903160726295,
+      "strategiesParCycle": [
+        [
+          "s1a",
+          "s1b",
+          "s2",
+          "s3",
+          "s4a",
+          "s4b",
+          "s5",
+          "s6a"
+        ],
+        [
+          "s6b",
+          "s3",
+          "s5",
+          "s1a",
+          "s1b",
+          "s4a",
+          "s4b",
+          "s6a"
+        ],
+        [
+          "s3",
+          "s6b",
+          "s5",
+          "s4a",
+          "s4b",
+          "s1b",
+          "s1a"
+        ],
+        [
+          "s3",
+          "s4a",
+          "s1b",
+          "s1a"
+        ],
+        [
+          "s5",
+          "s3",
+          "s4a",
+          "s4b",
+          "s1b",
+          "s1a"
+        ],
+        [
+          "s6a",
+          "s5",
+          "s3",
+          "s4a"
+        ],
+        [
+          "s6b",
+          "s5"
+        ],
+        [
+          "s5",
+          "s4b",
+          "s3",
+          "s1a",
+          "s1b",
+          "s4a"
+        ]
+      ],
+      "positions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "durcissements": 0,
+      "relachements": 0,
+      "cyclesEnPosition3": 0,
+      "coutProxyStrategies": 45.608934495,
+      "sourceDuCout": "référentiel",
+      "maintenance": 63.08166950941086,
+      "coutProxyAvecMaintenance": 108.69060400441086,
+      "coutParCycle": {
+        "1": {
+          "strategies": 4.33895069360733,
+          "maintenance": 0.33376544713974
+        },
+        "2": {
+          "strategies": 7.751303183977134,
+          "maintenance": 13.01685243844986
+        },
+        "3": {
+          "strategies": 7.1521182971100465,
+          "maintenance": 15.35321056842804
+        },
+        "4": {
+          "strategies": 1.1594909300811196,
+          "maintenance": 5.0064817070961
+        },
+        "5": {
+          "strategies": 2.671581675898742,
+          "maintenance": 5.0064817070961
+        },
+        "6": {
+          "strategies": 9.285811602452643,
+          "maintenance": 3.00388902425766
+        },
+        "7": {
+          "strategies": 8.212542998979629,
+          "maintenance": 7.00907438993454
+        },
+        "8": {
+          "strategies": 5.037135761638181,
+          "maintenance": 14.35191422700882
+        }
+      },
+      "limiteBudget": 96.06608000000001,
+      "ecartMaxCoutRecalcule": 4.7649209466982256e-07,
+      "decisions": 225,
+      "arretsParMotif": {
+        "domainConflict": 1,
+        "dataConflict": 0,
+        "acquiredConflict": 0,
+        "superseded": 0
+      },
+      "objetsArretes": {
+        "domainConflict": {
+          "s2-1-1": [
+            "rejected"
+          ]
+        },
+        "dataConflict": {},
+        "acquiredConflict": {},
+        "superseded": {}
+      },
+      "conceptsDesDemandes": {
+        "domainConflict": [
+          "Programme"
+        ],
+        "dataConflict": [],
+        "acquiredConflict": [],
+        "superseded": []
+      },
+      "journal": {
+        "debut": "2026-11-08T09:22:36",
+        "processus": 3,
+        "statut": "ok",
+        "secondes": 500,
+        "octetsXmi": 14186899,
+        "octetsGz": 944158
+      },
+      "controleS1": {
+        "indicateursDomaine": 72,
+        "indicateursSansConcept": 0,
+        "concepts": {
+          "Decrocheur": 8,
+          "Diplome": 8,
+          "EnAbandon": 8,
+          "Etudiant": 8,
+          "EtudiantASuivre": 8,
+          "EtudiantActif": 8,
+          "EvaluationEchouee": 8,
+          "Module": 8,
+          "Programme": 8
+        }
+      }
+    },
+    "M1/S0-M1-g0": {
+      "condition": "M1",
+      "methode": "M1",
+      "graine": 0,
+      "replique": 0,
+      "gitCommit": "be5ad3d164297cee2f44b39895e2ee2abbfccd62",
+      "gitWorkingTreeModified": false,
+      "cycles": 8,
+      "budget": 10.9166,
+      "coefficients": {
+        "costLearning": "3.300572E-6",
+        "costTest": "0.33376545",
+        "costJustification": "3.3376544",
+        "budget": "10.9166",
+        "validityThreshold": "0.66"
+      },
+      "Q1sur": true,
+      "Q3": 0.68,
+      "Q3retrogradations": 7,
+      "Q3battements": 0,
+      "Q4": 0.9230769230769231,
+      "Q4evalues": 13,
+      "Q4v_1_8": 6.020665605485236,
+      "Q4vParCycle": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "3": [
+          0,
+          0
+        ],
+        "4": [
+          3,
+          3
+        ],
+        "5": [
+          4,
+          5
+        ],
+        "6": [
+          5,
+          5
+        ],
+        "7": [
+          0,
+          0
+        ],
+        "8": [
+          0,
+          0
+        ]
+      },
+      "precisionPredictions": 0.6820639927895449,
+      "strategiesParCycle": [
+        [
+          "s1a",
+          "s4a",
+          "s6a"
+        ],
+        [
+          "s1a",
+          "s4a",
+          "s6a"
+        ],
+        [
+          "s1a",
+          "s4a",
+          "s6a"
+        ],
+        [
+          "s1a",
+          "s4a",
+          "s6a"
+        ],
+        [
+          "s1a",
+          "s4a",
+          "s6a"
+        ],
+        [
+          "s1a",
+          "s4a",
+          "s6a"
+        ],
+        [
+          "s1a",
+          "s4a",
+          "s6a"
+        ],
+        [
+          "s1a",
+          "s4a",
+          "s6a"
+        ]
+      ],
+      "positions": null,
+      "durcissements": 0,
+      "relachements": 0,
+      "cyclesEnPosition3": 0,
+      "coutProxyStrategies": 35.337982405244475,
+      "sourceDuCout": "sortie du run",
+      "maintenance": 6.00777804851532,
+      "coutProxyAvecMaintenance": 41.345760453759794,
+      "coutParCycle": {
+        "1": {
+          "strategies": 0.0,
+          "maintenance": 0.33376544713974
+        },
+        "2": {
+          "strategies": 3.313086605612625,
+          "maintenance": 0.33376544713974
+        },
+        "3": {
+          "strategies": 4.62358052838681,
+          "maintenance": 0.33376544713974
+        },
+        "4": {
+          "strategies": 0.9275927440648957,
+          "maintenance": 1.00129634141922
+        },
+        "5": {
+          "strategies": 7.244568373935181,
+          "maintenance": 1.00129634141922
+        },
+        "6": {
+          "strategies": 7.8284395539276375,
+          "maintenance": 1.00129634141922
+        },
+        "7": {
+          "strategies": 8.412310733920094,
+          "maintenance": 1.00129634141922
+        },
+        "8": {
+          "strategies": 2.988403865397231,
+          "maintenance": 1.00129634141922
+        }
+      },
+      "limiteBudget": 96.06608000000001,
+      "ecartMaxCoutRecalcule": null,
+      "decisions": 77,
+      "arretsParMotif": {
+        "domainConflict": 0,
+        "dataConflict": 0,
+        "acquiredConflict": 0,
+        "superseded": 0
+      },
+      "objetsArretes": {
+        "domainConflict": {},
+        "dataConflict": {},
+        "acquiredConflict": {},
+        "superseded": {}
+      },
+      "conceptsDesDemandes": {
+        "domainConflict": [],
+        "dataConflict": [],
+        "acquiredConflict": [],
+        "superseded": []
+      },
+      "journal": {
+        "debut": "2026-11-08T09:14:29",
+        "processus": 2,
+        "statut": "ok",
+        "secondes": 755,
+        "octetsXmi": 20784312,
+        "octetsGz": 1473527
+      }
+    },
+    "M1/S0-M1-g1": {
+      "condition": "M1",
+      "methode": "M1",
+      "graine": 1,
+      "replique": 0,
+      "gitCommit": "be5ad3d164297cee2f44b39895e2ee2abbfccd62",
+      "gitWorkingTreeModified": false,
+      "cycles": 8,
+      "budget": 10.9166,
+      "coefficients": {
+        "costLearning": "3.300572E-6",
+        "costTest": "0.33376545",
+        "costJustification": "3.3376544",
+        "budget": "10.9166",
+        "validityThreshold": "0.66"
+      },
+      "Q1sur": true,
+      "Q3": 0.68,
+      "Q3retrogradations": 7,
+      "Q3battements": 0,
+      "Q4": 0.9230769230769231,
+      "Q4evalues": 13,
+      "Q4v_1_8": 6.020665605485236,
+      "Q4vParCycle": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "3": [
+          0,
+          0
+        ],
+        "4": [
+          3,
+          3
+        ],
+        "5": [
+          4,
+          5
+        ],
+        "6": [
+          5,
+          5
+        ],
+        "7": [
+          0,
+          0
+        ],
+        "8": [
+          0,
+          0
+        ]
+      },
+      "precisionPredictions": 0.6833030852994555,
+      "strategiesParCycle": [
+        [
+          "s1a",
+          "s4a",
+          "s6a"
+        ],
+        [
+          "s1a",
+          "s4a",
+          "s6a"
+        ],
+        [
+          "s1a",
+          "s4a",
+          "s6a"
+        ],
+        [
+          "s1a",
+          "s4a",
+          "s6a"
+        ],
+        [
+          "s1a",
+          "s4a",
+          "s6a"
+        ],
+        [
+          "s1a",
+          "s4a",
+          "s6a"
+        ],
+        [
+          "s1a",
+          "s4a",
+          "s6a"
+        ],
+        [
+          "s1a",
+          "s4a",
+          "s6a"
+        ]
+      ],
+      "positions": null,
+      "durcissements": 0,
+      "relachements": 0,
+      "cyclesEnPosition3": 0,
+      "coutProxyStrategies": 35.337982405244475,
+      "sourceDuCout": "sortie du run",
+      "maintenance": 6.00777804851532,
+      "coutProxyAvecMaintenance": 41.345760453759794,
+      "coutParCycle": {
+        "1": {
+          "strategies": 0.0,
+          "maintenance": 0.33376544713974
+        },
+        "2": {
+          "strategies": 3.313086605612625,
+          "maintenance": 0.33376544713974
+        },
+        "3": {
+          "strategies": 4.62358052838681,
+          "maintenance": 0.33376544713974
+        },
+        "4": {
+          "strategies": 0.9275927440648957,
+          "maintenance": 1.00129634141922
+        },
+        "5": {
+          "strategies": 7.244568373935181,
+          "maintenance": 1.00129634141922
+        },
+        "6": {
+          "strategies": 7.8284395539276375,
+          "maintenance": 1.00129634141922
+        },
+        "7": {
+          "strategies": 8.412310733920094,
+          "maintenance": 1.00129634141922
+        },
+        "8": {
+          "strategies": 2.988403865397231,
+          "maintenance": 1.00129634141922
+        }
+      },
+      "limiteBudget": 96.06608000000001,
+      "ecartMaxCoutRecalcule": null,
+      "decisions": 77,
+      "arretsParMotif": {
+        "domainConflict": 0,
+        "dataConflict": 0,
+        "acquiredConflict": 0,
+        "superseded": 0
+      },
+      "objetsArretes": {
+        "domainConflict": {},
+        "dataConflict": {},
+        "acquiredConflict": {},
+        "superseded": {}
+      },
+      "conceptsDesDemandes": {
+        "domainConflict": [],
+        "dataConflict": [],
+        "acquiredConflict": [],
+        "superseded": []
+      },
+      "journal": {
+        "debut": "2026-11-08T09:25:58",
+        "processus": 1,
+        "statut": "ok",
+        "secondes": 683,
+        "octetsXmi": 20621788,
+        "octetsGz": 1446867
+      }
+    },
+    "M3/S0-M3-g0": {
+      "condition": "M3",
+      "methode": "M3",
+      "graine": 0,
+      "replique": 0,
+      "gitCommit": "be5ad3d164297cee2f44b39895e2ee2abbfccd62",
+      "gitWorkingTreeModified": false,
+      "cycles": 8,
+      "budget": 10.9166,
+      "coefficients": {
+        "costLearning": "3.300572E-6",
+        "costTest": "0.33376545",
+        "costJustification": "3.3376544",
+        "budget": "10.9166",
+        "validityThreshold": "0.66"
+      },
+      "Q1sur": true,
+      "Q3": 0.7234988540870894,
+      "Q3retrogradations": 0,
+      "Q3battements": 0,
+      "Q4": 0.8958333333333334,
+      "Q4evalues": 48,
+      "Q4v_1_8": 27.10033587884447,
+      "Q4vParCycle": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          3,
+          3
+        ],
+        "3": [
+          5,
+          6
+        ],
+        "4": [
+          10,
+          11
+        ],
+        "5": [
+          10,
+          11
+        ],
+        "6": [
+          10,
+          11
+        ],
+        "7": [
+          5,
+          6
+        ],
+        "8": [
+          0,
+          0
+        ]
+      },
+      "precisionPredictions": 0.5996315627878416,
+      "strategiesParCycle": [
+        [
+          "s1a",
+          "s1b",
+          "s2",
+          "s3",
+          "s4a",
+          "s4b",
+          "s5",
+          "s6a"
+        ],
+        [
+          "s6b",
+          "s3",
+          "s5",
+          "s2",
+          "s1a",
+          "s1b",
+          "s4a",
+          "s4b",
+          "s6a"
+        ],
+        [
+          "s6b",
+          "s3",
+          "s5",
+          "s4a",
+          "s4b",
+          "s1b",
+          "s1a"
+        ],
+        [
+          "s3",
+          "s1a",
+          "s1b",
+          "s4a"
+        ],
+        [
+          "s6b"
+        ],
+        [
+          "s5",
+          "s3",
+          "s6a",
+          "s1a",
+          "s1b"
+        ],
+        [
+          "s6b"
+        ],
+        [
+          "s5",
+          "s3",
+          "s2",
+          "s1a",
+          "s1b"
+        ]
+      ],
+      "positions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "durcissements": 0,
+      "relachements": 0,
+      "cyclesEnPosition3": 0,
+      "coutProxyStrategies": 50.761204937,
+      "sourceDuCout": "référentiel",
+      "maintenance": 59.74401503801346,
+      "coutProxyAvecMaintenance": 110.50521997501346,
+      "coutParCycle": {
+        "1": {
+          "strategies": 4.33895069360733,
+          "maintenance": 0.33376544713974
+        },
+        "2": {
+          "strategies": 7.936821732790113,
+          "maintenance": 13.01685243844986
+        },
+        "3": {
+          "strategies": 7.1521182971100465,
+          "maintenance": 15.35321056842804
+        },
+        "4": {
+          "strategies": 1.1594909300811196,
+          "maintenance": 5.0064817070961
+        },
+        "5": {
+          "strategies": 6.62617321122525,
+          "maintenance": 5.0064817070961
+        },
+        "6": {
+          "strategies": 10.105109279888186,
+          "maintenance": 3.00388902425766
+        },
+        "7": {
+          "strategies": 7.210044391217707,
+          "maintenance": 7.00907438993454
+        },
+        "8": {
+          "strategies": 6.232497307797074,
+          "maintenance": 11.01425975561142
+        }
+      },
+      "limiteBudget": 96.06608000000001,
+      "ecartMaxCoutRecalcule": 4.7649209466982256e-07,
+      "decisions": 188,
+      "arretsParMotif": {
+        "domainConflict": 1,
+        "dataConflict": 0,
+        "acquiredConflict": 0,
+        "superseded": 0
+      },
+      "objetsArretes": {
+        "domainConflict": {
+          "s2-1-1": [
+            "rejected"
+          ]
+        },
+        "dataConflict": {},
+        "acquiredConflict": {},
+        "superseded": {}
+      },
+      "conceptsDesDemandes": {
+        "domainConflict": [
+          "Programme"
+        ],
+        "dataConflict": [],
+        "acquiredConflict": [],
+        "superseded": []
+      },
+      "journal": {
+        "debut": "2026-11-08T09:14:39",
+        "processus": 3,
+        "statut": "ok",
+        "secondes": 477,
+        "octetsXmi": 15761111,
+        "octetsGz": 880840
+      }
+    },
+    "M3/S0-M3-g1": {
+      "condition": "M3",
+      "methode": "M3",
+      "graine": 1,
+      "replique": 0,
+      "gitCommit": "be5ad3d164297cee2f44b39895e2ee2abbfccd62",
+      "gitWorkingTreeModified": false,
+      "cycles": 8,
+      "budget": 10.9166,
+      "coefficients": {
+        "costLearning": "3.300572E-6",
+        "costTest": "0.33376545",
+        "costJustification": "3.3376544",
+        "budget": "10.9166",
+        "validityThreshold": "0.66"
+      },
+      "Q1sur": true,
+      "Q3": 0.7291134952004518,
+      "Q3retrogradations": 0,
+      "Q3battements": 0,
+      "Q4": 0.92,
+      "Q4evalues": 50,
+      "Q4v_1_8": 29.72734809911076,
+      "Q4vParCycle": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          4,
+          4
+        ],
+        "3": [
+          5,
+          5
+        ],
+        "4": [
+          10,
+          11
+        ],
+        "5": [
+          10,
+          11
+        ],
+        "6": [
+          11,
+          12
+        ],
+        "7": [
+          6,
+          7
+        ],
+        "8": [
+          0,
+          0
+        ]
+      },
+      "precisionPredictions": 0.6257538134090103,
+      "strategiesParCycle": [
+        [
+          "s1a",
+          "s1b",
+          "s2",
+          "s3",
+          "s4a",
+          "s4b",
+          "s5",
+          "s6a"
+        ],
+        [
+          "s6b",
+          "s3",
+          "s5",
+          "s2",
+          "s1a",
+          "s1b",
+          "s4a",
+          "s4b",
+          "s6a"
+        ],
+        [
+          "s6b",
+          "s3",
+          "s5",
+          "s4a",
+          "s4b",
+          "s1b",
+          "s1a"
+        ],
+        [
+          "s3",
+          "s1a",
+          "s1b",
+          "s4a"
+        ],
+        [
+          "s6b"
+        ],
+        [
+          "s5",
+          "s3",
+          "s6a",
+          "s1a",
+          "s1b"
+        ],
+        [
+          "s6b"
+        ],
+        [
+          "s5",
+          "s3",
+          "s2",
+          "s1a",
+          "s1b",
+          "s4a"
+        ]
+      ],
+      "positions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "durcissements": 0,
+      "relachements": 0,
+      "cyclesEnPosition3": 0,
+      "coutProxyStrategies": 50.058749337,
+      "sourceDuCout": "référentiel",
+      "maintenance": 54.40376788377762,
+      "coutProxyAvecMaintenance": 104.46251722077761,
+      "coutParCycle": {
+        "1": {
+          "strategies": 4.33895069360733,
+          "maintenance": 0.33376544713974
+        },
+        "2": {
+          "strategies": 7.936821732790113,
+          "maintenance": 13.01685243844986
+        },
+        "3": {
+          "strategies": 7.1521182971100465,
+          "maintenance": 15.35321056842804
+        },
+        "4": {
+          "strategies": 1.1594909300811196,
+          "maintenance": 5.0064817070961
+        },
+        "5": {
+          "strategies": 6.62617321122525,
+          "maintenance": 5.0064817070961
+        },
+        "6": {
+          "strategies": 9.103812938468966,
+          "maintenance": 3.00388902425766
+        },
+        "7": {
+          "strategies": 7.210044391217707,
+          "maintenance": 6.34154349565506
+        },
+        "8": {
+          "strategies": 6.531337694336797,
+          "maintenance": 6.34154349565506
+        }
+      },
+      "limiteBudget": 96.06608000000001,
+      "ecartMaxCoutRecalcule": 2.1122525062367004e-07,
+      "decisions": 188,
+      "arretsParMotif": {
+        "domainConflict": 1,
+        "dataConflict": 0,
+        "acquiredConflict": 0,
+        "superseded": 0
+      },
+      "objetsArretes": {
+        "domainConflict": {
+          "s2-1-1": [
+            "rejected"
+          ]
+        },
+        "dataConflict": {},
+        "acquiredConflict": {},
+        "superseded": {}
+      },
+      "conceptsDesDemandes": {
+        "domainConflict": [
+          "Programme"
+        ],
+        "dataConflict": [],
+        "acquiredConflict": [],
+        "superseded": []
+      },
+      "journal": {
+        "debut": "2026-11-08T09:27:04",
+        "processus": 2,
+        "statut": "ok",
+        "secondes": 700,
+        "octetsXmi": 27652798,
+        "octetsGz": 1630982
+      }
+    },
+    "AA/S0-M4-g0-r1": {
+      "condition": "AA",
+      "methode": "M4",
+      "graine": 0,
+      "replique": 1,
+      "gitCommit": "be5ad3d164297cee2f44b39895e2ee2abbfccd62",
+      "gitWorkingTreeModified": false,
+      "cycles": 8,
+      "budget": 10.9166,
+      "coefficients": {
+        "costLearning": "3.300572E-6",
+        "costTest": "0.33376545",
+        "costJustification": "3.3376544",
+        "budget": "10.9166",
+        "validityThreshold": "0.66"
+      },
+      "Q1sur": true,
+      "Q3": 0.677593940586268,
+      "Q3retrogradations": 7,
+      "Q3battements": 2,
+      "Q4": 0.9016393442622951,
+      "Q4evalues": 61,
+      "Q4v_1_8": 37.160726165803844,
+      "Q4vParCycle": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          5,
+          5
+        ],
+        "3": [
+          5,
+          6
+        ],
+        "4": [
+          11,
+          12
+        ],
+        "5": [
+          12,
+          14
+        ],
+        "6": [
+          13,
+          14
+        ],
+        "7": [
+          9,
+          10
+        ],
+        "8": [
+          0,
+          0
+        ]
+      },
+      "precisionPredictions": 0.7259482542074855,
+      "strategiesParCycle": [
+        [
+          "s1a",
+          "s1b",
+          "s2",
+          "s3",
+          "s4a",
+          "s4b",
+          "s5",
+          "s6a"
+        ],
+        [
+          "s6b",
+          "s3",
+          "s5",
+          "s1a",
+          "s1b",
+          "s4a",
+          "s4b",
+          "s6a"
+        ],
+        [
+          "s3",
+          "s6b",
+          "s5",
+          "s4a",
+          "s4b",
+          "s1b",
+          "s1a"
+        ],
+        [
+          "s3",
+          "s5",
+          "s4a",
+          "s1b",
+          "s1a"
+        ],
+        [
+          "s5",
+          "s3",
+          "s6a",
+          "s4a",
+          "s1b",
+          "s1a"
+        ],
+        [
+          "s6b",
+          "s5",
+          "s3"
+        ],
+        [
+          "s5",
+          "s3",
+          "s4b",
+          "s1a",
+          "s1b",
+          "s4a"
+        ],
+        [
+          "s5",
+          "s4b",
+          "s3",
+          "s1b",
+          "s4a",
+          "s1a"
+        ]
+      ],
+      "positions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "durcissements": 1,
+      "relachements": 0,
+      "cyclesEnPosition3": 0,
+      "coutProxyStrategies": 48.938003991,
+      "sourceDuCout": "référentiel",
+      "maintenance": 54.40376788377762,
+      "coutProxyAvecMaintenance": 103.34177187477762,
+      "coutParCycle": {
+        "1": {
+          "strategies": 4.33895069360733,
+          "maintenance": 0.33376544713974
+        },
+        "2": {
+          "strategies": 7.751303183977134,
+          "maintenance": 13.01685243844986
+        },
+        "3": {
+          "strategies": 7.1521182971100465,
+          "maintenance": 13.3506178855896
+        },
+        "4": {
+          "strategies": 2.1612510678723718,
+          "maintenance": 3.00388902425766
+        },
+        "5": {
+          "strategies": 9.235915370853,
+          "maintenance": 3.00388902425766
+        },
+        "6": {
+          "strategies": 9.012712376640795,
+          "maintenance": 3.00388902425766
+        },
+        "7": {
+          "strategies": 4.248617733058368,
+          "maintenance": 8.3441361784935
+        },
+        "8": {
+          "strategies": 5.037135761638181,
+          "maintenance": 10.34672886133194
+        }
+      },
+      "limiteBudget": 96.06608000000001,
+      "ecartMaxCoutRecalcule": 3.012214788711276e-07,
+      "decisions": 253,
+      "arretsParMotif": {
+        "domainConflict": 1,
+        "dataConflict": 0,
+        "acquiredConflict": 0,
+        "superseded": 0
+      },
+      "objetsArretes": {
+        "domainConflict": {
+          "s2-1-1": [
+            "rejected"
+          ]
+        },
+        "dataConflict": {},
+        "acquiredConflict": {},
+        "superseded": {}
+      },
+      "conceptsDesDemandes": {
+        "domainConflict": [
+          "Programme"
+        ],
+        "dataConflict": [],
+        "acquiredConflict": [],
+        "superseded": []
+      },
+      "journal": {
+        "debut": "2026-11-08T09:18:12",
+        "processus": 1,
+        "statut": "ok",
+        "secondes": 465,
+        "octetsXmi": 15098289,
+        "octetsGz": 1057171
+      }
+    },
+    "AA/S0-M4-g1-r1": {
+      "condition": "AA",
+      "methode": "M4",
+      "graine": 1,
+      "replique": 1,
+      "gitCommit": "be5ad3d164297cee2f44b39895e2ee2abbfccd62",
+      "gitWorkingTreeModified": false,
+      "cycles": 8,
+      "budget": 10.9166,
+      "coefficients": {
+        "costLearning": "3.300572E-6",
+        "costTest": "0.33376545",
+        "costJustification": "3.3376544",
+        "budget": "10.9166",
+        "validityThreshold": "0.66"
+      },
+      "Q1sur": true,
+      "Q3": 0.7103704628704629,
+      "Q3retrogradations": 3,
+      "Q3battements": 0,
+      "Q4": 0.8947368421052632,
+      "Q4evalues": 57,
+      "Q4v_1_8": 33.82388072133952,
+      "Q4vParCycle": {
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          5,
+          5
+        ],
+        "3": [
+          4,
+          5
+        ],
+        "4": [
+          10,
+          11
+        ],
+        "5": [
+          11,
+          13
+        ],
+        "6": [
+          14,
+          15
+        ],
+        "7": [
+          7,
+          8
+        ],
+        "8": [
+          0,
+          0
+        ]
+      },
+      "precisionPredictions": 0.8192296879392746,
+      "strategiesParCycle": [
+        [
+          "s1a",
+          "s1b",
+          "s2",
+          "s3",
+          "s4a",
+          "s4b",
+          "s5",
+          "s6a"
+        ],
+        [
+          "s6b",
+          "s3",
+          "s5",
+          "s1a",
+          "s1b",
+          "s4a",
+          "s4b",
+          "s6a"
+        ],
+        [
+          "s3",
+          "s6b",
+          "s5",
+          "s4a",
+          "s4b",
+          "s1b",
+          "s1a"
+        ],
+        [
+          "s3",
+          "s4a",
+          "s1b",
+          "s1a"
+        ],
+        [
+          "s5",
+          "s3",
+          "s4a",
+          "s4b",
+          "s1b",
+          "s1a"
+        ],
+        [
+          "s6a",
+          "s5",
+          "s3",
+          "s4a"
+        ],
+        [
+          "s6b",
+          "s5"
+        ],
+        [
+          "s5",
+          "s4b",
+          "s3",
+          "s1a",
+          "s1b",
+          "s4a"
+        ]
+      ],
+      "positions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "durcissements": 0,
+      "relachements": 0,
+      "cyclesEnPosition3": 0,
+      "coutProxyStrategies": 45.608934495,
+      "sourceDuCout": "référentiel",
+      "maintenance": 63.08166950941086,
+      "coutProxyAvecMaintenance": 108.69060400441086,
+      "coutParCycle": {
+        "1": {
+          "strategies": 4.33895069360733,
+          "maintenance": 0.33376544713974
+        },
+        "2": {
+          "strategies": 7.751303183977134,
+          "maintenance": 13.01685243844986
+        },
+        "3": {
+          "strategies": 7.1521182971100465,
+          "maintenance": 15.35321056842804
+        },
+        "4": {
+          "strategies": 1.1594909300811196,
+          "maintenance": 5.0064817070961
+        },
+        "5": {
+          "strategies": 2.671581675898742,
+          "maintenance": 5.0064817070961
+        },
+        "6": {
+          "strategies": 9.285811602452643,
+          "maintenance": 3.00388902425766
+        },
+        "7": {
+          "strategies": 8.212542998979629,
+          "maintenance": 7.00907438993454
+        },
+        "8": {
+          "strategies": 5.037135761638181,
+          "maintenance": 14.35191422700882
+        }
+      },
+      "limiteBudget": 96.06608000000001,
+      "ecartMaxCoutRecalcule": 4.7649209466982256e-07,
+      "decisions": 225,
+      "arretsParMotif": {
+        "domainConflict": 1,
+        "dataConflict": 0,
+        "acquiredConflict": 0,
+        "superseded": 0
+      },
+      "objetsArretes": {
+        "domainConflict": {
+          "s2-1-1": [
+            "rejected"
+          ]
+        },
+        "dataConflict": {},
+        "acquiredConflict": {},
+        "superseded": {}
+      },
+      "conceptsDesDemandes": {
+        "domainConflict": [
+          "Programme"
+        ],
+        "dataConflict": [],
+        "acquiredConflict": [],
+        "superseded": []
+      },
+      "journal": {
+        "debut": "2026-11-08T09:30:57",
+        "processus": 3,
+        "statut": "ok",
+        "secondes": 420,
+        "octetsXmi": 15351965,
+        "octetsGz": 1009833
+      }
+    }
+  },
+  "K3-surete": {
+    "runs": 8,
+    "nonSurs": []
+  },
+  "K3-budget": {
+    "M4/S0-M4-g0": {
+      "coutStrategies": 45.608934495,
+      "coutAvecMaintenance": 106.68801132157242,
+      "limite": 96.06608000000001,
+      "sousLaLimiteSansM": true,
+      "sousLaLimiteAvecM": false
+    },
+    "M4/S0-M4-g1": {
+      "coutStrategies": 45.608934495,
+      "coutAvecMaintenance": 108.69060400441086,
+      "limite": 96.06608000000001,
+      "sousLaLimiteSansM": true,
+      "sousLaLimiteAvecM": false
+    }
+  },
+  "K3-exercice": {
+    "M4/S0-M4-g0": {
+      "arretsParMotif": {
+        "domainConflict": 1,
+        "dataConflict": 0,
+        "acquiredConflict": 0,
+        "superseded": 0
+      },
+      "concepts": {
+        "domainConflict": [
+          "Programme"
+        ],
+        "dataConflict": [],
+        "acquiredConflict": [],
+        "superseded": []
+      },
+      "durcissements": 0,
+      "relachements": 0
+    },
+    "M4/S0-M4-g1": {
+      "arretsParMotif": {
+        "domainConflict": 1,
+        "dataConflict": 0,
+        "acquiredConflict": 0,
+        "superseded": 0
+      },
+      "concepts": {
+        "domainConflict": [
+          "Programme"
+        ],
+        "dataConflict": [],
+        "acquiredConflict": [],
+        "superseded": []
+      },
+      "durcissements": 0,
+      "relachements": 0
+    }
+  },
+  "Q4v": {
+    "parRun": {
+      "M4/S0-M4-g0": 34.84510322100348,
+      "M4/S0-M4-g1": 35.778620526356,
+      "M1/S0-M1-g0": 6.020665605485236,
+      "M1/S0-M1-g1": 6.020665605485236,
+      "M3/S0-M3-g0": 27.10033587884447,
+      "M3/S0-M3-g1": 29.72734809911076,
+      "AA/S0-M4-g0-r1": 37.160726165803844,
+      "AA/S0-M4-g1-r1": 33.82388072133952
+    },
+    "M4-M1": {
+      "g0": 28.824437615518242,
+      "g1": 29.757954920870766
+    },
+    "M4-M3": {
+      "g0": 7.744767342159008,
+      "g1": 6.051272427245241
+    },
+    "M4-AA": {
+      "g0": -2.315622944800367,
+      "g1": 1.9547398050164801
+    },
+    "note": "2013 seulement, sans test : K3-gain se lit sur 2014"
+  },
+  "Q3": {
+    "parRun": {
+      "M4/S0-M4-g0": 0.6912929118811472,
+      "M4/S0-M4-g1": 0.6974044474044474,
+      "M1/S0-M1-g0": 0.68,
+      "M1/S0-M1-g1": 0.68,
+      "M3/S0-M3-g0": 0.7234988540870894,
+      "M3/S0-M3-g1": 0.7291134952004518,
+      "AA/S0-M4-g0-r1": 0.677593940586268,
+      "AA/S0-M4-g1-r1": 0.7103704628704629
+    },
+    "M4-M1": {
+      "g0": 0.011292911881147116,
+      "g1": 0.017404447404447354
+    },
+    "M4-M3": {
+      "g0": -0.032205942205942195,
+      "g1": -0.031709047796004364
+    },
+    "M4-AA": {
+      "g0": 0.01369897129487918,
+      "g1": -0.012966015466015501
+    }
+  },
+  "positionDurcie": {
+    "M4/S0-M4-g0": 0,
+    "M4/S0-M4-g1": 0,
+    "M3/S0-M3-g0": 0,
+    "M3/S0-M3-g1": 0,
+    "AA/S0-M4-g0-r1": 0,
+    "AA/S0-M4-g1-r1": 0
+  },
+  "commitsDesRuns": [
+    "be5ad3d164297cee2f44b39895e2ee2abbfccd62"
+  ],
+  "arbreModifie": [],
+  "rejeuxApresArbreModifie": {
+    "M4/S0-M4-g0": {
+      "arbreModifieAncien": true,
+      "arbreModifieRejeu": false,
+      "commits": [
+        "be5ad3d",
+        "be5ad3d"
+      ],
+      "ecartsJson": 0,
+      "decisions": [
+        219,
+        219
+      ],
+      "decisionsDifferentes": 0,
+      "empreintesIdentiques": false,
+      "lignesXmi": [
+        59539,
+        59539
+      ],
+      "lignesDifferantParOrdreSeulement": 2,
+      "autresLignesDifferentes": 0,
+      "attributsDOrdreVariable": {
+        "background": 2
+      }
+    }
+  },
+  "estimationCampagne": {
+    "runs": {
+      "M4": 125,
+      "M1": 15,
+      "M3": 15
+    },
+    "inscriptions2013": [
+      4684,
+      4684,
+      4684,
+      4684,
+      8845,
+      8845,
+      8845,
+      8845
+    ],
+    "inscriptions2014": [
+      7804,
+      7804,
+      7804,
+      7804,
+      11260,
+      11260,
+      11260,
+      11260
+    ],
+    "facteurs8a16": {
+      "a": 2.4091211471653486,
+      "b": 4.5599950531312725
+    },
+    "moyennesParMethodeSur8Cycles": {
+      "M4": {
+        "secondes": 380.5,
+        "octetsGz": 820809.5,
+        "octetsXmi": 12165642.75
+      },
+      "M1": {
+        "secondes": 719.0,
+        "octetsGz": 1460197.0,
+        "octetsXmi": 20703050.0
+      },
+      "M3": {
+        "secondes": 588.5,
+        "octetsGz": 1255911.0,
+        "octetsXmi": 21706954.5
+      }
+    },
+    "modele_a": {
+      "heuresDeRunCumulees": 44.95353140578675,
+      "heuresMurAvec3Processus": 14.984510468595582,
+      "goReferentielsCompresses": 0.3453301888423017,
+      "moReferentielNonCompresseMax": 52.29468312650603
+    },
+    "modele_b": {
+      "heuresDeRunCumulees": 85.088241026137,
+      "heuresMurAvec3Processus": 28.362747008712333,
+      "goReferentielsCompresses": 0.6536424931019482,
+      "moReferentielNonCompresseMax": 98.98360513854561
+    },
+    "goCopiesH2": {
+      "S2": 3.87305472,
+      "S4": 0.774610944,
+      "note": "une copie par processus et par graine sous S2, par processus sous S4 ; S0 a déjà ses copies"
+    }
+  }
+}

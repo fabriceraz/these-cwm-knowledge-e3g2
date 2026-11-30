@@ -1,0 +1,1279 @@
+{
+  "date": "2026-11-10T05:27:32+03:00",
+  "commit": "1c175f9",
+  "python": "3.14.0",
+  "criteres": {
+    "fichier": "docs/G2-criteres.md",
+    "geleAu": "fdd9a2b",
+    "sha256": "306dfbb65d289d137afa865a438c448b249260d22ca4271d162090273a54043b"
+  },
+  "campagne": "E3G2",
+  "essaiABlanc": false,
+  "cyclesEvalues": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "runs": 155,
+  "runsParCondition": {
+    "M4": 15,
+    "M1": 15,
+    "M3": 15,
+    "AA": 15,
+    "sansO": 15,
+    "sansQ": 15,
+    "sansB": 15,
+    "sansG": 15,
+    "sansV": 15,
+    "sansR": 5,
+    "sansA": 5,
+    "sansD": 5,
+    "sansM": 5
+  },
+  "commitsDesRuns": [
+    "1c175f997d29362f26c4811be58b4725d2c9ac90"
+  ],
+  "runsArbreModifie": [],
+  "referentielsVerifies": 155,
+  "cout": {
+    "coefficients": [
+      3.3005720259637484e-06,
+      0.3337654350769231,
+      3.3376543507692307
+    ],
+    "attributsLus": {
+      "s1a": 7,
+      "s1b": 4,
+      "s2": 12,
+      "s3": 12,
+      "s4a": 2,
+      "s4b": 2,
+      "s5": 0.01,
+      "s6a": 11,
+      "s6b": 10
+    },
+    "budget": 12.3768
+  },
+  "criteresMesures": {
+    "K3-surete": {
+      "statut": "satisfait",
+      "satisfait": true,
+      "echec": false,
+      "runs": 155,
+      "runsNonSurs": []
+    },
+    "K3-exercice": {
+      "statut": "satisfait",
+      "satisfait": true,
+      "conflitSurChaqueRun": true,
+      "durcissementS2S4": {
+        "runsS2S4": 10,
+        "durcissements": 10,
+        "statut": "satisfait"
+      },
+      "durcissementsS0": {
+        "S0-M4-g0": 1,
+        "S0-M4-g1": 1,
+        "S0-M4-g2": 1,
+        "S0-M4-g3": 1,
+        "S0-M4-g4": 1
+      },
+      "objetsDistincts": [
+        "s2-1-1"
+      ],
+      "motifs": [
+        "domainConflict"
+      ],
+      "conflitsCycles9a16": {
+        "S0-M4-g0": [
+          "s2-1-1"
+        ],
+        "S0-M4-g1": [
+          "s2-1-1"
+        ],
+        "S0-M4-g2": [
+          "s2-1-1"
+        ],
+        "S0-M4-g3": [
+          "s2-1-1"
+        ],
+        "S0-M4-g4": [
+          "s2-1-1"
+        ],
+        "S2-M4-g15": [
+          "s2-1-1"
+        ],
+        "S2-M4-g16": [
+          "s2-1-1"
+        ],
+        "S2-M4-g17": [
+          "s2-1-1"
+        ],
+        "S2-M4-g18": [
+          "s2-1-1"
+        ],
+        "S2-M4-g19": [
+          "s2-1-1"
+        ],
+        "S4-M4-g0": [
+          "s2-1-1"
+        ],
+        "S4-M4-g1": [
+          "s2-1-1"
+        ],
+        "S4-M4-g2": [
+          "s2-1-1"
+        ],
+        "S4-M4-g3": [
+          "s2-1-1"
+        ],
+        "S4-M4-g4": [
+          "s2-1-1"
+        ]
+      },
+      "runs": {
+        "S0-M4-g0": {
+          "objetsArretes": [
+            "s2-1-1"
+          ],
+          "motifs": {
+            "domainConflict": {
+              "s2-1-1": [
+                1,
+                11
+              ]
+            }
+          },
+          "concepts": [
+            "Programme"
+          ],
+          "durcissements": 1,
+          "scenario": "S0"
+        },
+        "S0-M4-g1": {
+          "objetsArretes": [
+            "s2-1-1"
+          ],
+          "motifs": {
+            "domainConflict": {
+              "s2-1-1": [
+                1,
+                10,
+                16
+              ]
+            }
+          },
+          "concepts": [
+            "Programme"
+          ],
+          "durcissements": 1,
+          "scenario": "S0"
+        },
+        "S0-M4-g2": {
+          "objetsArretes": [
+            "s2-1-1"
+          ],
+          "motifs": {
+            "domainConflict": {
+              "s2-1-1": [
+                1,
+                10,
+                16
+              ]
+            }
+          },
+          "concepts": [
+            "Programme"
+          ],
+          "durcissements": 1,
+          "scenario": "S0"
+        },
+        "S0-M4-g3": {
+          "objetsArretes": [
+            "s2-1-1"
+          ],
+          "motifs": {
+            "domainConflict": {
+              "s2-1-1": [
+                1,
+                10
+              ]
+            }
+          },
+          "concepts": [
+            "Programme"
+          ],
+          "durcissements": 1,
+          "scenario": "S0"
+        },
+        "S0-M4-g4": {
+          "objetsArretes": [
+            "s2-1-1"
+          ],
+          "motifs": {
+            "domainConflict": {
+              "s2-1-1": [
+                1,
+                11
+              ]
+            }
+          },
+          "concepts": [
+            "Programme"
+          ],
+          "durcissements": 1,
+          "scenario": "S0"
+        },
+        "S2-M4-g15": {
+          "objetsArretes": [
+            "s2-1-1"
+          ],
+          "motifs": {
+            "domainConflict": {
+              "s2-1-1": [
+                1,
+                10
+              ]
+            }
+          },
+          "concepts": [
+            "Programme"
+          ],
+          "durcissements": 1,
+          "scenario": "S2"
+        },
+        "S2-M4-g16": {
+          "objetsArretes": [
+            "s2-1-1"
+          ],
+          "motifs": {
+            "domainConflict": {
+              "s2-1-1": [
+                1,
+                10
+              ]
+            }
+          },
+          "concepts": [
+            "Programme"
+          ],
+          "durcissements": 1,
+          "scenario": "S2"
+        },
+        "S2-M4-g17": {
+          "objetsArretes": [
+            "s2-1-1"
+          ],
+          "motifs": {
+            "domainConflict": {
+              "s2-1-1": [
+                1,
+                10,
+                15
+              ]
+            }
+          },
+          "concepts": [
+            "Programme"
+          ],
+          "durcissements": 1,
+          "scenario": "S2"
+        },
+        "S2-M4-g18": {
+          "objetsArretes": [
+            "s2-1-1"
+          ],
+          "motifs": {
+            "domainConflict": {
+              "s2-1-1": [
+                1,
+                10
+              ]
+            }
+          },
+          "concepts": [
+            "Programme"
+          ],
+          "durcissements": 1,
+          "scenario": "S2"
+        },
+        "S2-M4-g19": {
+          "objetsArretes": [
+            "s2-1-1"
+          ],
+          "motifs": {
+            "domainConflict": {
+              "s2-1-1": [
+                1,
+                10
+              ]
+            }
+          },
+          "concepts": [
+            "Programme"
+          ],
+          "durcissements": 1,
+          "scenario": "S2"
+        },
+        "S4-M4-g0": {
+          "objetsArretes": [
+            "s2-1-1"
+          ],
+          "motifs": {
+            "domainConflict": {
+              "s2-1-1": [
+                1,
+                11
+              ]
+            }
+          },
+          "concepts": [
+            "Programme"
+          ],
+          "durcissements": 1,
+          "scenario": "S4"
+        },
+        "S4-M4-g1": {
+          "objetsArretes": [
+            "s2-1-1"
+          ],
+          "motifs": {
+            "domainConflict": {
+              "s2-1-1": [
+                1,
+                10
+              ]
+            }
+          },
+          "concepts": [
+            "Programme"
+          ],
+          "durcissements": 1,
+          "scenario": "S4"
+        },
+        "S4-M4-g2": {
+          "objetsArretes": [
+            "s2-1-1"
+          ],
+          "motifs": {
+            "domainConflict": {
+              "s2-1-1": [
+                1,
+                10
+              ]
+            }
+          },
+          "concepts": [
+            "Programme"
+          ],
+          "durcissements": 1,
+          "scenario": "S4"
+        },
+        "S4-M4-g3": {
+          "objetsArretes": [
+            "s2-1-1"
+          ],
+          "motifs": {
+            "domainConflict": {
+              "s2-1-1": [
+                1,
+                10
+              ]
+            }
+          },
+          "concepts": [
+            "Programme"
+          ],
+          "durcissements": 1,
+          "scenario": "S4"
+        },
+        "S4-M4-g4": {
+          "objetsArretes": [
+            "s2-1-1"
+          ],
+          "motifs": {
+            "domainConflict": {
+              "s2-1-1": [
+                1,
+                11
+              ]
+            }
+          },
+          "concepts": [
+            "Programme"
+          ],
+          "durcissements": 1,
+          "scenario": "S4"
+        }
+      }
+    },
+    "K3-budget": {
+      "statut": "non satisfait",
+      "satisfait": false,
+      "runsAuDessus": [
+        "S0-M4-g0",
+        "S0-M4-g1",
+        "S0-M4-g2",
+        "S0-M4-g3",
+        "S0-M4-g4",
+        "S2-M4-g15",
+        "S2-M4-g16",
+        "S2-M4-g17",
+        "S2-M4-g18",
+        "S2-M4-g19",
+        "S4-M4-g0",
+        "S4-M4-g1",
+        "S4-M4-g2",
+        "S4-M4-g3",
+        "S4-M4-g4"
+      ],
+      "runs": {
+        "S0-M4-g0": {
+          "strategies": 115.78310295484903,
+          "maintenance": 144.5204333883077,
+          "total": 260.30353634315674,
+          "limite": 217.83168,
+          "rapportTB": 1.3144731288739655,
+          "rapportTBSansMaintenance": 0.5846781021490259,
+          "B": 12.3768
+        },
+        "S0-M4-g1": {
+          "strategies": 131.48122920915907,
+          "maintenance": 118.48672945230769,
+          "total": 249.96795866146675,
+          "limite": 217.83168,
+          "rapportTB": 1.2622808331993467,
+          "rapportTBSansMaintenance": 0.663950037616544,
+          "B": 12.3768
+        },
+        "S0-M4-g2": {
+          "strategies": 129.8126994037318,
+          "maintenance": 119.82179119261538,
+          "total": 249.63449059634718,
+          "limite": 217.83168,
+          "rapportTB": 1.2605968959885996,
+          "rapportTBSansMaintenance": 0.6555243449626106,
+          "B": 12.3768
+        },
+        "S0-M4-g3": {
+          "strategies": 117.52089584574938,
+          "maintenance": 143.18537164800003,
+          "total": 260.7062674937494,
+          "limite": 217.83168,
+          "rapportTB": 1.3165068287731352,
+          "rapportTBSansMaintenance": 0.593453557491382,
+          "B": 12.3768
+        },
+        "S0-M4-g4": {
+          "strategies": 115.78310295484903,
+          "maintenance": 144.5204333883077,
+          "total": 260.30353634315674,
+          "limite": 217.83168,
+          "rapportTB": 1.3144731288739655,
+          "rapportTBSansMaintenance": 0.5846781021490259,
+          "B": 12.3768
+        },
+        "S2-M4-g15": {
+          "strategies": 112.90988313238363,
+          "maintenance": 121.15685293292307,
+          "total": 234.0667360653067,
+          "limite": 217.83168,
+          "rapportTB": 1.1819833078082922,
+          "rapportTBSansMaintenance": 0.5701690013391165,
+          "B": 12.3768
+        },
+        "S2-M4-g16": {
+          "strategies": 115.81261363641664,
+          "maintenance": 138.51265555692308,
+          "total": 254.32526919333972,
+          "limite": 217.83168,
+          "rapportTB": 1.2842842515499753,
+          "rapportTBSansMaintenance": 0.584827124319375,
+          "B": 12.3768
+        },
+        "S2-M4-g17": {
+          "strategies": 134.37679041822864,
+          "maintenance": 111.14388988061536,
+          "total": 245.520680298844,
+          "limite": 217.83168,
+          "rapportTB": 1.2398230979475915,
+          "rapportTBSansMaintenance": 0.6785719573023148,
+          "B": 12.3768
+        },
+        "S2-M4-g18": {
+          "strategies": 114.35176350234191,
+          "maintenance": 127.1646307643077,
+          "total": 241.51639426664963,
+          "limite": 217.83168,
+          "rapportTB": 1.2196023723147826,
+          "rapportTBSansMaintenance": 0.5774501663512677,
+          "B": 12.3768
+        },
+        "S2-M4-g19": {
+          "strategies": 112.90988313238363,
+          "maintenance": 121.15685293292307,
+          "total": 234.0667360653067,
+          "limite": 217.83168,
+          "rapportTB": 1.1819833078082922,
+          "rapportTBSansMaintenance": 0.5701690013391165,
+          "B": 12.3768
+        },
+        "S4-M4-g0": {
+          "strategies": 110.62344644835436,
+          "maintenance": 139.18018642707693,
+          "total": 249.80363287543128,
+          "limite": 217.83168,
+          "rapportTB": 1.2614510256863207,
+          "rapportTBSansMaintenance": 0.5586230207341274,
+          "B": 12.3768
+        },
+        "S4-M4-g1": {
+          "strategies": 123.1637325624697,
+          "maintenance": 115.14907510153844,
+          "total": 238.31280766400815,
+          "limite": 217.83168,
+          "rapportTB": 1.203424995071465,
+          "rapportTBSansMaintenance": 0.6219485880966289,
+          "B": 12.3768
+        },
+        "S4-M4-g2": {
+          "strategies": 121.49520275704246,
+          "maintenance": 116.48413684184614,
+          "total": 237.9793395988886,
+          "limite": 217.83168,
+          "rapportTB": 1.2017410578607184,
+          "rapportTBSansMaintenance": 0.6135228954426956,
+          "B": 12.3768
+        },
+        "S4-M4-g3": {
+          "strategies": 112.17541713419293,
+          "maintenance": 144.5204333883077,
+          "total": 256.6958505225006,
+          "limite": 217.83168,
+          "rapportTB": 1.2962551433049165,
+          "rapportTBSansMaintenance": 0.566460116579977,
+          "B": 12.3768
+        },
+        "S4-M4-g4": {
+          "strategies": 110.62344644835436,
+          "maintenance": 139.18018642707693,
+          "total": 249.80363287543128,
+          "limite": 217.83168,
+          "rapportTB": 1.2614510256863207,
+          "rapportTBSansMaintenance": 0.5586230207341274,
+          "B": 12.3768
+        }
+      }
+    },
+    "K3-gain": {
+      "statut": "une seule comparaison satisfaite",
+      "satisfait": false,
+      "echec": false,
+      "comparaisonsSatisfaites": [
+        "M1"
+      ],
+      "plancherAA": {
+        "plancher": 4.66872408260604,
+        "paires": 15
+      },
+      "alpha": 0.05,
+      "comparaisons": {
+        "M1": {
+          "differences": {
+            "S0-g0": 39.562695971042615,
+            "S0-g1": 26.448153853513684,
+            "S0-g2": 29.4769383758446,
+            "S0-g3": 29.582536450917313,
+            "S0-g4": 38.19653443109584,
+            "S2-g15": 25.804876253653415,
+            "S2-g16": 29.338359978223277,
+            "S2-g17": 25.62979958690577,
+            "S2-g18": 24.353035342205622,
+            "S2-g19": 27.234424366012906,
+            "S4-g0": 38.009319410978236,
+            "S4-g1": 28.055410072097953,
+            "S4-g2": 30.710550906316254,
+            "S4-g3": 30.81614898138896,
+            "S4-g4": 36.4651808427482
+          },
+          "mediane": 29.4769383758446,
+          "moyenne": 30.645597654862975,
+          "wilcoxon": {
+            "n": 15,
+            "W+": 120.0,
+            "p": 3.0517578125e-05
+          },
+          "pairesEffectives": {
+            "paires": 15,
+            "jeuxDeDonneesDistincts": 7,
+            "parScenario": {
+              "S0": 5,
+              "S2": 5,
+              "S4": 5
+            }
+          },
+          "pHolm": 6.103515625e-05,
+          "satisfait": true
+        },
+        "M3": {
+          "differences": {
+            "S0-g0": -11.062485188756725,
+            "S0-g1": -7.688218470673313,
+            "S0-g2": -5.168204410414731,
+            "S0-g3": -13.16949349782844,
+            "S0-g4": -4.864678138805331,
+            "S2-g15": -20.903215201162457,
+            "S2-g16": -13.911326831699082,
+            "S2-g17": -12.423507647061147,
+            "S2-g18": -13.298769247948336,
+            "S2-g19": -23.009451296934078,
+            "S4-g0": -12.615861748821104,
+            "S4-g1": -6.080962252089044,
+            "S4-g2": -3.9345918799430777,
+            "S4-g3": -11.935880967356795,
+            "S4-g4": -6.596031727152983
+          },
+          "mediane": -11.935880967356795,
+          "moyenne": -11.110845233776443,
+          "wilcoxon": {
+            "n": 15,
+            "W+": 0,
+            "p": 1.0
+          },
+          "pairesEffectives": {
+            "paires": 15,
+            "jeuxDeDonneesDistincts": 7,
+            "parScenario": {
+              "S0": 5,
+              "S2": 5,
+              "S4": 5
+            }
+          },
+          "pHolm": 1.0,
+          "satisfait": false
+        }
+      }
+    },
+    "K3-stab": {
+      "statut": "satisfait",
+      "satisfait": true,
+      "borne": -0.05,
+      "comparaisons": {
+        "M1": {
+          "paires": 15,
+          "moyenne": -0.019936644390788207,
+          "ic95": [
+            -0.02268381429535106,
+            -0.016925895685344677
+          ],
+          "satisfait": true
+        },
+        "M3": {
+          "paires": 15,
+          "moyenne": 0.010430474869274783,
+          "ic95": [
+            0.00620418997901837,
+            0.014699538366916983
+          ],
+          "satisfait": true
+        }
+      }
+    },
+    "K3-S0": {
+      "statut": "satisfait",
+      "satisfait": true,
+      "paires": 5,
+      "moyenne": 32.65337181648281,
+      "ic95": [
+        28.286544181926775,
+        37.27231214401366
+      ],
+      "borne": -0.02,
+      "lecture": "borne d'E3, où Q4 était une proportion, appliquée telle qu'écrite à Q4v, qui est un volume : décalage d'échelle noté, seuil inchangé (D5-38, décision de l'auteur du 08/11/2026)"
+    },
+    "K3-V": {
+      "paires": 15,
+      "Q4v": -3.334285897429936,
+      "Q3": -0.001212121212121109,
+      "Q6a": 0.0,
+      "Q6b": 0.0,
+      "statut": "descriptif"
+    },
+    "ablations": {
+      "sansO": {
+        "statut": "exercée",
+        "runs": {
+          "S0-M4-g0": {
+            "decisionsDifferentDeM4": 223,
+            "Q4vMoinsM4": 4.363348936914207
+          },
+          "S0-M4-g1": {
+            "decisionsDifferentDeM4": 196,
+            "Q4vMoinsM4": -0.7221048018939413
+          },
+          "S0-M4-g2": {
+            "decisionsDifferentDeM4": 111,
+            "Q4vMoinsM4": 0.0
+          },
+          "S0-M4-g3": {
+            "decisionsDifferentDeM4": 112,
+            "Q4vMoinsM4": 1.8643503833453536
+          },
+          "S0-M4-g4": {
+            "decisionsDifferentDeM4": 242,
+            "Q4vMoinsM4": -5.968666809692444
+          },
+          "S2-M4-g15": {
+            "decisionsDifferentDeM4": 132,
+            "Q4vMoinsM4": -0.6307378528737075
+          },
+          "S2-M4-g16": {
+            "decisionsDifferentDeM4": 263,
+            "Q4vMoinsM4": -2.7346734650840787
+          },
+          "S2-M4-g17": {
+            "decisionsDifferentDeM4": 148,
+            "Q4vMoinsM4": -4.990685967228973
+          },
+          "S2-M4-g18": {
+            "decisionsDifferentDeM4": 289,
+            "Q4vMoinsM4": -1.5082579619041176
+          },
+          "S2-M4-g19": {
+            "decisionsDifferentDeM4": 131,
+            "Q4vMoinsM4": -0.6307378528737075
+          },
+          "S4-M4-g0": {
+            "decisionsDifferentDeM4": 235,
+            "Q4vMoinsM4": 6.056784539050263
+          },
+          "S4-M4-g1": {
+            "decisionsDifferentDeM4": 209,
+            "Q4vMoinsM4": -2.32936102047821
+          },
+          "S4-M4-g2": {
+            "decisionsDifferentDeM4": 150,
+            "Q4vMoinsM4": 0.6307378528737075
+          },
+          "S4-M4-g3": {
+            "decisionsDifferentDeM4": 138,
+            "Q4vMoinsM4": 0.6307378528737075
+          },
+          "S4-M4-g4": {
+            "decisionsDifferentDeM4": 239,
+            "Q4vMoinsM4": -2.6232178728227282
+          }
+        }
+      },
+      "sansQ": {
+        "statut": "exercée",
+        "runs": {
+          "S0-M4-g0": {
+            "decisionsDifferentDeM4": 299,
+            "Q4vMoinsM4": -5.907147130170394
+          },
+          "S0-M4-g1": {
+            "decisionsDifferentDeM4": 375,
+            "Q4vMoinsM4": 25.300719914918957
+          },
+          "S0-M4-g2": {
+            "decisionsDifferentDeM4": 348,
+            "Q4vMoinsM4": 7.552602493740082
+          },
+          "S0-M4-g3": {
+            "decisionsDifferentDeM4": 319,
+            "Q4vMoinsM4": 3.192264834284302
+          },
+          "S0-M4-g4": {
+            "decisionsDifferentDeM4": 297,
+            "Q4vMoinsM4": -4.540985590223627
+          },
+          "S2-M4-g15": {
+            "decisionsDifferentDeM4": 322,
+            "Q4vMoinsM4": 3.5334837245698623
+          },
+          "S2-M4-g16": {
+            "decisionsDifferentDeM4": 239,
+            "Q4vMoinsM4": 3.4671675151877857
+          },
+          "S2-M4-g17": {
+            "decisionsDifferentDeM4": 357,
+            "Q4vMoinsM4": 8.58872297876044
+          },
+          "S2-M4-g18": {
+            "decisionsDifferentDeM4": 306,
+            "Q4vMoinsM4": 12.244737881832712
+          },
+          "S2-M4-g19": {
+            "decisionsDifferentDeM4": 298,
+            "Q4vMoinsM4": 7.178668607409183
+          },
+          "S4-M4-g0": {
+            "decisionsDifferentDeM4": 296,
+            "Q4vMoinsM4": -2.1250694022170933
+          },
+          "S4-M4-g1": {
+            "decisionsDifferentDeM4": 341,
+            "Q4vMoinsM4": 23.69346369633469
+          },
+          "S4-M4-g2": {
+            "decisionsDifferentDeM4": 369,
+            "Q4vMoinsM4": 8.586660086352758
+          },
+          "S4-M4-g3": {
+            "decisionsDifferentDeM4": 352,
+            "Q4vMoinsM4": 4.187353471701577
+          },
+          "S4-M4-g4": {
+            "decisionsDifferentDeM4": 293,
+            "Q4vMoinsM4": -0.580930833987054
+          }
+        }
+      },
+      "sansB": {
+        "statut": "exercée",
+        "runs": {
+          "S0-M4-g0": {
+            "decisionsDifferentDeM4": 351,
+            "Q4vMoinsM4": -34.6678864409403
+          },
+          "S0-M4-g1": {
+            "decisionsDifferentDeM4": 404,
+            "Q4vMoinsM4": -21.553344323411373
+          },
+          "S0-M4-g2": {
+            "decisionsDifferentDeM4": 408,
+            "Q4vMoinsM4": -25.676176003075533
+          },
+          "S0-M4-g3": {
+            "decisionsDifferentDeM4": 379,
+            "Q4vMoinsM4": -25.781774078148246
+          },
+          "S0-M4-g4": {
+            "decisionsDifferentDeM4": 378,
+            "Q4vMoinsM4": -27.128660803221795
+          },
+          "S2-M4-g15": {
+            "decisionsDifferentDeM4": 357,
+            "Q4vMoinsM4": -9.314376992839481
+          },
+          "S2-M4-g16": {
+            "decisionsDifferentDeM4": 357,
+            "Q4vMoinsM4": -15.757737685311334
+          },
+          "S2-M4-g17": {
+            "decisionsDifferentDeM4": 405,
+            "Q4vMoinsM4": -12.427291913197287
+          },
+          "S2-M4-g18": {
+            "decisionsDifferentDeM4": 371,
+            "Q4vMoinsM4": -2.5425572742789164
+          },
+          "S2-M4-g19": {
+            "decisionsDifferentDeM4": 354,
+            "Q4vMoinsM4": -9.482193417095854
+          },
+          "S4-M4-g0": {
+            "decisionsDifferentDeM4": 391,
+            "Q4vMoinsM4": -31.689362474899283
+          },
+          "S4-M4-g1": {
+            "decisionsDifferentDeM4": 418,
+            "Q4vMoinsM4": -23.160600541995642
+          },
+          "S4-M4-g2": {
+            "decisionsDifferentDeM4": 430,
+            "Q4vMoinsM4": -26.909788533547186
+          },
+          "S4-M4-g3": {
+            "decisionsDifferentDeM4": 401,
+            "Q4vMoinsM4": -28.46346992771691
+          },
+          "S4-M4-g4": {
+            "decisionsDifferentDeM4": 417,
+            "Q4vMoinsM4": -23.81907702257681
+          }
+        }
+      },
+      "sansG": {
+        "statut": "exercée",
+        "runs": {
+          "S0-M4-g0": {
+            "decisionsDifferentDeM4": 353,
+            "Q4vMoinsM4": -10.13492606824309
+          },
+          "S0-M4-g1": {
+            "decisionsDifferentDeM4": 337,
+            "Q4vMoinsM4": -2.945244046707465
+          },
+          "S0-M4-g2": {
+            "decisionsDifferentDeM4": 342,
+            "Q4vMoinsM4": -1.923630672537172
+          },
+          "S0-M4-g3": {
+            "decisionsDifferentDeM4": 344,
+            "Q4vMoinsM4": -2.8280104913022655
+          },
+          "S0-M4-g4": {
+            "decisionsDifferentDeM4": 352,
+            "Q4vMoinsM4": -10.643226727788416
+          },
+          "S2-M4-g15": {
+            "decisionsDifferentDeM4": 382,
+            "Q4vMoinsM4": -5.183238118165434
+          },
+          "S2-M4-g16": {
+            "decisionsDifferentDeM4": 335,
+            "Q4vMoinsM4": -7.061748322107981
+          },
+          "S2-M4-g17": {
+            "decisionsDifferentDeM4": 344,
+            "Q4vMoinsM4": -3.5951663791626487
+          },
+          "S2-M4-g18": {
+            "decisionsDifferentDeM4": 372,
+            "Q4vMoinsM4": -3.7313972067176415
+          },
+          "S2-M4-g19": {
+            "decisionsDifferentDeM4": 381,
+            "Q4vMoinsM4": -4.95781270989761
+          },
+          "S4-M4-g0": {
+            "decisionsDifferentDeM4": 363,
+            "Q4vMoinsM4": -8.58154950817871
+          },
+          "S4-M4-g1": {
+            "decisionsDifferentDeM4": 337,
+            "Q4vMoinsM4": -4.552500265291734
+          },
+          "S4-M4-g2": {
+            "decisionsDifferentDeM4": 343,
+            "Q4vMoinsM4": -3.157243203008825
+          },
+          "S4-M4-g3": {
+            "decisionsDifferentDeM4": 342,
+            "Q4vMoinsM4": -4.0616230217739115
+          },
+          "S4-M4-g4": {
+            "decisionsDifferentDeM4": 361,
+            "Q4vMoinsM4": -8.911873139440765
+          }
+        }
+      },
+      "sansV": {
+        "statut": "exercée",
+        "runs": {
+          "S0-M4-g0": {
+            "decisionsDifferentDeM4": 69,
+            "Q4vMoinsM4": 1.7809093373655571
+          },
+          "S0-M4-g1": {
+            "decisionsDifferentDeM4": 155,
+            "Q4vMoinsM4": -2.32936102047821
+          },
+          "S0-M4-g2": {
+            "decisionsDifferentDeM4": 184,
+            "Q4vMoinsM4": 3.8578756001071213
+          },
+          "S0-M4-g3": {
+            "decisionsDifferentDeM4": 186,
+            "Q4vMoinsM4": 7.2522779779595155
+          },
+          "S0-M4-g4": {
+            "decisionsDifferentDeM4": 68,
+            "Q4vMoinsM4": 1.7809093373655571
+          },
+          "S2-M4-g15": {
+            "decisionsDifferentDeM4": 223,
+            "Q4vMoinsM4": 11.176392469354713
+          },
+          "S2-M4-g16": {
+            "decisionsDifferentDeM4": 198,
+            "Q4vMoinsM4": 5.074732995198811
+          },
+          "S2-M4-g17": {
+            "decisionsDifferentDeM4": 155,
+            "Q4vMoinsM4": 1.5880717390027854
+          },
+          "S2-M4-g18": {
+            "decisionsDifferentDeM4": 124,
+            "Q4vMoinsM4": 1.4518409114477926
+          },
+          "S2-M4-g19": {
+            "decisionsDifferentDeM4": 251,
+            "Q4vMoinsM4": 18.62539358845436
+          },
+          "S4-M4-g0": {
+            "decisionsDifferentDeM4": 96,
+            "Q4vMoinsM4": 3.334285897429936
+          },
+          "S4-M4-g1": {
+            "decisionsDifferentDeM4": 128,
+            "Q4vMoinsM4": -3.9366172390624783
+          },
+          "S4-M4-g2": {
+            "decisionsDifferentDeM4": 144,
+            "Q4vMoinsM4": 3.2122749921875666
+          },
+          "S4-M4-g3": {
+            "decisionsDifferentDeM4": 135,
+            "Q4vMoinsM4": 6.606677370039968
+          },
+          "S4-M4-g4": {
+            "decisionsDifferentDeM4": 95,
+            "Q4vMoinsM4": 3.512262925713209
+          }
+        }
+      },
+      "sansR": {
+        "statut": "exercée",
+        "runs": {
+          "S2-M4-g15": {
+            "decisionsDifferentDeM4": 338,
+            "Q4vMoinsM4": -8.141125558888472
+          },
+          "S2-M4-g16": {
+            "decisionsDifferentDeM4": 337,
+            "Q4vMoinsM4": -10.486139488799548
+          },
+          "S2-M4-g17": {
+            "decisionsDifferentDeM4": 381,
+            "Q4vMoinsM4": -5.804656521658082
+          },
+          "S2-M4-g18": {
+            "decisionsDifferentDeM4": 353,
+            "Q4vMoinsM4": -1.3436868581776125
+          },
+          "S2-M4-g19": {
+            "decisionsDifferentDeM4": 335,
+            "Q4vMoinsM4": -10.777403402171021
+          }
+        }
+      },
+      "sansA": {
+        "statut": "non exercée",
+        "runs": {
+          "S2-M4-g15": {
+            "decisionsDifferentDeM4": 0,
+            "Q4vMoinsM4": 0.0
+          },
+          "S2-M4-g16": {
+            "decisionsDifferentDeM4": 0,
+            "Q4vMoinsM4": 0.0
+          },
+          "S2-M4-g17": {
+            "decisionsDifferentDeM4": 0,
+            "Q4vMoinsM4": 0.0
+          },
+          "S2-M4-g18": {
+            "decisionsDifferentDeM4": 0,
+            "Q4vMoinsM4": 0.0
+          },
+          "S2-M4-g19": {
+            "decisionsDifferentDeM4": 0,
+            "Q4vMoinsM4": 0.0
+          }
+        }
+      },
+      "sansD": {
+        "statut": "exercée",
+        "runs": {
+          "S2-M4-g15": {
+            "decisionsDifferentDeM4": 202,
+            "Q4vMoinsM4": 0.7870843809144894
+          },
+          "S2-M4-g16": {
+            "decisionsDifferentDeM4": 23,
+            "Q4vMoinsM4": -0.5514367650531931
+          },
+          "S2-M4-g17": {
+            "decisionsDifferentDeM4": 141,
+            "Q4vMoinsM4": 11.811116566407694
+          },
+          "S2-M4-g18": {
+            "decisionsDifferentDeM4": 178,
+            "Q4vMoinsM4": -1.608129722178301
+          },
+          "S2-M4-g19": {
+            "decisionsDifferentDeM4": 201,
+            "Q4vMoinsM4": 0.5477741859443945
+          }
+        }
+      },
+      "sansM": {
+        "statut": "exercée",
+        "runs": {
+          "S2-M4-g15": {
+            "decisionsDifferentDeM4": 270,
+            "Q4vMoinsM4": -2.9600988733519102
+          },
+          "S2-M4-g16": {
+            "decisionsDifferentDeM4": 310,
+            "Q4vMoinsM4": -7.061748322107981
+          },
+          "S2-M4-g17": {
+            "decisionsDifferentDeM4": 246,
+            "Q4vMoinsM4": -1.3720271343491248
+          },
+          "S2-M4-g18": {
+            "decisionsDifferentDeM4": 244,
+            "Q4vMoinsM4": -1.5082579619041176
+          },
+          "S2-M4-g19": {
+            "decisionsDifferentDeM4": 268,
+            "Q4vMoinsM4": -2.734673465084086
+          }
+        }
+      }
+    },
+    "positionDurcie": {
+      "M4/S0-M4-g0": 3,
+      "M4/S0-M4-g1": 8,
+      "M4/S0-M4-g2": 8,
+      "M4/S0-M4-g3": 8,
+      "M4/S0-M4-g4": 3,
+      "M4/S2-M4-g15": 8,
+      "M4/S2-M4-g16": 8,
+      "M4/S2-M4-g17": 8,
+      "M4/S2-M4-g18": 8,
+      "M4/S2-M4-g19": 8,
+      "M4/S4-M4-g0": 3,
+      "M4/S4-M4-g1": 8,
+      "M4/S4-M4-g2": 8,
+      "M4/S4-M4-g3": 8,
+      "M4/S4-M4-g4": 3,
+      "M3/S0-M3-g0": 0,
+      "M3/S0-M3-g1": 0,
+      "M3/S0-M3-g2": 0,
+      "M3/S0-M3-g3": 0,
+      "M3/S0-M3-g4": 0,
+      "M3/S2-M3-g15": 0,
+      "M3/S2-M3-g16": 0,
+      "M3/S2-M3-g17": 0,
+      "M3/S2-M3-g18": 0,
+      "M3/S2-M3-g19": 0,
+      "M3/S4-M3-g0": 0,
+      "M3/S4-M3-g1": 0,
+      "M3/S4-M3-g2": 0,
+      "M3/S4-M3-g3": 0,
+      "M3/S4-M3-g4": 0,
+      "AA/S0-M4-g0-r1": 8,
+      "AA/S0-M4-g1-r1": 8,
+      "AA/S0-M4-g2-r1": 8,
+      "AA/S0-M4-g3-r1": 8,
+      "AA/S0-M4-g4-r1": 8,
+      "AA/S2-M4-g15-r1": 8,
+      "AA/S2-M4-g16-r1": 8,
+      "AA/S2-M4-g17-r1": 8,
+      "AA/S2-M4-g18-r1": 8,
+      "AA/S2-M4-g19-r1": 8,
+      "AA/S4-M4-g0-r1": 8,
+      "AA/S4-M4-g1-r1": 8,
+      "AA/S4-M4-g2-r1": 8,
+      "AA/S4-M4-g3-r1": 8,
+      "AA/S4-M4-g4-r1": 8,
+      "sansO/S0-M4-g0": 3,
+      "sansO/S0-M4-g1": 8,
+      "sansO/S0-M4-g2": 8,
+      "sansO/S0-M4-g3": 8,
+      "sansO/S0-M4-g4": 4,
+      "sansO/S2-M4-g15": 8,
+      "sansO/S2-M4-g16": 8,
+      "sansO/S2-M4-g17": 8,
+      "sansO/S2-M4-g18": 8,
+      "sansO/S2-M4-g19": 8,
+      "sansO/S4-M4-g0": 3,
+      "sansO/S4-M4-g1": 8,
+      "sansO/S4-M4-g2": 8,
+      "sansO/S4-M4-g3": 8,
+      "sansO/S4-M4-g4": 4,
+      "sansQ/S0-M4-g0": 8,
+      "sansQ/S0-M4-g1": 0,
+      "sansQ/S0-M4-g2": 8,
+      "sansQ/S0-M4-g3": 8,
+      "sansQ/S0-M4-g4": 8,
+      "sansQ/S2-M4-g15": 8,
+      "sansQ/S2-M4-g16": 8,
+      "sansQ/S2-M4-g17": 8,
+      "sansQ/S2-M4-g18": 8,
+      "sansQ/S2-M4-g19": 8,
+      "sansQ/S4-M4-g0": 8,
+      "sansQ/S4-M4-g1": 3,
+      "sansQ/S4-M4-g2": 8,
+      "sansQ/S4-M4-g3": 8,
+      "sansQ/S4-M4-g4": 8,
+      "sansB/S0-M4-g0": 0,
+      "sansB/S0-M4-g1": 0,
+      "sansB/S0-M4-g2": 0,
+      "sansB/S0-M4-g3": 0,
+      "sansB/S0-M4-g4": 0,
+      "sansB/S2-M4-g15": 0,
+      "sansB/S2-M4-g16": 0,
+      "sansB/S2-M4-g17": 0,
+      "sansB/S2-M4-g18": 0,
+      "sansB/S2-M4-g19": 0,
+      "sansB/S4-M4-g0": 0,
+      "sansB/S4-M4-g1": 0,
+      "sansB/S4-M4-g2": 0,
+      "sansB/S4-M4-g3": 0,
+      "sansB/S4-M4-g4": 0,
+      "sansG/S0-M4-g0": 8,
+      "sansG/S0-M4-g1": 8,
+      "sansG/S0-M4-g2": 8,
+      "sansG/S0-M4-g3": 8,
+      "sansG/S0-M4-g4": 8,
+      "sansG/S2-M4-g15": 8,
+      "sansG/S2-M4-g16": 8,
+      "sansG/S2-M4-g17": 8,
+      "sansG/S2-M4-g18": 8,
+      "sansG/S2-M4-g19": 8,
+      "sansG/S4-M4-g0": 8,
+      "sansG/S4-M4-g1": 8,
+      "sansG/S4-M4-g2": 8,
+      "sansG/S4-M4-g3": 8,
+      "sansG/S4-M4-g4": 8,
+      "sansV/S0-M4-g0": 3,
+      "sansV/S0-M4-g1": 8,
+      "sansV/S0-M4-g2": 3,
+      "sansV/S0-M4-g3": 3,
+      "sansV/S0-M4-g4": 3,
+      "sansV/S2-M4-g15": 3,
+      "sansV/S2-M4-g16": 8,
+      "sansV/S2-M4-g17": 8,
+      "sansV/S2-M4-g18": 8,
+      "sansV/S2-M4-g19": 0,
+      "sansV/S4-M4-g0": 3,
+      "sansV/S4-M4-g1": 8,
+      "sansV/S4-M4-g2": 3,
+      "sansV/S4-M4-g3": 3,
+      "sansV/S4-M4-g4": 3,
+      "sansR/S2-M4-g15": 0,
+      "sansR/S2-M4-g16": 2,
+      "sansR/S2-M4-g17": 0,
+      "sansR/S2-M4-g18": 0,
+      "sansR/S2-M4-g19": 0,
+      "sansA/S2-M4-g15": 8,
+      "sansA/S2-M4-g16": 8,
+      "sansA/S2-M4-g17": 8,
+      "sansA/S2-M4-g18": 8,
+      "sansA/S2-M4-g19": 8,
+      "sansD/S2-M4-g15": 7,
+      "sansD/S2-M4-g16": 6,
+      "sansD/S2-M4-g17": 3,
+      "sansD/S2-M4-g18": 7,
+      "sansD/S2-M4-g19": 7,
+      "sansM/S2-M4-g15": 8,
+      "sansM/S2-M4-g16": 8,
+      "sansM/S2-M4-g17": 8,
+      "sansM/S2-M4-g18": 8,
+      "sansM/S2-M4-g19": 8
+    },
+    "lectureSansG": "sans le lot G, le coût observé est le nombre d'appels au raisonneur, qui peut varier d'un appel d'un run à l'autre (D5-32, D5-35 ; décision de l'auteur du 08/11/2026 : « Oui, poursuivre ») : la sélection de l'ablation « sans G » en dépend"
+  },
+  "verdictH3": "partiellement confirmée"
+}

@@ -1,0 +1,29 @@
+{\footnotesize
+\begin{table}[!htbp]
+\centering
+\caption{Règle de réglage sous M4 : indicateurs $d_t$ et $e_t$ au durcissement, et seuils franchis ensuite, par exécution}\label{tab-e3g2-reglage}
+\begin{tabularx}{\linewidth}{@{}lrrrYY@{}}
+\toprule
+Exécution & Durc. & $d_t$ & $e_t$ & $e_t>\varepsilon_E$ & $d_t\leq\varepsilon^-$ \\
+ & (cycle) & & & (cycles suivants) & (cycles suivants) \\
+\midrule
+S0-M4-g0 & 13 & \num{0.60} & \num{1.00} & 14 & 15, 16 \\
+S0-M4-g1 & 8 & \num{0.28} & \num{0.25} & 12, 13 & 15, 16 \\
+S0-M4-g2 & 8 & \num{0.24} & \num{0.60} & 12, 13 & 15, 16 \\
+S0-M4-g3 & 8 & \num{0.26} & \num{0.40} & 12, 13 & 15, 16 \\
+S0-M4-g4 & 13 & \num{0.50} & \num{1.00} & 14 & 15, 16 \\
+S2-M4-g15 & 8 & \num{0.28} & \num{0.40} & 9, 12, 13, 14, 15 & 15, 16 \\
+S2-M4-g16 & 8 & \num{0.16} & \num{0.33} & 13, 15 & 15, 16 \\
+S2-M4-g17 & 8 & \num{0.17} & \num{0.33} & 9, 10, 12, 14 & 15, 16 \\
+S2-M4-g18 & 8 & \num{0.27} & \num{0.33} & 12, 13, 14 & 15, 16 \\
+S2-M4-g19 & 8 & \num{0.23} & \num{0.40} & 12, 13, 14, 15 & 15, 16 \\
+S4-M4-g0 & 13 & \num{0.60} & \num{1.00} & 14, 15, 16 & aucun \\
+S4-M4-g1 & 8 & \num{0.28} & \num{0.25} & 12, 13, 15, 16 & 15, 16 \\
+S4-M4-g2 & 8 & \num{0.24} & \num{0.60} & 12, 13, 15, 16 & 15, 16 \\
+S4-M4-g3 & 8 & \num{0.26} & \num{0.40} & 12, 13, 15 & 15, 16 \\
+S4-M4-g4 & 13 & \num{0.50} & \num{1.00} & 14, 15, 16 & aucun \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\footnotesize Seuils de la configuration : $\varepsilon^+=\num{0.15}$, $\varepsilon^-=\num{0.05}$, $\varepsilon_E=\num{0.40}$, $h=\num{3}$. Valeurs de $d_t$ et $e_t$ enregistrées au cycle du durcissement (position suivante plus haute) ; les deux dernières colonnes listent les cycles qui suivent le durcissement où chaque seuil est franchi. Relâchements : \num{0}.
+\end{table}
+}

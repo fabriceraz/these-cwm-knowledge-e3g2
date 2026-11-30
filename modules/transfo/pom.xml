@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>mg.univfianar.these</groupId>
+        <artifactId>cwmk-e1</artifactId>
+        <version>0.1.0-SNAPSHOT</version>
+        <relativePath>../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>cwmk-transfo</artifactId>
+    <name>cwmk-transfo</name>
+    <description>Transformations T_MD->K (R1–R6, O1–O5, N1–N3) et T_K->MD (K1–K6), en Java (écart D-2)</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>mg.univfianar.these</groupId>
+            <artifactId>cwmk-metamodel</artifactId>
+        </dependency>
+        <!-- OWL API et HermiT : degré d'alignement des correspondances « décrit » (section 4.3.2). -->
+        <dependency>
+            <groupId>mg.univfianar.these</groupId>
+            <artifactId>cwmk-owl-io</artifactId>
+        </dependency>
+        <!-- Import du schéma relationnel (H2 -> CWM Relational) pour le cas d'étude et OULAD. -->
+        <dependency>
+            <groupId>mg.univfianar.these</groupId>
+            <artifactId>cwmk-ic-check</artifactId>
+        </dependency>
+    </dependencies>
+</project>

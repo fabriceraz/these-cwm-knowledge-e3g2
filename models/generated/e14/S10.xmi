@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:acquiredExplicit="http://www.univ-fianarantsoa.mg/these/cwmk/AcquiredExplicit" xmlns:dL="http://www.univ-fianarantsoa.mg/these/cwmk/DL" xmlns:ontology="http://www.univ-fianarantsoa.mg/these/cwmk/Ontology">
+  <ontology:Ontology name="S10" uri="http://www.univ-fianarantsoa.mg/these/e14/synth/S10">
+    <element xsi:type="ontology:DataTypeProperty" name="u" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#u"/>
+    <element xsi:type="ontology:Individual" name="i" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#i"/>
+    <element xsi:type="ontology:Datatype" name="integer" uri="http://www.w3.org/2001/XMLSchema#integer"/>
+    <element xsi:type="dL:DataPropertyAssertion" name="ax1-DataPropertyAssertion" subject="/0/@element.1" property="/0/@element.0">
+      <value name="lit2" lexicalForm="7" datatype="/0/@element.2"/>
+    </element>
+  </ontology:Ontology>
+  <acquiredExplicit:ExplicitKnowledge name="explicite-S10" content="/0/@element.3" source="OWL : http://www.univ-fianarantsoa.mg/these/e14/synth/S10"/>
+</xmi:XMI>

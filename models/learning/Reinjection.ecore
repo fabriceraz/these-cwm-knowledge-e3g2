@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" name="Reinjection" nsURI="http://www.univ-fianarantsoa.mg/these/cwmk/Reinjection"
+    nsPrefix="reinjection">
+  <eClassifiers xsi:type="ecore:EEnum" name="ActionKind">
+    <eLiterals name="structure" literal="structure"/>
+    <eLiterals name="statistics" value="1" literal="statistics"/>
+    <eLiterals name="rewriting" value="2" literal="rewriting"/>
+    <eLiterals name="scheduling" value="3" literal="scheduling"/>
+    <eLiterals name="physicalDesign" value="4" literal="physicalDesign"/>
+    <eLiterals name="nomenclature" value="5" literal="nomenclature"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="ActionMode">
+    <eLiterals name="applied" literal="applied"/>
+    <eLiterals name="proposed" value="1" literal="proposed"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="DecisionReason">
+    <eLiterals name="accepted" literal="accepted"/>
+    <eLiterals name="quarantined" value="1" literal="quarantined"/>
+    <eLiterals name="domainConflict" value="2" literal="domainConflict"/>
+    <eLiterals name="dataConflict" value="3" literal="dataConflict"/>
+    <eLiterals name="acquiredConflict" value="4" literal="acquiredConflict"/>
+    <eLiterals name="lowQuality" value="5" literal="lowQuality"/>
+    <eLiterals name="expired" value="6" literal="expired"/>
+    <eLiterals name="demoted" value="7" literal="demoted"/>
+    <eLiterals name="invalidated" value="8" literal="invalidated"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ReinjectionDecision" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="cycle" lowerBound="1" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="status" lowerBound="1"
+        eType="ecore:EEnum ../knowledge/knowledge.ecore#/3/KnowledgeStatus"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="reason" lowerBound="1"
+        eType="#//DecisionReason"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="entryLevel" lowerBound="1"
+        eType="ecore:EEnum Learning.ecore#//ReinjectionLevel"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="quality" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="stability" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="knowledge" ordered="false"
+        lowerBound="1" eType="ecore:EClass ../knowledge/knowledge.ecore#/3/AcquiredKnowledge"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="justification" ordered="false"
+        upperBound="-1" eType="ecore:EClass ../knowledge/knowledge.ecore#/2/Axiom"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ReinjectionAction" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="kind" lowerBound="1" eType="#//ActionKind"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="level" lowerBound="1" eType="ecore:EEnum Learning.ecore#//ReinjectionLevel"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="mode" lowerBound="1" eType="#//ActionMode"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="target" ordered="false"
+        lowerBound="1" upperBound="-1" eType="ecore:EClass ../cwm/cwm.ecore#//Core/ModelElement"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="support" ordered="false"
+        lowerBound="1" upperBound="-1" eType="ecore:EClass ../knowledge/knowledge.ecore#/3/AcquiredKnowledge"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="changeRequest" ordered="false"
+        eType="ecore:EClass ../cwm/cwm.ecore#//WarehouseOperation/ChangeRequest"/>
+  </eClassifiers>
+</ecore:EPackage>

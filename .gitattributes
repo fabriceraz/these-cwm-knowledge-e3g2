@@ -1,0 +1,4 @@
+# Fichiers repris octet pour octet, fins de ligne d'origine comprises (CwmSourceIntegrityTest
+# vérifie l'empreinte de models/cwm/cwm.ecore). Les scripts shell sont en LF.
+* -text
+*.sh text eol=lf

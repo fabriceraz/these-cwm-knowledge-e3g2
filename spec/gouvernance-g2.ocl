@@ -1,0 +1,10 @@
+-- Invariant ajouté par la génération 2 (spec/corrections-g2.md). Évalué à E4 génération 2, sur des décisions réelles.
+
+context Reinjection::ReinjectionDecision inv rouvertureMotivee:
+  self.reason = DecisionReason::reopened implies
+    (let previous : DecisionReason = Reinjection::ReinjectionDecision.allInstances()
+       ->select(d | d.knowledge = self.knowledge and d.cycle < self.cycle)
+       ->sortedBy(d | d.cycle)->last().reason
+     in previous = DecisionReason::expired or previous = DecisionReason::lowQuality
+        or (previous = DecisionReason::domainConflict
+            and Reinjection::OntologyRevision.allInstances()->exists(r | r.cycle <= self.cycle)))

@@ -1,0 +1,23 @@
+{\small
+\begin{table}[!htbp]
+\centering
+\caption{Critères d'E3G2 et verdict}\label{tab-e3g2-criteres}
+\begin{tabularx}{\linewidth}{@{}L{2cm}YL{3.4cm}L{2.3cm}@{}}
+\toprule
+Critère & Mesure & Seuil & Statut \\
+\midrule
+K3-sûreté & \num{0} exécution non sûre sur \num{155} & aucune exécution non sûre & satisfait \\
+K3-exercice & au moins \num{1} objet arrêté par exécution de M4 (\texttt{s2-1-1}) ; \num{10} durcissements sur \num{10} exécutions de S2 et S4 & un objet arrêté par exécution de M4 ; un durcissement sous S2 et S4 & satisfait \\
+K3-budget & \num{1.18} à \num{1.32} fois $T\cdot B$ ; \num{0} exécution sur \num{15} sous la limite & au plus \num{1.10} fois $T\cdot B$ & non satisfait \\
+K3-gain & M1 : \num{+29.48}, $p$ corrigée \num{6.10e-5} ; M3 : \num{-11.94}, $p$ corrigée \num{1.000} ; plancher A/A \num{4.67} & Wilcoxon unilatéral, Holm, $\alpha=\num{0.05}$, effet au-dessus du plancher & une seule comparaison satisfaite \\
+\midrule
+K3-stab & M1 : \num{-0.020} ; M3 : \num{+0.010} & non-infériorité, borne \num{-0.05} & satisfait \\
+K3-S0 & borne basse \num{+28.29} & borne basse $\geq\num{-0.02}$ & satisfait \\
+K3-V & sans V moins M4 : Q4v \num{+3.33}, Q3 \num{+0.001} & descriptif & descriptif \\
+\midrule
+\multicolumn{3}{@{}l}{Verdict au regard des critères gelés} & H3 partiellement confirmée \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\footnotesize Critères gelés avant la campagne. Les quatre premiers sont obligatoires ; K3-gain est le critère principal. Une seule comparaison satisfaite : K3-gain n'est ni satisfait ni en échec.
+\end{table}
+}

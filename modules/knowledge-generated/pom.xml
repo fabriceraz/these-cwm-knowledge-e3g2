@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>mg.univfianar.these</groupId>
+        <artifactId>cwmk-e1</artifactId>
+        <version>0.1.0-SNAPSHOT</version>
+        <relativePath>../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>cwmk-knowledge-generated</artifactId>
+    <name>cwmk-knowledge-generated</name>
+    <description>Code Java de la couche Knowledge généré par EMF (E1.8, écart D-41) à partir de
+        models/knowledge/knowledge.genmodel, qui référence le genmodel du CWM sans le regénérer.
+        Sources produites par E18CodeGeneration : ne pas modifier à la main.</description>
+
+    <properties>
+        <!-- Niveau du code généré (genmodel : complianceLevel 11), aligné sur cwm-generated (D-40). -->
+        <maven.compiler.release>11</maven.compiler.release>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>mg.univfianar.these</groupId>
+            <artifactId>cwmk-cwm-generated</artifactId>
+        </dependency>
+    </dependencies>
+</project>

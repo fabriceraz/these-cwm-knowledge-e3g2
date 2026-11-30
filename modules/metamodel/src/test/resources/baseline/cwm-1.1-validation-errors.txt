@@ -1,0 +1,46 @@
+# Erreurs de validation Ecore connues du CWM 1.1 d'origine (43)
+# Toutes concernent les classes *_container ajoutées par MOF2Ecore (racines XMI),
+# dont les références de confinement entrent en conflit avec un conteneur obligatoire [1..1].
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Core::Core_container.MultiplicityRange ; CWM::Core::MultiplicityRange.multiplicity ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::CwmXml::XML_container.Text ; CWM::CwmXml::Text.ownerContent ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::DataTypes::DataTypes_container.EnumerationLiteral ; CWM::DataTypes::EnumerationLiteral.enumeration ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::InformationVisualization::InformationVisualization_container.RenderedObject ; CWM::InformationVisualization::RenderedObject.renderedObjectSet ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::InformationVisualization::InformationVisualization_container.Rendering ; CWM::InformationVisualization::Rendering.renderedObjectSet ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::InformationVisualization::InformationVisualization_container.XSLRendering ; CWM::InformationVisualization::Rendering.renderedObjectSet ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::KeysIndexes::KeysIndexes_container.IndexedFeature ; CWM::KeysIndexes::IndexedFeature.index ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Multidimensional::Multidimensional_container.Dimension ; CWM::Multidimensional::Dimension.schema ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Multidimensional::Multidimensional_container.DimensionedObject ; CWM::Multidimensional::DimensionedObject.schema ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Multidimensional::Multidimensional_container.MemberSet ; CWM::Multidimensional::MemberSet.dimension ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Olap::Olap_container.CodedLevel ; CWM::Olap::MemberSelection.dimension ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Olap::Olap_container.ContentMap ; CWM::Olap::ContentMap.cubeDeployment ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Olap::Olap_container.Cube ; CWM::Olap::Cube.schema ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Olap::Olap_container.CubeDeployment ; CWM::Olap::CubeDeployment.cubeRegion ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Olap::Olap_container.CubeDimensionAssociation ; CWM::Olap::CubeDimensionAssociation.cube ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Olap::Olap_container.CubeRegion ; CWM::Olap::CubeRegion.cube ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Olap::Olap_container.DeploymentGroup ; CWM::Olap::DeploymentGroup.schema ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Olap::Olap_container.Dimension ; CWM::Olap::Dimension.schema ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Olap::Olap_container.Hierarchy ; CWM::Olap::Hierarchy.dimension ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Olap::Olap_container.HierarchyLevelAssociation ; CWM::Olap::HierarchyLevelAssociation.levelBasedHierarchy ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Olap::Olap_container.HierarchyMemberSelectionGroup ; CWM::Olap::MemberSelectionGroup.cubeRegion ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Olap::Olap_container.Level ; CWM::Olap::MemberSelection.dimension ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Olap::Olap_container.LevelBasedHierarchy ; CWM::Olap::Hierarchy.dimension ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Olap::Olap_container.MemberSelection ; CWM::Olap::MemberSelection.dimension ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Olap::Olap_container.MemberSelectionGroup ; CWM::Olap::MemberSelectionGroup.cubeRegion ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Olap::Olap_container.StructureMap ; CWM::Olap::StructureMap.dimensionDeployment ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Olap::Olap_container.ValueBasedHierarchy ; CWM::Olap::Hierarchy.dimension ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::Relational::Relational_container.SQLIndexColumn ; CWM::KeysIndexes::IndexedFeature.index ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::SoftwareDeployment::SoftwareDeployment_container.DataManager ; CWM::SoftwareDeployment::DeployedComponent.machine ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::SoftwareDeployment::SoftwareDeployment_container.DataProvider ; CWM::SoftwareDeployment::DeployedComponent.machine ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::SoftwareDeployment::SoftwareDeployment_container.DeployedComponent ; CWM::SoftwareDeployment::DeployedComponent.machine ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::SoftwareDeployment::SoftwareDeployment_container.ProviderConnection ; CWM::SoftwareDeployment::ProviderConnection.dataProvider ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::WarehouseProcess::Events::Events_container.CascadeEvent ; CWM::WarehouseProcess::Events::WarehouseEvent.warehouseProcess ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::WarehouseProcess::Events::Events_container.CustomCalendarEvent ; CWM::WarehouseProcess::Events::WarehouseEvent.warehouseProcess ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::WarehouseProcess::Events::Events_container.ExternalEvent ; CWM::WarehouseProcess::Events::WarehouseEvent.warehouseProcess ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::WarehouseProcess::Events::Events_container.InternalEvent ; CWM::WarehouseProcess::Events::WarehouseEvent.warehouseProcess ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::WarehouseProcess::Events::Events_container.IntervalEvent ; CWM::WarehouseProcess::Events::WarehouseEvent.warehouseProcess ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::WarehouseProcess::Events::Events_container.PointInTimeEvent ; CWM::WarehouseProcess::Events::WarehouseEvent.warehouseProcess ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::WarehouseProcess::Events::Events_container.RecurringPointInTimeEvent ; CWM::WarehouseProcess::Events::WarehouseEvent.warehouseProcess ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::WarehouseProcess::Events::Events_container.RetryEvent ; CWM::WarehouseProcess::Events::WarehouseEvent.warehouseProcess ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::WarehouseProcess::Events::Events_container.ScheduleEvent ; CWM::WarehouseProcess::Events::WarehouseEvent.warehouseProcess ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::WarehouseProcess::Events::Events_container.WarehouseEvent ; CWM::WarehouseProcess::Events::WarehouseEvent.warehouseProcess ; ecore::ETypedElement.lowerBound
+ERROR source=org.eclipse.emf.ecore.model#51 | CWM::WarehouseProcess::WarehouseProcess_container.WarehouseStep ; CWM::WarehouseProcess::WarehouseStep.warehouseActivity ; ecore::ETypedElement.lowerBound

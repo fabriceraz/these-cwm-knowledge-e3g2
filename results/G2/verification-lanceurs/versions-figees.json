@@ -1,0 +1,1900 @@
+{
+ "metadata": {
+  "date": "2026-11-24T10:05:19+03:00",
+  "commit": "09c5ec2",
+  "lanceurModifie": true
+ },
+ "etapes": [
+  {
+   "entree": "e1.0",
+   "experience": "E1",
+   "etape": 0,
+   "libelle": "Phase0Inventory",
+   "temoins": [
+    "results/phase0-outillage.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "b5bdc08": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "b5bdc08",
+   "complet": "b5bdc0876681f890a80416fa70ce006d7ca5687d",
+   "etiquettes": []
+  },
+  {
+   "entree": "e1.1",
+   "experience": "E1",
+   "etape": 0,
+   "libelle": "E11Conservativity",
+   "temoins": [
+    "results/E1.1-conservativite.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "b5bdc08": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "b5bdc08",
+   "complet": "b5bdc0876681f890a80416fa70ce006d7ca5687d",
+   "etiquettes": []
+  },
+  {
+   "entree": "e1.2",
+   "experience": "E1",
+   "etape": 0,
+   "libelle": "E12NonRegression",
+   "temoins": [
+    "results/E1.2-non-regression.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "b5bdc08": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "b5bdc08",
+   "complet": "b5bdc0876681f890a80416fa70ce006d7ca5687d",
+   "etiquettes": []
+  },
+  {
+   "entree": "e1.3",
+   "experience": "E1",
+   "etape": 0,
+   "libelle": "E13Invariants",
+   "temoins": [
+    "results/E1.3-invariants.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "b5bdc08": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "b5bdc08",
+   "complet": "b5bdc0876681f890a80416fa70ce006d7ca5687d",
+   "etiquettes": []
+  },
+  {
+   "entree": "e1.4",
+   "experience": "E1",
+   "etape": 0,
+   "libelle": "E14RoundTripOwl",
+   "temoins": [
+    "results/E1.4-allerretour-K.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "b5bdc08": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "b5bdc08",
+   "complet": "b5bdc0876681f890a80416fa70ce006d7ca5687d",
+   "etiquettes": []
+  },
+  {
+   "entree": "e1.5",
+   "experience": "E1",
+   "etape": 0,
+   "libelle": "E15Transformations",
+   "temoins": [
+    "results/E1.5-transformations.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "b5bdc08": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "b5bdc08",
+   "complet": "b5bdc0876681f890a80416fa70ce006d7ca5687d",
+   "etiquettes": []
+  },
+  {
+   "entree": "e1.6",
+   "experience": "E1",
+   "etape": 0,
+   "libelle": "E16Concordance",
+   "temoins": [
+    "results/E1.6-concordance.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "b5bdc08": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "b5bdc08",
+   "complet": "b5bdc0876681f890a80416fa70ce006d7ca5687d",
+   "etiquettes": []
+  },
+  {
+   "entree": "e1.6",
+   "experience": "E1",
+   "etape": 1,
+   "libelle": "E16CostRepetitions",
+   "temoins": [
+    "results/E1.6-couts-synthese.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "b5bdc08": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "b5bdc08",
+   "complet": "b5bdc0876681f890a80416fa70ce006d7ca5687d",
+   "etiquettes": []
+  },
+  {
+   "entree": "e1.6",
+   "experience": "E1",
+   "etape": 2,
+   "libelle": "E16CostRepetitions",
+   "temoins": [
+    "results/E1.6-couts-index-synthese.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "b5bdc08": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "b5bdc08",
+   "complet": "b5bdc0876681f890a80416fa70ce006d7ca5687d",
+   "etiquettes": []
+  },
+  {
+   "entree": "e1.7",
+   "experience": "E1",
+   "etape": 0,
+   "libelle": "E17Illustration",
+   "temoins": [
+    "results/E1.7-illustration.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "b5bdc08": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "b5bdc08",
+   "complet": "b5bdc0876681f890a80416fa70ce006d7ca5687d",
+   "etiquettes": []
+  },
+  {
+   "entree": "e1.8",
+   "experience": "E1",
+   "etape": 0,
+   "libelle": "E18CodeGeneration",
+   "temoins": [
+    "results/E1.8-generation-code.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "b5bdc08": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "b5bdc08",
+   "complet": "b5bdc0876681f890a80416fa70ce006d7ca5687d",
+   "etiquettes": []
+  },
+  {
+   "entree": "e1.8",
+   "experience": "E1",
+   "etape": 1,
+   "libelle": "E18LegacyTools",
+   "temoins": [
+    "results/E1.8-outils-herites.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "b5bdc08": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "b5bdc08",
+   "complet": "b5bdc0876681f890a80416fa70ce006d7ca5687d",
+   "etiquettes": []
+  },
+  {
+   "entree": "e1.9",
+   "experience": "E1",
+   "etape": 0,
+   "libelle": "E19PropertyTests",
+   "temoins": [
+    "results/E1.9-proprietes.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "b5bdc08": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "b5bdc08",
+   "complet": "b5bdc0876681f890a80416fa70ce006d7ca5687d",
+   "etiquettes": []
+  },
+  {
+   "entree": "e1.rapport",
+   "experience": "E1",
+   "etape": 0,
+   "libelle": "results/rapport/generer_tables.py",
+   "temoins": [
+    "results/rapport/generated/chiffres.tex"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "d76337a": 1
+   },
+   "sources": [
+    "versé"
+   ],
+   "arbreModifie": null,
+   "version": "d76337a",
+   "complet": "d76337a2b8b0dfc59c16ed3caf0765c505ee4495",
+   "etiquettes": [
+    "E1-final"
+   ]
+  },
+  {
+   "entree": "e1.rapport",
+   "experience": "E1",
+   "etape": 1,
+   "libelle": "generer_rapport_e1.py",
+   "temoins": [
+    "results/RAPPORT-E1.md"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "d76337a": 1
+   },
+   "sources": [
+    "versé"
+   ],
+   "arbreModifie": null,
+   "version": "d76337a",
+   "complet": "d76337a2b8b0dfc59c16ed3caf0765c505ee4495",
+   "etiquettes": [
+    "E1-final"
+   ]
+  },
+  {
+   "entree": "e1.rapport",
+   "experience": "E1",
+   "etape": 2,
+   "libelle": "results/G2/rapport-E1/generer_complements_e1.py",
+   "temoins": [
+    "results/G2/rapport-E1/generated/MANIFESTE.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "1193acf": 1
+   },
+   "sources": [
+    "versé"
+   ],
+   "arbreModifie": null,
+   "version": "1193acf",
+   "complet": "1193acf12f5a52eef73a5064739ad31d29303b5f",
+   "etiquettes": []
+  },
+  {
+   "entree": "e4.1",
+   "experience": "E4",
+   "etape": 0,
+   "libelle": "E41Validation",
+   "temoins": [
+    "results/E4/E4.1-validation.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "ed67ec6": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "ed67ec6",
+   "complet": "ed67ec644f8fc3a24ab8a46a68c77f6dc80a3b18",
+   "etiquettes": []
+  },
+  {
+   "entree": "e4.1",
+   "experience": "E4",
+   "etape": 1,
+   "libelle": "note",
+   "raison": "note"
+  },
+  {
+   "entree": "e4.1",
+   "experience": "E4",
+   "etape": 2,
+   "libelle": "note",
+   "raison": "note"
+  },
+  {
+   "entree": "e4.2",
+   "experience": "E4",
+   "etape": 0,
+   "libelle": "note",
+   "raison": "note"
+  },
+  {
+   "entree": "e4.2",
+   "experience": "E4",
+   "etape": 1,
+   "libelle": "scripts/e4_complements.py",
+   "temoins": [
+    "results/E4/E4.2/complements.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "993bc7b": 1
+   },
+   "sources": [
+    "versé"
+   ],
+   "arbreModifie": null,
+   "version": "993bc7b",
+   "complet": "993bc7b463d9e0c945a67038cd97aa1359a58e65",
+   "etiquettes": []
+  },
+  {
+   "entree": "e4.2",
+   "experience": "E4",
+   "etape": 2,
+   "libelle": "scripts/e4_e42.py",
+   "temoins": [
+    "results/E4/E4.2-rejeu.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "ed67ec6": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "ed67ec6",
+   "complet": "ed67ec644f8fc3a24ab8a46a68c77f6dc80a3b18",
+   "etiquettes": []
+  },
+  {
+   "entree": "e4.3",
+   "experience": "E4",
+   "etape": 0,
+   "libelle": "note",
+   "raison": "note"
+  },
+  {
+   "entree": "e4.3",
+   "experience": "E4",
+   "etape": 1,
+   "libelle": "scripts/e4_tirage.py",
+   "temoins": [
+    "results/E4/E4.3-tirage.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "5450483": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "5450483",
+   "complet": "54504833e0c031e78b32697acd83157834e08598",
+   "etiquettes": []
+  },
+  {
+   "entree": "e4.3",
+   "experience": "E4",
+   "etape": 2,
+   "libelle": "scripts/e4_e43.py",
+   "temoins": [
+    "results/E4/E4.3-audit.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "4f15849": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "4f15849",
+   "complet": "4f158495efbcbf17db761089121f6ecbaa7eab06",
+   "etiquettes": []
+  },
+  {
+   "entree": "e4.4",
+   "experience": "E4",
+   "etape": 0,
+   "libelle": "note",
+   "raison": "note"
+  },
+  {
+   "entree": "e4.4",
+   "experience": "E4",
+   "etape": 1,
+   "libelle": "scripts/e4_e44.py",
+   "temoins": [
+    "results/E4/E4.4-plan.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "9ae50d7": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "9ae50d7",
+   "complet": "9ae50d713759424a6bc6019f4b61ceb7fa1dbba1",
+   "etiquettes": []
+  },
+  {
+   "entree": "e4.4",
+   "experience": "E4",
+   "etape": 2,
+   "libelle": "scripts/e4_e44.py",
+   "temoins": [
+    "results/E4/E4.4-mutations.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "ed67ec6": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "ed67ec6",
+   "complet": "ed67ec644f8fc3a24ab8a46a68c77f6dc80a3b18",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e2g2v2",
+   "experience": "E2G2v2",
+   "etape": 0,
+   "libelle": "scripts/g2_campagne.py",
+   "temoins": [
+    "results/G2/E2G2v2/"
+   ],
+   "fichiers": 45,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "fdd9a2b": 45
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "fdd9a2b",
+   "complet": "fdd9a2bbdb5fbed0275871f3813cbd4eb71a1437",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e2g2v2",
+   "experience": "E2G2v2",
+   "etape": 1,
+   "libelle": "G2Q6uSets",
+   "temoins": [
+    "results/G2/E2G2v2-Q6u-ensembles.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "fdd9a2b": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "fdd9a2b",
+   "complet": "fdd9a2bbdb5fbed0275871f3813cbd4eb71a1437",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e2g2v2",
+   "experience": "E2G2v2",
+   "etape": 2,
+   "libelle": "scripts/g2_k2qualite.py",
+   "temoins": [
+    "results/G2/E2G2v2-K2qualite.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "fdd9a2b": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "fdd9a2b",
+   "complet": "fdd9a2bbdb5fbed0275871f3813cbd4eb71a1437",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e2g2v2",
+   "experience": "E2G2v2",
+   "etape": 3,
+   "libelle": "note",
+   "raison": "note"
+  },
+  {
+   "entree": "g2-e2g2v2",
+   "experience": "E2G2v2",
+   "etape": 4,
+   "libelle": "scripts/g2_verdict_e2g2v2.py",
+   "temoins": [
+    "results/G2/E2G2v2-verdict.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "fdd9a2b": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "fdd9a2b",
+   "complet": "fdd9a2bbdb5fbed0275871f3813cbd4eb71a1437",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e2g2v2",
+   "experience": "E2G2v2",
+   "etape": 5,
+   "libelle": "results/G2/rapport-E2G2v2/generer_rapport_e2g2v2.py",
+   "temoins": [
+    "results/G2/rapport-E2G2v2/generated/MANIFESTE.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "efde2f8": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "efde2f8",
+   "complet": "efde2f8f849f5a6a034c49f817cfb7aaa8e36e64",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e2g2v2-s0",
+   "experience": "E2G2v2",
+   "etape": 0,
+   "libelle": "scripts/g2_campagne.py",
+   "temoins": [
+    "results/G2/E2G2v2-S0/"
+   ],
+   "fichiers": 46,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "72c9f69": 46
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "72c9f69",
+   "complet": "72c9f698f2526fc551828b72e93a4a30ad37a099",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e2g2v2-s0",
+   "experience": "E2G2v2",
+   "etape": 1,
+   "libelle": "G2Q6uSets",
+   "temoins": [
+    "results/G2/E2G2v2-S0-Q6u-ensembles.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "72c9f69": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "72c9f69",
+   "complet": "72c9f698f2526fc551828b72e93a4a30ad37a099",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e2g2v2-s0",
+   "experience": "E2G2v2",
+   "etape": 2,
+   "libelle": "scripts/g2_k2qualite.py",
+   "temoins": [
+    "results/G2/E2G2v2-S0-K2qualite.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "72c9f69": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "72c9f69",
+   "complet": "72c9f698f2526fc551828b72e93a4a30ad37a099",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e2g2v2-s0",
+   "experience": "E2G2v2",
+   "etape": 3,
+   "libelle": "scripts/g2_verdict_e2g2v2.py",
+   "temoins": [
+    "results/G2/E2G2v2-S0-verdict.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "72c9f69": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "72c9f69",
+   "complet": "72c9f698f2526fc551828b72e93a4a30ad37a099",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e2g2v2-s0",
+   "experience": "E2G2v2",
+   "etape": 4,
+   "libelle": "results/G2/rapport-E2G2v2/generer_rapport_e2g2v2.py",
+   "temoins": [
+    "results/G2/rapport-E2G2v2-S0/generated/MANIFESTE.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "efde2f8": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "efde2f8",
+   "complet": "efde2f8f849f5a6a034c49f817cfb7aaa8e36e64",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e2g2v2-blanc",
+   "experience": "E2G2v2",
+   "etape": 0,
+   "libelle": "scripts/g2_campagne.py",
+   "temoins": [
+    "results/G2/E2G2v2-blanc/"
+   ],
+   "fichiers": 18,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "6201fc5": 18
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "6201fc5",
+   "complet": "6201fc5f4200001c1a57df9a733fb3a745091dfe",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e2g2v2-blanc",
+   "experience": "E2G2v2",
+   "etape": 1,
+   "libelle": "scripts/g2_blanc.py",
+   "temoins": [
+    "results/G2/E2G2v2-blanc-rapport.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "926cd49": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "926cd49",
+   "complet": "926cd49d184764dc062368c259f4861994d24677",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e2g2v2-run",
+   "experience": "E2G2v2",
+   "etape": 0,
+   "libelle": "E3Run E2G2v2-H2B-blanc/C2 S2-g10",
+   "temoins": [
+    "results/G2/E2G2v2-H2B-blanc/C2/S2-M0-g10.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "66cc550": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "66cc550",
+   "complet": "66cc5509fcf49800021cbe3ba423ece78a225faf",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e2g2v2-i",
+   "experience": "E2G2v2",
+   "etape": 0,
+   "libelle": "note",
+   "raison": "note"
+  },
+  {
+   "entree": "g2-e2g2v2-i",
+   "experience": "E2G2v2",
+   "etape": 1,
+   "libelle": "scripts/g2_inference.py",
+   "temoins": [
+    "results/G2/E2G2v2-inference-analyse.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "4346887": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "4346887",
+   "complet": "4346887f57984e3626575cb7108d8c38b03c0502",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e2g2v2-i",
+   "experience": "E2G2v2",
+   "etape": 2,
+   "libelle": "scripts/g2_bayes.py",
+   "temoins": [
+    "results/G2/E2G2v2-bayes-validation.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "36ff0d6": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "36ff0d6",
+   "complet": "36ff0d6d3de542913d42046a8d1555ca1ed1715d",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e2g2v2-i",
+   "experience": "E2G2v2",
+   "etape": 3,
+   "libelle": "scripts/g2_bayes.py",
+   "temoins": [
+    "results/G2/E2G2v2-bayes.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "4346887": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "4346887",
+   "complet": "4346887f57984e3626575cb7108d8c38b03c0502",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e2g2v2-i",
+   "experience": "E2G2v2",
+   "etape": 4,
+   "libelle": "results/G2/rapport-E2G2v2-I/generer_rapport_e2g2v2i.py",
+   "temoins": [
+    "results/G2/rapport-E2G2v2-I/generated/MANIFESTE.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "2349724": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "2349724",
+   "complet": "2349724684b1117cf4d19ee7952865267a35e232",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-h2a",
+   "experience": "E2G2v2",
+   "etape": 0,
+   "libelle": "G2H2aRules",
+   "temoins": [
+    "results/G2/E2G2v2-H2A-regles-C2.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "2370efd": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "2370efd",
+   "complet": "2370efd22443c557ebfb9751b2263c0ddc1ec0d8",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-h2a",
+   "experience": "E2G2v2",
+   "etape": 1,
+   "libelle": "G2H2aRules",
+   "temoins": [
+    "results/G2/E2G2v2-S0-H2A-regles-C2.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "e1c4674": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "e1c4674",
+   "complet": "e1c467449a187c0439d1a56408e83b8a13afaef3",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-h2a",
+   "experience": "E2G2v2",
+   "etape": 2,
+   "libelle": "results/G2/rapport-H2A/generer_h2a.py",
+   "temoins": [
+    "results/G2/rapport-H2A/generated/MANIFESTE.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "795c0af": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "795c0af",
+   "complet": "795c0afa54e0917083e52be4b2495565d067803b",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-h2b",
+   "experience": "E2G2v2",
+   "etape": 0,
+   "libelle": "scripts/g2_campagne.py",
+   "temoins": [
+    "results/G2/E2G2v2-H2B/"
+   ],
+   "fichiers": 26,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "25f3927": 26
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "25f3927",
+   "complet": "25f3927cbaade21ecc6b919c15737e1144ceeb43",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-h2b",
+   "experience": "E2G2v2",
+   "etape": 1,
+   "libelle": "scripts/g2_campagne.py",
+   "temoins": [
+    "results/G2/E2G2v2-S0-H2B/"
+   ],
+   "fichiers": 26,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "25f3927": 26
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "25f3927",
+   "complet": "25f3927cbaade21ecc6b919c15737e1144ceeb43",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-h2b",
+   "experience": "E2G2v2",
+   "etape": 2,
+   "libelle": "G2Q6uSets",
+   "temoins": [
+    "results/G2/E2G2v2-H2B-Q6u-ensembles-sansVar-AA2-AA3-AA4-AA5.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "25f3927": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "25f3927",
+   "complet": "25f3927cbaade21ecc6b919c15737e1144ceeb43",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-h2b",
+   "experience": "E2G2v2",
+   "etape": 3,
+   "libelle": "G2Q6uSets",
+   "temoins": [
+    "results/G2/E2G2v2-S0-H2B-Q6u-ensembles-sansVar-AA2-AA3-AA4-AA5.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "25f3927": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "25f3927",
+   "complet": "25f3927cbaade21ecc6b919c15737e1144ceeb43",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-h2b",
+   "experience": "E2G2v2",
+   "etape": 4,
+   "libelle": "scripts/g2_h2b_fonds.py",
+   "temoins": [
+    "results/G2/E2G2v2-H2B-fonds.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "25f3927": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "25f3927",
+   "complet": "25f3927cbaade21ecc6b919c15737e1144ceeb43",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-h2b",
+   "experience": "E2G2v2",
+   "etape": 5,
+   "libelle": "scripts/g2_h2b_fonds.py",
+   "temoins": [
+    "results/G2/E2G2v2-S0-H2B-fonds.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "25f3927": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "25f3927",
+   "complet": "25f3927cbaade21ecc6b919c15737e1144ceeb43",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-h2b",
+   "experience": "E2G2v2",
+   "etape": 6,
+   "libelle": "note",
+   "raison": "note"
+  },
+  {
+   "entree": "g2-h2b",
+   "experience": "E2G2v2",
+   "etape": 7,
+   "libelle": "results/G2/rapport-H2B/generer_h2b.py",
+   "temoins": [
+    "results/G2/rapport-H2B/generated/MANIFESTE.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "efde2f8": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "efde2f8",
+   "complet": "efde2f8f849f5a6a034c49f817cfb7aaa8e36e64",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-q6u-c1",
+   "experience": "E2G2v2",
+   "etape": 0,
+   "libelle": "G2Q6uSets",
+   "temoins": [
+    "results/G2/E2G2v2-Q6u-ensembles-C1.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "fc4546f": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "fc4546f",
+   "complet": "fc4546fac8a87a7717fcda50b6bdb860fc1d7259",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-q6u-c1",
+   "experience": "E2G2v2",
+   "etape": 1,
+   "libelle": "G2Q6uSets",
+   "temoins": [
+    "results/G2/E2G2v2-S0-Q6u-ensembles-C1.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "fc4546f": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "fc4546f",
+   "complet": "fc4546fac8a87a7717fcda50b6bdb860fc1d7259",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-q6u-c1",
+   "experience": "E2G2v2",
+   "etape": 2,
+   "libelle": "results/G2/rapport-Q6u-C1/generer_q6u_c1.py",
+   "temoins": [
+    "results/G2/rapport-Q6u-C1/generated/MANIFESTE.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "efde2f8": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "efde2f8",
+   "complet": "efde2f8f849f5a6a034c49f817cfb7aaa8e36e64",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e3g2",
+   "experience": "E3G2",
+   "etape": 0,
+   "libelle": "note",
+   "raison": "note"
+  },
+  {
+   "entree": "g2-e3g2",
+   "experience": "E3G2",
+   "etape": 1,
+   "libelle": "scripts/g2_campagne.py",
+   "temoins": [
+    "results/G2/E3G2/"
+   ],
+   "fichiers": 156,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "1c175f9": 156
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "1c175f9",
+   "complet": "1c175f997d29362f26c4811be58b4725d2c9ac90",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e3g2",
+   "experience": "E3G2",
+   "etape": 2,
+   "libelle": "scripts/g2_q4v.py",
+   "temoins": [
+    "results/G2/E3G2-Q4v.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "1c175f9": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": true,
+   "version": "1c175f9",
+   "complet": "1c175f997d29362f26c4811be58b4725d2c9ac90",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e3g2",
+   "experience": "E3G2",
+   "etape": 3,
+   "libelle": "scripts/g2_verdict_e3g2.py",
+   "temoins": [
+    "results/G2/E3G2-verdict.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "1c175f9": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "1c175f9",
+   "complet": "1c175f997d29362f26c4811be58b4725d2c9ac90",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e3g2",
+   "experience": "E3G2",
+   "etape": 4,
+   "libelle": "results/G2/rapport-E3G2/generer_rapport_e3g2.py",
+   "temoins": [
+    "results/G2/rapport-E3G2/generated/MANIFESTE.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "efde2f8": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "efde2f8",
+   "complet": "efde2f8f849f5a6a034c49f817cfb7aaa8e36e64",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e3g2-blanc",
+   "experience": "E3G2",
+   "etape": 0,
+   "libelle": "scripts/g2_campagne.py",
+   "temoins": [
+    "results/G2/E3G2-blanc/"
+   ],
+   "fichiers": 8,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "ff49188": 8
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "ff49188",
+   "complet": "ff49188b7cfddfed5c6e010157c99e5e654bad22",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e3g2-blanc",
+   "experience": "E3G2",
+   "etape": 1,
+   "libelle": "scripts/g2_blanc_e3g2.py",
+   "temoins": [
+    "results/G2/E3G2-blanc-rapport.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "ff49188": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "ff49188",
+   "complet": "ff49188b7cfddfed5c6e010157c99e5e654bad22",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e3g2-run",
+   "experience": "E3G2",
+   "etape": 0,
+   "libelle": "E3Run E3G2-blanc/M4 S0-g0",
+   "temoins": [
+    "results/G2/E3G2-blanc/M4/S0-M4-g0.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "ff49188": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "ff49188",
+   "complet": "ff49188b7cfddfed5c6e010157c99e5e654bad22",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.e41",
+   "experience": "E4G2",
+   "etape": 0,
+   "libelle": "G2E41Validation",
+   "temoins": [
+    "results/G2/E4G2-E41-validation.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "13aab65": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "13aab65",
+   "complet": "13aab65bff058a5723a44ae69f55695f23142444",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.e41",
+   "experience": "E4G2",
+   "etape": 1,
+   "libelle": "scripts/g2_tolerance_e4g2.py",
+   "temoins": [
+    "results/G2/E4G2-E41-tolerance.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "13aab65": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "13aab65",
+   "complet": "13aab65bff058a5723a44ae69f55695f23142444",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.e41",
+   "experience": "E4G2",
+   "etape": 2,
+   "libelle": "scripts/test_g2_e4_classement.py",
+   "raison": "épreuve, sans sortie propre"
+  },
+  {
+   "entree": "g2-e4g2.audit",
+   "experience": "E4G2",
+   "etape": 0,
+   "libelle": "scripts/g2_strates_e4g2.py",
+   "temoins": [
+    "results/G2/E4G2-strates-corpus.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "13aab65": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "13aab65",
+   "complet": "13aab65bff058a5723a44ae69f55695f23142444",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.audit",
+   "experience": "E4G2",
+   "etape": 1,
+   "libelle": "scripts/g2_strates_e4g2_resume.py",
+   "temoins": [
+    "results/G2/E4G2-strates-corpus-resume.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "eca0313": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "eca0313",
+   "complet": "eca0313a36a45728aa0bca444e700ed44e768c32",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.audit",
+   "experience": "E4G2",
+   "etape": 2,
+   "libelle": "scripts/g2_e4_audit.py",
+   "temoins": [
+    "results/G2/E4G2-audit-liste.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "26ae146": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "26ae146",
+   "complet": "26ae146c6377dd94a27401a1d56ae580f0a3d10f",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.audit",
+   "experience": "E4G2",
+   "etape": 3,
+   "libelle": "scripts/g2_e4_audit.py",
+   "temoins": [
+    "results/G2/E4G2-audit.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "26ae146": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "26ae146",
+   "complet": "26ae146c6377dd94a27401a1d56ae580f0a3d10f",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.audit",
+   "experience": "E4G2",
+   "etape": 4,
+   "libelle": "scripts/g2_e4_audit.py",
+   "temoins": [
+    "results/G2/E4G2-audit-S0.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "26ae146": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "26ae146",
+   "complet": "26ae146c6377dd94a27401a1d56ae580f0a3d10f",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.audit",
+   "experience": "E4G2",
+   "etape": 5,
+   "libelle": "scripts/g2_e4_audit.py",
+   "temoins": [
+    "results/G2/E4G2-audit-passage2.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "84ccc20": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "84ccc20",
+   "complet": "84ccc20371b87be41ec17859c387cb7e042f848a",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.audit",
+   "experience": "E4G2",
+   "etape": 6,
+   "libelle": "scripts/g2_e4_classement_v2.py",
+   "temoins": [
+    "results/G2/E4G2-classement-v2.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "0b59f9a": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "0b59f9a",
+   "complet": "0b59f9a257092479bb62e381667e65b12ea501ad",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.mutations",
+   "experience": "E4G2",
+   "etape": 0,
+   "libelle": "scripts/g2_tirage_mutations_e4g2.py",
+   "temoins": [
+    "results/G2/E4G2-tirage-mutations.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "bf46a0c": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "bf46a0c",
+   "complet": "bf46a0c7e6d996e2ac6fc900c76d9925b812c44f",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.mutations",
+   "experience": "E4G2",
+   "etape": 1,
+   "libelle": "scripts/g2_e44_mutations.py",
+   "temoins": [
+    "results/G2/E4G2-mutations-partie1.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "88199cc": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "88199cc",
+   "complet": "88199ccc51da80fbd37dbf031b9b298d1ceb7df8",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.mutations",
+   "experience": "E4G2",
+   "etape": 2,
+   "libelle": "scripts/g2_e44_mutations.py",
+   "temoins": [
+    "results/G2/E4G2-mutations-partie2.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "edd6ffb": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "edd6ffb",
+   "complet": "edd6ffb6ac0b7806f8cdd4828571877dc692c9af",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.mutations",
+   "experience": "E4G2",
+   "etape": 3,
+   "libelle": "scripts/g2_e44_mutations.py",
+   "temoins": [
+    "results/G2/E4G2-mutations.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "edd6ffb": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "edd6ffb",
+   "complet": "edd6ffb6ac0b7806f8cdd4828571877dc692c9af",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.mutations",
+   "experience": "E4G2",
+   "etape": 4,
+   "libelle": "scripts/g2_e44_ecarts.py",
+   "temoins": [
+    "results/G2/E4G2-mutations-apres-ecarts.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "edd6ffb": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "edd6ffb",
+   "complet": "edd6ffb6ac0b7806f8cdd4828571877dc692c9af",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.mutations",
+   "experience": "E4G2",
+   "etape": 5,
+   "libelle": "scripts/g2_e44_mutations.py",
+   "temoins": [
+    "results/G2/E4G2-mutations-passage2.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "84ccc20": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "84ccc20",
+   "complet": "84ccc20371b87be41ec17859c387cb7e042f848a",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.e46",
+   "experience": "E4G2",
+   "etape": 0,
+   "libelle": "scripts/g2_e46_exercice.py",
+   "temoins": [
+    "results/G2/E4G2-E46.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "f8e9df6": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "f8e9df6",
+   "complet": "f8e9df6c0a1911112d9dd9be3de4fbe79174e079",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.s8",
+   "experience": "E4G2",
+   "etape": 0,
+   "libelle": "scripts/g2_s8.py",
+   "temoins": [
+    "results/G2/E4G2-S8/"
+   ],
+   "fichiers": 2,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "dc920ac": 2
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "dc920ac",
+   "complet": "dc920ac7ca9e97de7eb6480752788f59f9c74c8c",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.s8",
+   "experience": "E4G2",
+   "etape": 1,
+   "libelle": "scripts/g2_s8.py",
+   "temoins": [
+    "results/G2/E4G2-S8.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "c7ec316": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": false,
+   "version": "c7ec316",
+   "complet": "c7ec316110a8507bc31f1c5ffe19bf9bb36e24fe",
+   "etiquettes": []
+  },
+  {
+   "entree": "g2-e4g2.rapport",
+   "experience": "E4G2",
+   "etape": 0,
+   "libelle": "results/G2/rapport-E4G2/generer_rapport_e4g2.py",
+   "temoins": [
+    "results/G2/rapport-E4G2/generated/MANIFESTE.json"
+   ],
+   "fichiers": 1,
+   "ignores": 0,
+   "absents": [],
+   "introuvables": [],
+   "versions": {
+    "efde2f8": 1
+   },
+   "sources": [
+    "inscrit"
+   ],
+   "arbreModifie": null,
+   "version": "efde2f8",
+   "complet": "efde2f8f849f5a6a034c49f817cfb7aaa8e36e64",
+   "etiquettes": []
+  }
+ ]
+}

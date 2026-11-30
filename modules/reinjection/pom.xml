@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>mg.univfianar.these</groupId>
+        <artifactId>cwmk-e1</artifactId>
+        <version>0.1.0-SNAPSHOT</version>
+        <relativePath>../../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>cwmk-reinjection</artifactId>
+    <name>cwmk-reinjection</name>
+    <description>Réinjection contrôlée (chapitre 5, sections 5.2 et 5.3) : ontologie active, tests V1e/V1/V2/V3,
+        politique P_θ, opérations Confirmer/Retirer/Remplacer, algorithme 1, actions et distributeur</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>mg.univfianar.these</groupId>
+            <artifactId>cwmk-learning</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>mg.univfianar.these</groupId>
+            <artifactId>cwmk-transfo</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>mg.univfianar.these</groupId>
+            <artifactId>cwmk-owl-io</artifactId>
+        </dependency>
+    </dependencies>
+</project>

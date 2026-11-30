@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:acquiredExplicit="http://www.univ-fianarantsoa.mg/these/cwmk/AcquiredExplicit" xmlns:ontology="http://www.univ-fianarantsoa.mg/these/cwmk/Ontology">
+  <ontology:Ontology name="S60" uri="http://www.univ-fianarantsoa.mg/these/e14/synth/S60">
+    <element xsi:type="ontology:AnnotationProperty" name="remarque" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#remarque"/>
+  </ontology:Ontology>
+  <acquiredExplicit:ExplicitKnowledge name="explicite-S60" source="OWL : http://www.univ-fianarantsoa.mg/these/e14/synth/S60"/>
+</xmi:XMI>

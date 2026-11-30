@@ -1,0 +1,40 @@
+*/bin/**/*
+
+
+# Jeu OULAD décompressé (régénérable depuis l'archive ; empreintes dans data/oulad/SHA256SUMS)
+data/oulad/*.csv
+!data/oulad/hierarchie-module.csv
+data/oulad/OULAD.names
+
+# Fichiers de projet Eclipse générés par m2e (les anciens projets net.dinkla.* gardent les leurs)
+/.project
+/.settings/
+modules/*/.project
+modules/*/.classpath
+modules/*/.settings/
+
+# Pack d'intégration dans la thèse (scripts/pack_these.py)
+livrables/
+
+# Entrées de DL-Learner (régénérées par E2DlLearnerProbe depuis la base H2 d'E2)
+results/E2/faisabilite-dllearner/**/base.owl
+results/E2/faisabilite-dllearner/**/s4.conf
+
+# Règles reprises du dépôt de travail (dossier parent), pour ce dépôt autonome.
+# Les .log, .out et .tmp ne sont pas ignorés : results/ en contient (journaux de la JVM).
+*.zip
+*.rar
+target/
+.metadata/
+*.class
+__pycache__/
+*.pyc
+.venv/
+~$*
+*.aux
+*.toc
+*.synctex.gz
+*.bbl
+*.blg
+Thumbs.db
+desktop.ini

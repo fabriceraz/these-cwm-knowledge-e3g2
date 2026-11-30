@@ -1,0 +1,23 @@
+{\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{table}[!htbp]
+\centering
+\caption{Ablations : écarts à M4 de même paire (descriptif)}\label{tab-e3g2-ablations}
+\begin{tabularx}{\linewidth}{@{}lYrlrrrrr@{}}
+\toprule
+Ablation & Scén. & Exéc. & Statut & Décisions & $\Delta$Q4v & $\Delta$Q4v & $\Delta$Q3 & Pos. 3 \\
+ & & & & $\neq$ M4 & médiane & étendue & médiane &  \\
+\midrule
+sans O & S0, S2, S4 & \num{15} & exercée & \num{111} à \num{289} & \num{-0.63} & \num{-5.97} à \num{+6.06} & \num{-0.002} & \num{3} à \num{8} \\
+sans Q & S0, S2, S4 & \num{15} & exercée & \num{239} à \num{375} & \num{+4.19} & \num{-5.91} à \num{+25.30} & \num{-0.008} & \num{0} à \num{8} \\
+sans B & S0, S2, S4 & \num{15} & exercée & \num{351} à \num{430} & \num{-23.82} & \num{-34.67} à \num{-2.54} & \num{+0.067} & \num{0} \\
+sans G & S0, S2, S4 & \num{15} & exercée & \num{335} à \num{382} & \num{-4.55} & \num{-10.64} à \num{-1.92} & \num{-0.003} & \num{8} \\
+sans V & S0, S2, S4 & \num{15} & exercée & \num{68} à \num{251} & \num{+3.33} & \num{-3.94} à \num{+18.63} & \num{+0.001} & \num{0} à \num{8} \\
+sans R & S2 & \num{5} & exercée & \num{335} à \num{381} & \num{-8.14} & \num{-10.78} à \num{-1.34} & \num{+0.054} & \num{0} à \num{2} \\
+sans A & S2 & \num{5} & non exercée & \num{0} & \num{+0.00} & \num{+0.00} à \num{+0.00} & \num{+0.000} & \num{8} \\
+sans D & S2 & \num{5} & exercée & \num{23} à \num{202} & \num{+0.55} & \num{-1.61} à \num{+11.81} & \num{-0.003} & \num{3} à \num{7} \\
+sans M & S2 & \num{5} & exercée & \num{244} à \num{310} & \num{-2.73} & \num{-7.06} à \num{-1.37} & \num{-0.017} & \num{8} \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\footnotesize Écarts : ablation moins M4 de même paire. Une ablation dont les décisions sont celles de M4 est \enquote{non exercée}. Pos. 3 : cycles passés en position 3, par exécution.
+\end{table}
+}

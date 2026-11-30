@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Core="Core" xmlns:Olap="Olap" xmlns:Relational="Relational" xmlns:acquiredExplicit="http://www.univ-fianarantsoa.mg/these/cwmk/AcquiredExplicit" xmlns:dL="http://www.univ-fianarantsoa.mg/these/cwmk/DL" xmlns:mapping="http://www.univ-fianarantsoa.mg/these/cwmk/Mapping" xmlns:ontology="http://www.univ-fianarantsoa.mg/these/cwmk/Ontology">
+  <ontology:Ontology name="education" uri="http://fianarantsoa.mg/these/education">
+    <element xsi:type="ontology:AtomicClass" name="Module" uri="http://fianarantsoa.mg/these/education#Module"/>
+    <element xsi:type="ontology:AtomicClass" name="ProgrammeBidisciplinaire" uri="http://fianarantsoa.mg/these/education#ProgrammeBidisciplinaire"/>
+    <element xsi:type="ontology:AtomicClass" name="EtudiantActif" uri="http://fianarantsoa.mg/these/education#EtudiantActif"/>
+    <element xsi:type="ontology:ObjectProperty" name="aActivite" uri="http://fianarantsoa.mg/these/education#aActivite"/>
+    <element xsi:type="ontology:AtomicClass" name="Programme" uri="http://fianarantsoa.mg/these/education#Programme"/>
+    <element xsi:type="ontology:Individual" name="e1042" uri="http://fianarantsoa.mg/these/education#e1042"/>
+    <element xsi:type="ontology:AtomicClass" name="EnAbandon" uri="http://fianarantsoa.mg/these/education#EnAbandon"/>
+    <element xsi:type="ontology:DataTypeProperty" name="note" uri="http://fianarantsoa.mg/these/education#note"/>
+    <element xsi:type="ontology:AtomicClass" name="EvaluationEchouee" uri="http://fianarantsoa.mg/these/education#EvaluationEchouee"/>
+    <element xsi:type="ontology:AtomicClass" name="Diplome" uri="http://fianarantsoa.mg/these/education#Diplome"/>
+    <element xsi:type="ontology:AtomicClass" name="Etudiant" uri="http://fianarantsoa.mg/these/education#Etudiant"/>
+    <element xsi:type="ontology:AtomicClass" name="Activite" uri="http://fianarantsoa.mg/these/education#Activite"/>
+    <element xsi:type="ontology:Individual" name="act77" uri="http://fianarantsoa.mg/these/education#act77"/>
+    <element xsi:type="ontology:Individual" name="ev5" uri="http://fianarantsoa.mg/these/education#ev5"/>
+    <element xsi:type="ontology:AtomicClass" name="EtudiantASuivre" uri="http://fianarantsoa.mg/these/education#EtudiantASuivre"/>
+    <element xsi:type="ontology:AtomicClass" name="Evaluation" uri="http://fianarantsoa.mg/these/education#Evaluation"/>
+    <element xsi:type="ontology:AtomicClass" name="SciencesSociales" uri="http://fianarantsoa.mg/these/education#SciencesSociales"/>
+    <element xsi:type="ontology:ObjectProperty" name="aPasse" uri="http://fianarantsoa.mg/these/education#aPasse"/>
+    <element xsi:type="ontology:AtomicClass" name="Domaine" uri="http://fianarantsoa.mg/these/education#Domaine"/>
+    <element xsi:type="ontology:AtomicClass" name="STEM" uri="http://fianarantsoa.mg/these/education#STEM"/>
+    <element xsi:type="ontology:ObjectProperty" name="releveDe" uri="http://fianarantsoa.mg/these/education#releveDe"/>
+    <element xsi:type="ontology:ObjectProperty" name="rattacheA" uri="http://fianarantsoa.mg/these/education#rattacheA"/>
+    <element xsi:type="dL:ObjectPropertyAssertion" name="ax1-ObjectPropertyAssertion" subject="/0/@element.5" property="/0/@element.3" object="/0/@element.12"/>
+    <element xsi:type="dL:ObjectPropertyAssertion" name="ax2-ObjectPropertyAssertion" subject="/0/@element.5" property="/0/@element.17" object="/0/@element.13"/>
+    <element xsi:type="dL:ClassAssertion" name="ax3-ClassAssertion" individual="/0/@element.5" type="/0/@element.10"/>
+    <element xsi:type="dL:ClassAssertion" name="ax4-ClassAssertion" individual="/0/@element.12" type="/0/@element.11"/>
+    <element xsi:type="dL:ClassAssertion" name="ax5-ClassAssertion" individual="/0/@element.13" type="/0/@element.8"/>
+    <element xsi:type="ontology:AtomicClass" name="Thing" uri="http://www.w3.org/2002/07/owl#Thing"/>
+    <element xsi:type="ontology:Datatype" name="decimal" uri="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <element xsi:type="ontology:DatatypeRestriction" name="ce6-DatatypeRestriction" onDatatype="/0/@element.28">
+      <facet name="facet7" facet="http://www.w3.org/2001/XMLSchema#minInclusive">
+        <value name="lit8" lexicalForm="0" datatype="/0/@element.28"/>
+      </facet>
+      <facet name="facet9" facet="http://www.w3.org/2001/XMLSchema#maxInclusive">
+        <value name="lit10" lexicalForm="20" datatype="/0/@element.28"/>
+      </facet>
+    </element>
+    <element xsi:type="ontology:AllValuesFrom" name="ce11-AllValuesFrom" onProperty="/0/@element.7" allValuesFrom="/0/@element.29"/>
+    <element xsi:type="dL:SubClassOf" name="ax12-SubClassOf" subClass="/0/@element.27" superClass="/0/@element.30"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce13-SomeValuesFrom" onProperty="/0/@element.20" someValuesFrom="/0/@element.4"/>
+    <element xsi:type="dL:SubClassOf" name="ax14-SubClassOf" subClass="/0/@element.0" superClass="/0/@element.32"/>
+    <element xsi:type="dL:SubClassOf" name="ax15-SubClassOf" subClass="/0/@element.1" superClass="/0/@element.4"/>
+    <element xsi:type="ontology:Intersection" name="ce16-Intersection" operand="/0/@element.36 /0/@element.37"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce17-SomeValuesFrom" onProperty="/0/@element.21" someValuesFrom="/0/@element.19"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce18-SomeValuesFrom" onProperty="/0/@element.21" someValuesFrom="/0/@element.16"/>
+    <element xsi:type="dL:SubClassOf" name="ax19-SubClassOf" subClass="/0/@element.1" superClass="/0/@element.35"/>
+    <element xsi:type="ontology:Intersection" name="ce20-Intersection" operand="/0/@element.2 /0/@element.40"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce21-SomeValuesFrom" onProperty="/0/@element.17" someValuesFrom="/0/@element.8"/>
+    <element xsi:type="dL:SubClassOf" name="ax22-SubClassOf" subClass="/0/@element.39" superClass="/0/@element.14"/>
+    <element xsi:type="dL:SubClassOf" name="ax23-SubClassOf" subClass="/0/@element.16" superClass="/0/@element.18"/>
+    <element xsi:type="dL:SubClassOf" name="ax24-SubClassOf" subClass="/0/@element.8" superClass="/0/@element.15"/>
+    <element xsi:type="dL:SubClassOf" name="ax25-SubClassOf" subClass="/0/@element.19" superClass="/0/@element.18"/>
+    <element xsi:type="ontology:Intersection" name="ce26-Intersection" operand="/0/@element.10 /0/@element.46"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce27-SomeValuesFrom" onProperty="/0/@element.3" someValuesFrom="/0/@element.11"/>
+    <element xsi:type="dL:EquivalentClasses" name="ax28-EquivalentClasses" classes="/0/@element.2 /0/@element.45"/>
+    <element xsi:type="dL:DisjointClasses" name="ax29-DisjointClasses" classes="/0/@element.9 /0/@element.6"/>
+    <element xsi:type="dL:DisjointClasses" name="ax30-DisjointClasses" classes="/0/@element.19 /0/@element.16"/>
+  </ontology:Ontology>
+  <acquiredExplicit:ExplicitKnowledge name="explicite-education" content="/0/@element.22 /0/@element.23 /0/@element.24 /0/@element.25 /0/@element.26 /0/@element.31 /0/@element.33 /0/@element.34 /0/@element.38 /0/@element.41 /0/@element.42 /0/@element.43 /0/@element.44 /0/@element.47 /0/@element.48 /0/@element.49" source="OWL : http://fianarantsoa.mg/these/education"/>
+  <ontology:Ontology name="schema-sch-ma-CWM" uri="http://fianarantsoa.mg/these/schema">
+    <element xsi:type="ontology:AtomicClass" name="Evaluation" uri="http://fianarantsoa.mg/these/schema#Evaluation"/>
+    <element xsi:type="ontology:AtomicClass" name="Domaine" uri="http://fianarantsoa.mg/these/schema#Domaine"/>
+    <element xsi:type="dL:DisjointClasses" name="ax8-O2-DisjointClasses" classes="/0/@element.0 /0/@element.4 /2/@element.1"/>
+    <element xsi:type="ontology:DataTypeProperty" name="Evaluation_id_eval" uri="http://fianarantsoa.mg/these/schema#Evaluation_id_eval" functional="true"/>
+    <element xsi:type="ontology:Datatype" name="Literal" uri="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce13-SomeValuesFrom" onProperty="/2/@element.3" someValuesFrom="/2/@element.4"/>
+    <element xsi:type="dL:SubClassOf" name="ax14-R2-SubClassOf" subClass="/2/@element.5" superClass="/2/@element.0"/>
+    <element xsi:type="ontology:Datatype" name="integer" uri="http://www.w3.org/2001/XMLSchema#integer"/>
+    <element xsi:type="ontology:AllValuesFrom" name="ce15-AllValuesFrom" onProperty="/2/@element.3" allValuesFrom="/2/@element.7"/>
+    <element xsi:type="dL:SubClassOf" name="ax16-R2-SubClassOf" subClass="/0/@element.27" superClass="/2/@element.8"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce21-SomeValuesFrom" onProperty="/0/@element.7" someValuesFrom="/2/@element.4"/>
+    <element xsi:type="dL:SubClassOf" name="ax22-R2-SubClassOf" subClass="/2/@element.10" superClass="/2/@element.0"/>
+    <element xsi:type="ontology:AllValuesFrom" name="ce23-AllValuesFrom" onProperty="/0/@element.7" allValuesFrom="/0/@element.28"/>
+    <element xsi:type="dL:SubClassOf" name="ax24-R2-SubClassOf" subClass="/0/@element.27" superClass="/2/@element.12"/>
+    <element xsi:type="ontology:ObjectProperty" name="concerne" uri="http://fianarantsoa.mg/these/schema#concerne"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce29-SomeValuesFrom" onProperty="/2/@element.14" someValuesFrom="/0/@element.27"/>
+    <element xsi:type="dL:SubClassOf" name="ax30-R5-SubClassOf" subClass="/2/@element.15" superClass="/2/@element.0"/>
+    <element xsi:type="ontology:AllValuesFrom" name="ce32-AllValuesFrom" onProperty="/2/@element.14" allValuesFrom="/0/@element.10"/>
+    <element xsi:type="dL:SubClassOf" name="ax33-R5-SubClassOf" subClass="/0/@element.27" superClass="/2/@element.17"/>
+    <element xsi:type="ontology:CardinalityRestriction" name="ce35-CardinalityRestriction" onProperty="/2/@element.14" kind="max" cardinality="1"/>
+    <element xsi:type="dL:SubClassOf" name="ax36-R5-SubClassOf" subClass="/2/@element.0" superClass="/2/@element.19"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce39-SomeValuesFrom" onProperty="/2/@element.14" someValuesFrom="/0/@element.10"/>
+    <element xsi:type="dL:SubClassOf" name="ax40-R5-SubClassOf" subClass="/2/@element.0" superClass="/2/@element.21"/>
+    <element xsi:type="ontology:ObjectProperty" name="Evaluation_code_module" uri="http://fianarantsoa.mg/these/schema#Evaluation_code_module"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce45-SomeValuesFrom" onProperty="/2/@element.23" someValuesFrom="/0/@element.27"/>
+    <element xsi:type="dL:SubClassOf" name="ax46-R5-SubClassOf" subClass="/2/@element.24" superClass="/2/@element.0"/>
+    <element xsi:type="ontology:AllValuesFrom" name="ce48-AllValuesFrom" onProperty="/2/@element.23" allValuesFrom="/0/@element.0"/>
+    <element xsi:type="dL:SubClassOf" name="ax49-R5-SubClassOf" subClass="/0/@element.27" superClass="/2/@element.26"/>
+    <element xsi:type="ontology:CardinalityRestriction" name="ce51-CardinalityRestriction" onProperty="/2/@element.23" kind="max" cardinality="1"/>
+    <element xsi:type="dL:SubClassOf" name="ax52-R5-SubClassOf" subClass="/2/@element.0" superClass="/2/@element.28"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce55-SomeValuesFrom" onProperty="/2/@element.23" someValuesFrom="/0/@element.0"/>
+    <element xsi:type="dL:SubClassOf" name="ax56-R5-SubClassOf" subClass="/2/@element.0" superClass="/2/@element.30"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce60-SomeValuesFrom" onProperty="/2/@element.3" someValuesFrom="/2/@element.7"/>
+    <element xsi:type="dL:SubClassOf" name="ax61-R3-SubClassOf" subClass="/2/@element.0" superClass="/2/@element.32"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce64-SomeValuesFrom" onProperty="/0/@element.7" someValuesFrom="/0/@element.28"/>
+    <element xsi:type="dL:SubClassOf" name="ax65-R3-SubClassOf" subClass="/2/@element.0" superClass="/2/@element.34"/>
+    <element xsi:type="dL:HasKey" name="ax68-R4-HasKey" keyClass="/2/@element.0" properties="/2/@element.3"/>
+    <element xsi:type="ontology:DatatypeRestriction" name="ce71-DatatypeRestriction" onDatatype="/0/@element.28">
+      <facet name="facet-minInclusive" facet="http://www.w3.org/2001/XMLSchema#minInclusive">
+        <value name="lit-0" lexicalForm="0" datatype="/0/@element.28"/>
+      </facet>
+      <facet name="facet-maxInclusive" facet="http://www.w3.org/2001/XMLSchema#maxInclusive">
+        <value name="lit-20" lexicalForm="20" datatype="/0/@element.28"/>
+      </facet>
+    </element>
+    <element xsi:type="ontology:AllValuesFrom" name="ce72-AllValuesFrom" onProperty="/0/@element.7" allValuesFrom="/2/@element.37"/>
+    <element xsi:type="dL:SubClassOf" name="ax73-R6-SubClassOf" subClass="/0/@element.27" superClass="/2/@element.38"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce77-SomeValuesFrom" onProperty="/0/@element.20" someValuesFrom="/0/@element.4"/>
+    <element xsi:type="dL:SubClassOf" name="ax78-O3-SubClassOf" subClass="/0/@element.0" superClass="/2/@element.40"/>
+    <element xsi:type="ontology:CardinalityRestriction" name="ce81-CardinalityRestriction" onProperty="/0/@element.20" kind="max" cardinality="1"/>
+    <element xsi:type="dL:SubClassOf" name="ax82-O3-SubClassOf" subClass="/0/@element.0" superClass="/2/@element.42"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce87-SomeValuesFrom" onProperty="/0/@element.21" someValuesFrom="/2/@element.1"/>
+    <element xsi:type="dL:SubClassOf" name="ax88-O3-SubClassOf" subClass="/0/@element.4" superClass="/2/@element.44"/>
+    <element xsi:type="ontology:CardinalityRestriction" name="ce91-CardinalityRestriction" onProperty="/0/@element.21" kind="max" cardinality="1"/>
+    <element xsi:type="dL:SubClassOf" name="ax92-O3-SubClassOf" subClass="/0/@element.4" superClass="/2/@element.46"/>
+  </ontology:Ontology>
+  <acquiredExplicit:ExplicitKnowledge name="explicite-sch-ma-CWM" content="/2/@element.2 /2/@element.6 /2/@element.9 /2/@element.11 /2/@element.13 /2/@element.16 /2/@element.18 /2/@element.20 /2/@element.22 /2/@element.25 /2/@element.27 /2/@element.29 /2/@element.31 /2/@element.33 /2/@element.35 /2/@element.36 /2/@element.39 /2/@element.41 /2/@element.43 /2/@element.45 /2/@element.47" source="schéma CWM"/>
+  <mapping:RealizationCorrespondence name="mu1-R1" target="/2/@element.0">
+    <source xsi:type="Relational:Table" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1"/>
+  </mapping:RealizationCorrespondence>
+  <mapping:RealizationCorrespondence name="mu3-O1" target="/0/@element.0">
+    <source xsi:type="Olap:Dimension" href="cas-k2md-cwm.xmi#/1/@dimension.0"/>
+  </mapping:RealizationCorrespondence>
+  <mapping:RealizationCorrespondence name="mu5-O2" target="/0/@element.4">
+    <source xsi:type="Olap:Level" href="cas-k2md-cwm.xmi#/1/@dimension.0/@memberSelection.1"/>
+  </mapping:RealizationCorrespondence>
+  <mapping:RealizationCorrespondence name="mu7-O2" target="/2/@element.1">
+    <source xsi:type="Olap:Level" href="cas-k2md-cwm.xmi#/1/@dimension.0/@memberSelection.2"/>
+  </mapping:RealizationCorrespondence>
+  <mapping:DescriptionCorrespondence name="mu9-O2" target="/2/@element.2">
+    <source xsi:type="Olap:Level" href="cas-k2md-cwm.xmi#/1/@dimension.0/@memberSelection.1"/>
+  </mapping:DescriptionCorrespondence>
+  <mapping:DescriptionCorrespondence name="mu10-O2" target="/2/@element.2">
+    <source xsi:type="Olap:Level" href="cas-k2md-cwm.xmi#/1/@dimension.0/@memberSelection.2"/>
+  </mapping:DescriptionCorrespondence>
+  <mapping:RealizationCorrespondence name="mu12-R2" target="/2/@element.3">
+    <source xsi:type="Relational:Column" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@feature.0"/>
+  </mapping:RealizationCorrespondence>
+  <mapping:DescriptionCorrespondence name="mu17-R2" target="/2/@element.6">
+    <source xsi:type="Relational:Column" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@feature.0"/>
+  </mapping:DescriptionCorrespondence>
+  <mapping:DescriptionCorrespondence name="mu18-R2" target="/2/@element.9">
+    <source xsi:type="Relational:Column" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@feature.0"/>
+  </mapping:DescriptionCorrespondence>
+  <mapping:RealizationCorrespondence name="mu20-R2" target="/0/@element.7">
+    <source xsi:type="Relational:Column" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@feature.3"/>
+  </mapping:RealizationCorrespondence>
+  <mapping:DescriptionCorrespondence name="mu25-R2" target="/2/@element.11">
+    <source xsi:type="Relational:Column" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@feature.3"/>
+  </mapping:DescriptionCorrespondence>
+  <mapping:DescriptionCorrespondence name="mu26-R2" target="/2/@element.13">
+    <source xsi:type="Relational:Column" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@feature.3"/>
+  </mapping:DescriptionCorrespondence>
+  <mapping:RealizationCorrespondence name="mu28-R5" target="/2/@element.14">
+    <source xsi:type="Relational:ForeignKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.1"/>
+  </mapping:RealizationCorrespondence>
+  <mapping:DescriptionCorrespondence name="mu31-R5" target="/2/@element.16">
+    <source xsi:type="Relational:ForeignKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.1"/>
+  </mapping:DescriptionCorrespondence>
+  <mapping:DescriptionCorrespondence name="mu34-R5" target="/2/@element.18">
+    <source xsi:type="Relational:ForeignKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.1"/>
+  </mapping:DescriptionCorrespondence>
+  <mapping:DescriptionCorrespondence name="mu37-R5" target="/2/@element.20">
+    <source xsi:type="Relational:ForeignKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.1"/>
+  </mapping:DescriptionCorrespondence>
+  <mapping:ConstraintCorrespondence name="mu38-R5" target="/2/@element.20">
+    <source xsi:type="Relational:ForeignKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.1"/>
+  </mapping:ConstraintCorrespondence>
+  <mapping:DescriptionCorrespondence name="mu41-R5" target="/2/@element.22">
+    <source xsi:type="Relational:ForeignKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.1"/>
+  </mapping:DescriptionCorrespondence>
+  <mapping:ConstraintCorrespondence name="mu42-R5" target="/2/@element.22">
+    <source xsi:type="Relational:ForeignKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.1"/>
+  </mapping:ConstraintCorrespondence>
+  <mapping:RealizationCorrespondence name="mu44-R5" target="/2/@element.23">
+    <source xsi:type="Relational:ForeignKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.2"/>
+  </mapping:RealizationCorrespondence>
+  <mapping:DescriptionCorrespondence name="mu47-R5" target="/2/@element.25">
+    <source xsi:type="Relational:ForeignKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.2"/>
+  </mapping:DescriptionCorrespondence>
+  <mapping:DescriptionCorrespondence name="mu50-R5" target="/2/@element.27">
+    <source xsi:type="Relational:ForeignKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.2"/>
+  </mapping:DescriptionCorrespondence>
+  <mapping:DescriptionCorrespondence name="mu53-R5" target="/2/@element.29">
+    <source xsi:type="Relational:ForeignKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.2"/>
+  </mapping:DescriptionCorrespondence>
+  <mapping:ConstraintCorrespondence name="mu54-R5" target="/2/@element.29">
+    <source xsi:type="Relational:ForeignKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.2"/>
+  </mapping:ConstraintCorrespondence>
+  <mapping:DescriptionCorrespondence name="mu57-R5" target="/2/@element.31">
+    <source xsi:type="Relational:ForeignKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.2"/>
+  </mapping:DescriptionCorrespondence>
+  <mapping:ConstraintCorrespondence name="mu58-R5" target="/2/@element.31">
+    <source xsi:type="Relational:ForeignKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.2"/>
+  </mapping:ConstraintCorrespondence>
+  <mapping:ConstraintCorrespondence name="mu62-R3" target="/2/@element.33">
+    <source xsi:type="Relational:Column" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@feature.0"/>
+  </mapping:ConstraintCorrespondence>
+  <mapping:ConstraintCorrespondence name="mu66-R3" target="/2/@element.35">
+    <source xsi:type="Relational:Column" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@feature.3"/>
+  </mapping:ConstraintCorrespondence>
+  <mapping:ConstraintCorrespondence name="mu69-R4" target="/2/@element.36">
+    <source xsi:type="Relational:PrimaryKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.0"/>
+  </mapping:ConstraintCorrespondence>
+  <mapping:ConstraintCorrespondence name="mu74-R6" target="/2/@element.39">
+    <source xsi:type="Relational:CheckConstraint" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.3"/>
+  </mapping:ConstraintCorrespondence>
+  <mapping:RealizationCorrespondence name="mu76-O3" target="/0/@element.20">
+    <source xsi:type="Olap:HierarchyLevelAssociation" href="cas-k2md-cwm.xmi#/1/@dimension.0/@hierarchy.0/@hierarchyLevelAssociation.0"/>
+  </mapping:RealizationCorrespondence>
+  <mapping:DescriptionCorrespondence name="mu79-O3" target="/2/@element.41">
+    <source xsi:type="Olap:HierarchyLevelAssociation" href="cas-k2md-cwm.xmi#/1/@dimension.0/@hierarchy.0/@hierarchyLevelAssociation.0"/>
+  </mapping:DescriptionCorrespondence>
+  <mapping:ConstraintCorrespondence name="mu80-O3" target="/2/@element.41">
+    <source xsi:type="Olap:HierarchyLevelAssociation" href="cas-k2md-cwm.xmi#/1/@dimension.0/@hierarchy.0/@hierarchyLevelAssociation.0"/>
+  </mapping:ConstraintCorrespondence>
+  <mapping:DescriptionCorrespondence name="mu83-O3" target="/2/@element.43">
+    <source xsi:type="Olap:HierarchyLevelAssociation" href="cas-k2md-cwm.xmi#/1/@dimension.0/@hierarchy.0/@hierarchyLevelAssociation.0"/>
+  </mapping:DescriptionCorrespondence>
+  <mapping:ConstraintCorrespondence name="mu84-O3" target="/2/@element.43">
+    <source xsi:type="Olap:HierarchyLevelAssociation" href="cas-k2md-cwm.xmi#/1/@dimension.0/@hierarchy.0/@hierarchyLevelAssociation.0"/>
+  </mapping:ConstraintCorrespondence>
+  <mapping:RealizationCorrespondence name="mu86-O3" target="/0/@element.21">
+    <source xsi:type="Olap:HierarchyLevelAssociation" href="cas-k2md-cwm.xmi#/1/@dimension.0/@hierarchy.0/@hierarchyLevelAssociation.1"/>
+  </mapping:RealizationCorrespondence>
+  <mapping:DescriptionCorrespondence name="mu89-O3" target="/2/@element.45">
+    <source xsi:type="Olap:HierarchyLevelAssociation" href="cas-k2md-cwm.xmi#/1/@dimension.0/@hierarchy.0/@hierarchyLevelAssociation.1"/>
+  </mapping:DescriptionCorrespondence>
+  <mapping:ConstraintCorrespondence name="mu90-O3" target="/2/@element.45">
+    <source xsi:type="Olap:HierarchyLevelAssociation" href="cas-k2md-cwm.xmi#/1/@dimension.0/@hierarchy.0/@hierarchyLevelAssociation.1"/>
+  </mapping:ConstraintCorrespondence>
+  <mapping:DescriptionCorrespondence name="mu93-O3" target="/2/@element.47">
+    <source xsi:type="Olap:HierarchyLevelAssociation" href="cas-k2md-cwm.xmi#/1/@dimension.0/@hierarchy.0/@hierarchyLevelAssociation.1"/>
+  </mapping:DescriptionCorrespondence>
+  <mapping:ConstraintCorrespondence name="mu94-O3" target="/2/@element.47">
+    <source xsi:type="Olap:HierarchyLevelAssociation" href="cas-k2md-cwm.xmi#/1/@dimension.0/@hierarchy.0/@hierarchyLevelAssociation.1"/>
+  </mapping:ConstraintCorrespondence>
+  <mapping:TransformationTrace name="trace2-R1" timestamp="2026-10-22T00:00:00Z" operation="md2k" outputs="/2/@element.0" produced="/4">
+    <inputs xsi:type="Relational:Table" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1"/>
+  </mapping:TransformationTrace>
+  <mapping:TransformationTrace name="trace4-O1" timestamp="2026-10-22T00:00:00Z" operation="md2k" produced="/5">
+    <inputs xsi:type="Olap:Dimension" href="cas-k2md-cwm.xmi#/1/@dimension.0"/>
+  </mapping:TransformationTrace>
+  <mapping:TransformationTrace name="trace6-O2" timestamp="2026-10-22T00:00:00Z" operation="md2k" produced="/6">
+    <inputs xsi:type="Olap:Level" href="cas-k2md-cwm.xmi#/1/@dimension.0/@memberSelection.1"/>
+  </mapping:TransformationTrace>
+  <mapping:TransformationTrace name="trace11-O2" timestamp="2026-10-22T00:00:00Z" operation="md2k" outputs="/2/@element.1 /2/@element.2" produced="/7 /8 /9">
+    <inputs xsi:type="Olap:Level" href="cas-k2md-cwm.xmi#/1/@dimension.0/@memberSelection.2"/>
+  </mapping:TransformationTrace>
+  <mapping:TransformationTrace name="trace19-R2" timestamp="2026-10-22T00:00:00Z" operation="md2k" outputs="/2/@element.3 /2/@element.6 /2/@element.9" produced="/10 /11 /12">
+    <inputs xsi:type="Relational:Column" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@feature.0"/>
+  </mapping:TransformationTrace>
+  <mapping:TransformationTrace name="trace27-R2" timestamp="2026-10-22T00:00:00Z" operation="md2k" outputs="/2/@element.11 /2/@element.13" produced="/13 /14 /15">
+    <inputs xsi:type="Relational:Column" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@feature.3"/>
+  </mapping:TransformationTrace>
+  <mapping:TransformationTrace name="trace43-R5" timestamp="2026-10-22T00:00:00Z" operation="md2k" outputs="/2/@element.14 /2/@element.16 /2/@element.18 /2/@element.20 /2/@element.22" produced="/16 /17 /18 /19 /20 /21 /22">
+    <inputs xsi:type="Relational:ForeignKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.1"/>
+  </mapping:TransformationTrace>
+  <mapping:TransformationTrace name="trace59-R5" timestamp="2026-10-22T00:00:00Z" operation="md2k" outputs="/2/@element.23 /2/@element.25 /2/@element.27 /2/@element.29 /2/@element.31" produced="/23 /24 /25 /26 /27 /28 /29">
+    <inputs xsi:type="Relational:ForeignKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.2"/>
+  </mapping:TransformationTrace>
+  <mapping:TransformationTrace name="trace63-R3" timestamp="2026-10-22T00:00:00Z" operation="md2k" outputs="/2/@element.33" produced="/30">
+    <inputs xsi:type="Relational:Column" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@feature.0"/>
+  </mapping:TransformationTrace>
+  <mapping:TransformationTrace name="trace67-R3" timestamp="2026-10-22T00:00:00Z" operation="md2k" outputs="/2/@element.35" produced="/31">
+    <inputs xsi:type="Relational:Column" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@feature.3"/>
+  </mapping:TransformationTrace>
+  <mapping:TransformationTrace name="trace70-R4" timestamp="2026-10-22T00:00:00Z" operation="md2k" outputs="/2/@element.36" produced="/32">
+    <inputs xsi:type="Relational:PrimaryKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.0"/>
+  </mapping:TransformationTrace>
+  <mapping:TransformationTrace name="trace75-R6" timestamp="2026-10-22T00:00:00Z" operation="md2k" outputs="/2/@element.39" produced="/33">
+    <inputs xsi:type="Relational:CheckConstraint" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.3"/>
+  </mapping:TransformationTrace>
+  <mapping:TransformationTrace name="trace85-O3" timestamp="2026-10-22T00:00:00Z" operation="md2k" outputs="/2/@element.41 /2/@element.43" produced="/34 /35 /36 /37 /38">
+    <inputs xsi:type="Olap:HierarchyLevelAssociation" href="cas-k2md-cwm.xmi#/1/@dimension.0/@hierarchy.0/@hierarchyLevelAssociation.0"/>
+  </mapping:TransformationTrace>
+  <mapping:TransformationTrace name="trace95-O3" timestamp="2026-10-22T00:00:00Z" operation="md2k" outputs="/2/@element.45 /2/@element.47" produced="/39 /40 /41 /42 /43">
+    <inputs xsi:type="Olap:HierarchyLevelAssociation" href="cas-k2md-cwm.xmi#/1/@dimension.0/@hierarchy.0/@hierarchyLevelAssociation.1"/>
+  </mapping:TransformationTrace>
+  <ontology:Ontology name="axiomes-fmd" uri="http://fianarantsoa.mg/these/schema#fmd">
+    <element xsi:type="ontology:DatatypeRestriction" name="fmd-ce1" onDatatype="/2/@element.7">
+      <facet name="fmd-facet2" facet="http://www.w3.org/2001/XMLSchema#minInclusive">
+        <value name="fmd-lit2" lexicalForm="1" datatype="/2/@element.7"/>
+      </facet>
+    </element>
+    <element xsi:type="ontology:AllValuesFrom" name="fmd-ce3" onProperty="/2/@element.3" allValuesFrom="/58/@element.0"/>
+    <element xsi:type="dL:SubClassOf" name="fmd-ax4-SubClassOf" subClass="/0/@element.27" superClass="/58/@element.1"/>
+    <element xsi:type="dL:DisjointClasses" name="fmd-ax5-DisjointClasses" classes="/2/@element.0 /0/@element.0"/>
+    <element xsi:type="ontology:CardinalityRestriction" name="fmd-ce6" onProperty="/2/@element.14" kind="max" cardinality="1"/>
+    <element xsi:type="dL:SubClassOf" name="fmd-ax7-SubClassOf" subClass="/2/@element.0" superClass="/58/@element.4"/>
+    <element xsi:type="dL:HasKey" name="fmd-ax8-HasKey" keyClass="/2/@element.0" properties="/0/@element.7"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="fmd-ce9" onProperty="/0/@element.7" someValuesFrom="/0/@element.28"/>
+    <element xsi:type="dL:SubClassOf" name="fmd-ax10-SubClassOf" subClass="/2/@element.0" superClass="/58/@element.7"/>
+    <element xsi:type="ontology:AtomicClass" name="ModuleARisque" uri="http://fianarantsoa.mg/these/education#ModuleARisque"/>
+    <element xsi:type="dL:SubClassOf" name="fmd-ax11-SubClassOf" subClass="/58/@element.9" superClass="/0/@element.0"/>
+  </ontology:Ontology>
+  <acquiredExplicit:ExplicitKnowledge name="explicite-axiomes-fmd" content="/58/@element.2 /58/@element.3 /58/@element.5 /58/@element.6 /58/@element.8 /58/@element.10" source="E1.5 : axiomes de réinjection (F_MD et hors F_MD)"/>
+  <ontology:Ontology name="schema-k2md" uri="http://fianarantsoa.mg/these/schema"/>
+  <mapping:ConstraintCorrespondence name="mu1-K1" target="/58/@element.2">
+    <source xsi:type="Relational:CheckConstraint" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.4"/>
+  </mapping:ConstraintCorrespondence>
+  <mapping:ConstraintCorrespondence name="mu3-K2" target="/58/@element.3">
+    <source xsi:type="Core:Constraint" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.6"/>
+  </mapping:ConstraintCorrespondence>
+  <mapping:ConstraintCorrespondence name="mu5-K3" target="/58/@element.5">
+    <source xsi:type="Relational:ForeignKey" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.1"/>
+  </mapping:ConstraintCorrespondence>
+  <mapping:ConstraintCorrespondence name="mu7-K4" target="/58/@element.6">
+    <source xsi:type="Relational:UniqueConstraint" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.5"/>
+  </mapping:ConstraintCorrespondence>
+  <mapping:ConstraintCorrespondence name="mu9-K5" target="/58/@element.8">
+    <source xsi:type="Relational:Column" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@feature.3"/>
+  </mapping:ConstraintCorrespondence>
+  <mapping:RealizationCorrespondence name="mu11-K6" target="/58/@element.9">
+    <source xsi:type="Olap:MemberSelection" href="cas-k2md-cwm.xmi#/1/@dimension.0/@memberSelection.3"/>
+  </mapping:RealizationCorrespondence>
+  <mapping:TransformationTrace name="trace2-K1" timestamp="2026-10-22T00:00:00Z" inputs="/58/@element.2" produced="/61">
+    <outputs xsi:type="Relational:CheckConstraint" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.4"/>
+  </mapping:TransformationTrace>
+  <mapping:TransformationTrace name="trace4-K2" timestamp="2026-10-22T00:00:00Z" inputs="/58/@element.3" produced="/62">
+    <outputs xsi:type="Core:Constraint" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.6"/>
+  </mapping:TransformationTrace>
+  <mapping:TransformationTrace name="trace6-K3" timestamp="2026-10-22T00:00:00Z" inputs="/58/@element.5" produced="/63"/>
+  <mapping:TransformationTrace name="trace8-K4" timestamp="2026-10-22T00:00:00Z" inputs="/58/@element.6" produced="/64">
+    <outputs xsi:type="Relational:UniqueConstraint" href="cas-k2md-cwm.xmi#/0/@ownedElement.0/@ownedElement.1/@ownedElement.5"/>
+  </mapping:TransformationTrace>
+  <mapping:TransformationTrace name="trace10-K5" timestamp="2026-10-22T00:00:00Z" inputs="/58/@element.8" produced="/65"/>
+  <mapping:TransformationTrace name="trace12-K6" timestamp="2026-10-22T00:00:00Z" inputs="/58/@element.10" produced="/66">
+    <outputs xsi:type="Olap:MemberSelection" href="cas-k2md-cwm.xmi#/1/@dimension.0/@memberSelection.3"/>
+  </mapping:TransformationTrace>
+</xmi:XMI>

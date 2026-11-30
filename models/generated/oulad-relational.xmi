@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Relational:Catalog xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Relational="Relational" name="oulad" defaultCharacterSetName="" defaultCollationName="">
+  <ownedElement xsi:type="Relational:Schema" name="PUBLIC">
+    <ownedElement xsi:type="Relational:Table" name="Module" isAbstract="false" isTemporary="false" isSystem="false">
+      <ownedElement xsi:type="Relational:PrimaryKey" name="CONSTRAINT_8" feature="//@ownedElement.0/@ownedElement.0/@feature.0" keyRelationship="//@ownedElement.0/@ownedElement.2/@ownedElement.1" deferrability="notDeferrable"/>
+      <feature xsi:type="Relational:Column" name="code_module" type="//@ownedElement.0/@ownedElement.8" length="10" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="programme" type="//@ownedElement.0/@ownedElement.8" length="10" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="domaine" type="//@ownedElement.0/@ownedElement.8" length="10" collationName="" characterSetName=""/>
+    </ownedElement>
+    <ownedElement xsi:type="Relational:Table" name="assessments" isAbstract="false" isTemporary="false" isSystem="false">
+      <ownedElement xsi:type="Relational:PrimaryKey" name="CONSTRAINT_4" feature="//@ownedElement.0/@ownedElement.1/@feature.0" keyRelationship="//@ownedElement.0/@ownedElement.3/@ownedElement.1" deferrability="notDeferrable"/>
+      <ownedElement xsi:type="Relational:ForeignKey" name="CONSTRAINT_4C1" feature="//@ownedElement.0/@ownedElement.1/@feature.1 //@ownedElement.0/@ownedElement.1/@feature.2" uniqueKey="//@ownedElement.0/@ownedElement.2/@ownedElement.0" deleteRule="importedKeyRestrict" updateRule="importedKeyRestrict" deferrability="notDeferrable"/>
+      <ownedElement xsi:type="Relational:CheckConstraint" name="CONSTRAINT_4C" constrainedElement="//@ownedElement.0/@ownedElement.1/@feature.5" deferrability="notDeferrable">
+        <body body="&quot;weight&quot; BETWEEN 0 AND 100" language="SQL"/>
+      </ownedElement>
+      <feature xsi:type="Relational:Column" name="id_assessment" type="//@ownedElement.0/@ownedElement.9" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="code_module" type="//@ownedElement.0/@ownedElement.8" length="10" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="code_presentation" type="//@ownedElement.0/@ownedElement.8" length="10" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="assessment_type" type="//@ownedElement.0/@ownedElement.8" length="10" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="date" type="//@ownedElement.0/@ownedElement.9" isNullable="columnNullable" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="weight" constraint="//@ownedElement.0/@ownedElement.1/@ownedElement.2" type="//@ownedElement.0/@ownedElement.10" precision="5" scale="2" collationName="" characterSetName=""/>
+    </ownedElement>
+    <ownedElement xsi:type="Relational:Table" name="courses" isAbstract="false" isTemporary="false" isSystem="false">
+      <ownedElement xsi:type="Relational:PrimaryKey" name="CONSTRAINT_39" feature="//@ownedElement.0/@ownedElement.2/@feature.0 //@ownedElement.0/@ownedElement.2/@feature.1" keyRelationship="//@ownedElement.0/@ownedElement.1/@ownedElement.1 //@ownedElement.0/@ownedElement.4/@ownedElement.1 //@ownedElement.0/@ownedElement.7/@ownedElement.1" deferrability="notDeferrable"/>
+      <ownedElement xsi:type="Relational:ForeignKey" name="CONSTRAINT_3" feature="//@ownedElement.0/@ownedElement.2/@feature.0" uniqueKey="//@ownedElement.0/@ownedElement.0/@ownedElement.0" deleteRule="importedKeyRestrict" updateRule="importedKeyRestrict" deferrability="notDeferrable"/>
+      <feature xsi:type="Relational:Column" name="code_module" type="//@ownedElement.0/@ownedElement.8" length="10" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="code_presentation" type="//@ownedElement.0/@ownedElement.8" length="10" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="module_presentation_length" type="//@ownedElement.0/@ownedElement.9" collationName="" characterSetName=""/>
+    </ownedElement>
+    <ownedElement xsi:type="Relational:Table" name="studentAssessment" isAbstract="false" isTemporary="false" isSystem="false">
+      <ownedElement xsi:type="Relational:PrimaryKey" name="CONSTRAINT_931E" feature="//@ownedElement.0/@ownedElement.3/@feature.0 //@ownedElement.0/@ownedElement.3/@feature.1" deferrability="notDeferrable"/>
+      <ownedElement xsi:type="Relational:ForeignKey" name="CONSTRAINT_9" feature="//@ownedElement.0/@ownedElement.3/@feature.0" uniqueKey="//@ownedElement.0/@ownedElement.1/@ownedElement.0" deleteRule="importedKeyRestrict" updateRule="importedKeyRestrict" deferrability="notDeferrable"/>
+      <ownedElement xsi:type="Relational:CheckConstraint" name="CONSTRAINT_93" constrainedElement="//@ownedElement.0/@ownedElement.3/@feature.3" deferrability="notDeferrable">
+        <body body="&quot;is_banked&quot; IN(0, 1)" language="SQL"/>
+      </ownedElement>
+      <ownedElement xsi:type="Relational:CheckConstraint" name="CONSTRAINT_931" constrainedElement="//@ownedElement.0/@ownedElement.3/@feature.4" deferrability="notDeferrable">
+        <body body="&quot;score&quot; BETWEEN 0 AND 100" language="SQL"/>
+      </ownedElement>
+      <feature xsi:type="Relational:Column" name="id_assessment" type="//@ownedElement.0/@ownedElement.9" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="id_student" type="//@ownedElement.0/@ownedElement.9" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="date_submitted" type="//@ownedElement.0/@ownedElement.9" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="is_banked" constraint="//@ownedElement.0/@ownedElement.3/@ownedElement.2" type="//@ownedElement.0/@ownedElement.9" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="score" constraint="//@ownedElement.0/@ownedElement.3/@ownedElement.3" type="//@ownedElement.0/@ownedElement.9" isNullable="columnNullable" collationName="" characterSetName=""/>
+    </ownedElement>
+    <ownedElement xsi:type="Relational:Table" name="studentInfo" isAbstract="false" isTemporary="false" isSystem="false">
+      <ownedElement xsi:type="Relational:PrimaryKey" name="CONSTRAINT_8C" feature="//@ownedElement.0/@ownedElement.4/@feature.0 //@ownedElement.0/@ownedElement.4/@feature.1 //@ownedElement.0/@ownedElement.4/@feature.2" keyRelationship="//@ownedElement.0/@ownedElement.5/@ownedElement.1 //@ownedElement.0/@ownedElement.6/@ownedElement.0" deferrability="notDeferrable"/>
+      <ownedElement xsi:type="Relational:ForeignKey" name="CONSTRAINT_8C4" feature="//@ownedElement.0/@ownedElement.4/@feature.0 //@ownedElement.0/@ownedElement.4/@feature.1" uniqueKey="//@ownedElement.0/@ownedElement.2/@ownedElement.0" deleteRule="importedKeyRestrict" updateRule="importedKeyRestrict" deferrability="notDeferrable"/>
+      <feature xsi:type="Relational:Column" name="code_module" type="//@ownedElement.0/@ownedElement.8" length="10" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="code_presentation" type="//@ownedElement.0/@ownedElement.8" length="10" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="id_student" type="//@ownedElement.0/@ownedElement.9" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="gender" type="//@ownedElement.0/@ownedElement.8" length="1" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="region" type="//@ownedElement.0/@ownedElement.8" length="50" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="highest_education" type="//@ownedElement.0/@ownedElement.8" length="50" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="imd_band" type="//@ownedElement.0/@ownedElement.8" isNullable="columnNullable" length="10" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="age_band" type="//@ownedElement.0/@ownedElement.8" length="10" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="num_of_prev_attempts" type="//@ownedElement.0/@ownedElement.9" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="studied_credits" type="//@ownedElement.0/@ownedElement.9" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="disability" type="//@ownedElement.0/@ownedElement.8" length="1" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="final_result" type="//@ownedElement.0/@ownedElement.8" length="15" collationName="" characterSetName=""/>
+    </ownedElement>
+    <ownedElement xsi:type="Relational:Table" name="studentRegistration" isAbstract="false" isTemporary="false" isSystem="false">
+      <ownedElement xsi:type="Relational:PrimaryKey" name="CONSTRAINT_B" feature="//@ownedElement.0/@ownedElement.5/@feature.0 //@ownedElement.0/@ownedElement.5/@feature.1 //@ownedElement.0/@ownedElement.5/@feature.2" deferrability="notDeferrable"/>
+      <ownedElement xsi:type="Relational:ForeignKey" name="CONSTRAINT_BD" feature="//@ownedElement.0/@ownedElement.5/@feature.0 //@ownedElement.0/@ownedElement.5/@feature.1 //@ownedElement.0/@ownedElement.5/@feature.2" uniqueKey="//@ownedElement.0/@ownedElement.4/@ownedElement.0" deleteRule="importedKeyRestrict" updateRule="importedKeyRestrict" deferrability="notDeferrable"/>
+      <feature xsi:type="Relational:Column" name="code_module" type="//@ownedElement.0/@ownedElement.8" length="10" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="code_presentation" type="//@ownedElement.0/@ownedElement.8" length="10" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="id_student" type="//@ownedElement.0/@ownedElement.9" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="date_registration" type="//@ownedElement.0/@ownedElement.9" isNullable="columnNullable" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="date_unregistration" type="//@ownedElement.0/@ownedElement.9" isNullable="columnNullable" collationName="" characterSetName=""/>
+    </ownedElement>
+    <ownedElement xsi:type="Relational:Table" name="studentVle" isAbstract="false" isTemporary="false" isSystem="false">
+      <ownedElement xsi:type="Relational:ForeignKey" name="CONSTRAINT_C2" feature="//@ownedElement.0/@ownedElement.6/@feature.0 //@ownedElement.0/@ownedElement.6/@feature.1 //@ownedElement.0/@ownedElement.6/@feature.2" uniqueKey="//@ownedElement.0/@ownedElement.4/@ownedElement.0" deleteRule="importedKeyRestrict" updateRule="importedKeyRestrict" deferrability="notDeferrable"/>
+      <ownedElement xsi:type="Relational:ForeignKey" name="CONSTRAINT_C" feature="//@ownedElement.0/@ownedElement.6/@feature.3" uniqueKey="//@ownedElement.0/@ownedElement.7/@ownedElement.0" deleteRule="importedKeyRestrict" updateRule="importedKeyRestrict" deferrability="notDeferrable"/>
+      <feature xsi:type="Relational:Column" name="code_module" type="//@ownedElement.0/@ownedElement.8" length="10" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="code_presentation" type="//@ownedElement.0/@ownedElement.8" length="10" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="id_student" type="//@ownedElement.0/@ownedElement.9" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="id_site" type="//@ownedElement.0/@ownedElement.9" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="date" type="//@ownedElement.0/@ownedElement.9" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="sum_click" type="//@ownedElement.0/@ownedElement.9" collationName="" characterSetName=""/>
+    </ownedElement>
+    <ownedElement xsi:type="Relational:Table" name="vle" isAbstract="false" isTemporary="false" isSystem="false">
+      <ownedElement xsi:type="Relational:PrimaryKey" name="CONSTRAINT_1" feature="//@ownedElement.0/@ownedElement.7/@feature.0" keyRelationship="//@ownedElement.0/@ownedElement.6/@ownedElement.1" deferrability="notDeferrable"/>
+      <ownedElement xsi:type="Relational:ForeignKey" name="CONSTRAINT_1C" feature="//@ownedElement.0/@ownedElement.7/@feature.1 //@ownedElement.0/@ownedElement.7/@feature.2" uniqueKey="//@ownedElement.0/@ownedElement.2/@ownedElement.0" deleteRule="importedKeyRestrict" updateRule="importedKeyRestrict" deferrability="notDeferrable"/>
+      <feature xsi:type="Relational:Column" name="id_site" type="//@ownedElement.0/@ownedElement.9" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="code_module" type="//@ownedElement.0/@ownedElement.8" length="10" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="code_presentation" type="//@ownedElement.0/@ownedElement.8" length="10" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="activity_type" type="//@ownedElement.0/@ownedElement.8" length="20" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="week_from" type="//@ownedElement.0/@ownedElement.9" isNullable="columnNullable" collationName="" characterSetName=""/>
+      <feature xsi:type="Relational:Column" name="week_to" type="//@ownedElement.0/@ownedElement.9" isNullable="columnNullable" collationName="" characterSetName=""/>
+    </ownedElement>
+    <ownedElement xsi:type="Relational:SQLSimpleType" name="CHARACTER VARYING" isAbstract="false" typeNumber="12"/>
+    <ownedElement xsi:type="Relational:SQLSimpleType" name="INTEGER" isAbstract="false" typeNumber="4"/>
+    <ownedElement xsi:type="Relational:SQLSimpleType" name="DECIMAL" isAbstract="false" typeNumber="3"/>
+  </ownedElement>
+</Relational:Catalog>

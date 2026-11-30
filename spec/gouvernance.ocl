@@ -1,0 +1,49 @@
+-- Invariants des codes 6.1 [ocl-configuration] et 6.2 [ocl-decision] du chapitre 6.
+-- Copie exacte du texte de la thèse (31/10/2026). Adapter les noms à la conversion Ecore
+-- (leçons D-20, D2-1, D2-9) dans une version « adaptée », comme en E1.3 et E2.1.
+
+context Reinjection::ReinjectionPolicy inv bornes:
+  0 <= self.rejectThreshold and self.rejectThreshold <= self.acceptThreshold
+  and self.acceptThreshold <= 1
+  and self.stabilityThreshold >= 1 and self.window >= 1
+
+context Reinjection::GovernancePolicy inv parametres:
+  self.criteria->forAll(c | c.weight >= 0)
+  and (self.criteria->collect(c | c.weight)->sum() - 1.0).abs() < 1.0e-9
+  and self.criteria->isUnique(c | c.kind)
+  and 0 < self.driftDiscount and self.driftDiscount <= self.discount
+  and self.discount <= 1
+  and 0 < self.admissibilityThreshold and self.admissibilityThreshold <= 1
+  and self.budget > 0
+
+context Reinjection::LearningConfiguration
+  inv uneParCycle:
+    Reinjection::LearningConfiguration.allInstances()->isUnique(c | c.cycle)
+  inv politiqueParDefaut:
+    self.policies->select(p | p.family->isEmpty())->size() = 1
+    and self.policies->select(p | p.family->notEmpty())->isUnique(p | p.family)
+
+context Reinjection::ReinjectionDecision inv connexionCausale:
+  let conf : Set(Reinjection::LearningConfiguration) =
+        Reinjection::LearningConfiguration.allInstances()
+          ->select(c | c.cycle = self.cycle)
+  in conf->forAll(c |
+       c.policies->includes(self.policy)
+       and (self.knowledge.provenance.cycle = self.cycle implies
+            c.strategies->exists(s |
+              s.model = self.knowledge.provenance.strategy)))
+context Reinjection::GovernanceDecision inv coherenceDecision:
+  self.observed.cycle = self.cycle
+  and self.chosen.cycle = self.cycle + 1
+  and self.chosen.governance = self.observed.governance
+  and self.chosen.strategies =
+        self.scores->select(sc | sc.selected)->collect(sc | sc.strategy)->asSet()
+  and self.scores->forAll(sc | sc.selected implies sc.admissible)
+  and self.evaluations->forAll(e | e.cycle = self.cycle)
+  and self.evaluations->collect(e | e.strategy)->asSet() = self.observed.strategies
+
+context Reinjection::LearningConfiguration inv origine:
+  let premier : Integer = Reinjection::LearningConfiguration.allInstances()
+                            ->collect(c | c.cycle)->min()
+  in self.cycle > premier implies
+       Reinjection::GovernanceDecision.allInstances()->one(d | d.chosen = self)

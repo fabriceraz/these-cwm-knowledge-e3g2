@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:acquiredExplicit="http://www.univ-fianarantsoa.mg/these/cwmk/AcquiredExplicit" xmlns:ontology="http://www.univ-fianarantsoa.mg/these/cwmk/Ontology">
+  <ontology:Ontology name="S18" uri="http://www.univ-fianarantsoa.mg/these/e14/synth/S18">
+    <element xsi:type="ontology:AtomicClass" name="A" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#A"/>
+    <element xsi:type="ontology:AnnotationProperty" name="comment" uri="http://www.w3.org/2000/01/rdf-schema#comment"/>
+    <element xsi:type="ontology:Datatype" name="string" uri="http://www.w3.org/2001/XMLSchema#string"/>
+    <annotation name="ann1" subject="/0/@element.0" property="/0/@element.1">
+      <value name="lit2" lexicalForm="note" datatype="/0/@element.2"/>
+    </annotation>
+  </ontology:Ontology>
+  <acquiredExplicit:ExplicitKnowledge name="explicite-S18" source="OWL : http://www.univ-fianarantsoa.mg/these/e14/synth/S18"/>
+</xmi:XMI>

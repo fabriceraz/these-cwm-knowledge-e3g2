@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Relational:Catalog xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:Olap="Olap" xmlns:Relational="Relational" name="temoin" defaultCharacterSetName="" defaultCollationName="">
+  <ownedElement xsi:type="Relational:Schema" name="PUBLIC">
+    <ownedElement xsi:type="Relational:Table" name="T" isAbstract="false" isTemporary="false" isSystem="false">
+      <ownedElement xsi:type="Relational:ForeignKey" name="fk_sans_cle" feature="//@ownedElement.0/@ownedElement.0/@feature.0" deferrability="notDeferrable"/>
+      <feature xsi:type="Relational:Column" name="c" type="//@ownedElement.0/@ownedElement.1" isNullable="columnNullable" collationName="" characterSetName=""/>
+    </ownedElement>
+    <ownedElement xsi:type="Relational:SQLSimpleType" name="INTEGER" isAbstract="false"/>
+    <ownedElement xsi:type="Olap:Dimension" name="SansSchema" isAbstract="false" isTime="false" isMeasure="false"/>
+  </ownedElement>
+</Relational:Catalog>

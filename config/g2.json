@@ -1,0 +1,160 @@
+{
+  "delai": 3,
+  "w_val": 0.3,
+  "seuilsParFamille": {
+    "assertion": [
+      [
+        0.41,
+        0.71
+      ],
+      [
+        0.41,
+        0.76
+      ],
+      [
+        0.51,
+        0.81
+      ]
+    ],
+    "correspondence": [
+      [
+        0.45,
+        0.75
+      ],
+      [
+        0.45,
+        0.8
+      ],
+      [
+        0.55,
+        0.85
+      ]
+    ],
+    "logical": [
+      [
+        0.36,
+        0.66
+      ],
+      [
+        0.36,
+        0.71
+      ],
+      [
+        0.46,
+        0.76
+      ]
+    ],
+    "statistical": [
+      [
+        0.6,
+        0.9
+      ],
+      [
+        0.6,
+        0.95
+      ],
+      [
+        0.7,
+        1.0
+      ]
+    ],
+    "structural": [
+      [
+        0.17,
+        0.47
+      ],
+      [
+        0.17,
+        0.52
+      ],
+      [
+        0.27,
+        0.57
+      ]
+    ]
+  },
+  "qMinParFamille": {
+    "assertion": 0.41,
+    "correspondence": 0.45,
+    "logical": 0.36,
+    "statistical": 0.6,
+    "structural": 0.17
+  },
+  "coutApprentissage": 2.5533985708693778e-06,
+  "coutTest": 6.532390681005587,
+  "coutJustification": 65.32390681005587,
+  "attributsLus": {
+    "s1a": 7,
+    "s1b": 4,
+    "s2": 12,
+    "s3": 12,
+    "s4a": 2,
+    "s4b": 2,
+    "s5": 0.01,
+    "s6a": 11,
+    "s6b": 10
+  },
+  "cibles": [
+    "EtudiantASuivre",
+    "EtudiantActif",
+    "EvaluationEchouee",
+    "EnAbandon",
+    "Diplome",
+    "Module",
+    "Programme",
+    "Decrocheur"
+  ],
+  "ciblesConcepts": {
+    "PreditARisque": [
+      "EtudiantASuivre"
+    ],
+    "PreditReussite": [
+      "Diplome"
+    ],
+    "EtudiantEnDifficulte": [
+      "EtudiantASuivre"
+    ]
+  },
+  "ciblesConceptsV2": {
+    "PreditARisque": [
+      "EtudiantASuivre"
+    ],
+    "EtudiantEnDifficulte": [
+      "EtudiantASuivre"
+    ]
+  },
+  "seuilValidite": 0.66,
+  "coutAPriori": {
+    "s1a": 24.8453,
+    "s1b": 7.5483,
+    "s2": 11.2131,
+    "s3": 0.5979,
+    "s4a": 2.5493,
+    "s4b": 2.5493,
+    "s5": 17.148,
+    "s6a": 20.9618,
+    "s6b": 20.912
+  },
+  "budget": 449.9713,
+  "e3g2": {
+    "source": "results/G2/E3G2-reglage.json (pilote S0-M0-g0 sur 2013, commit f027ba6) ; décision de l'auteur du 08/11/2026 : « Oui, clé propre » ; lue seulement sous le lot G (D5-28)",
+    "sourceSha256": "8e8915161ad510c41e3d5f4b2ffb3700b26bd4c5a740be9757f138243c35f18d",
+    "coutApprentissage": 3.3005720259637484e-06,
+    "coutTest": 0.3337654350769231,
+    "coutJustification": 3.3376543507692307,
+    "coutAPriori": {
+      "s1a": 0.4509,
+      "s1b": 0.2576,
+      "s2": 1.3153,
+      "s3": 0.7729,
+      "s4a": 0.254,
+      "s4b": 0.254,
+      "s5": 0.8768,
+      "s6a": 3.7124,
+      "s6b": 3.648
+    },
+    "budget": 12.3768,
+    "budgetSource": "results/G2/E3G2-reglage-maintenance.json : terme de maintenance mesuré sur les runs M4 du premier essai à blanc d'E3G2 (D5-29)",
+    "budgetSourceSha256": "3bff4fbd2da738dd74958cc8f363cc1c0d622c17ab8bfc3f62edf5b0df4e3bba"
+  }
+}

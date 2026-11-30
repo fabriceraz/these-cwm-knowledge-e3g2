@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:acquiredExplicit="http://www.univ-fianarantsoa.mg/these/cwmk/AcquiredExplicit" xmlns:dL="http://www.univ-fianarantsoa.mg/these/cwmk/DL" xmlns:ontology="http://www.univ-fianarantsoa.mg/these/cwmk/Ontology">
+  <ontology:Ontology name="education" uri="http://fianarantsoa.mg/these/education">
+    <element xsi:type="ontology:AtomicClass" name="Etudiant" uri="http://fianarantsoa.mg/these/education#Etudiant"/>
+    <element xsi:type="ontology:Individual" name="ev5" uri="http://fianarantsoa.mg/these/education#ev5"/>
+    <element xsi:type="ontology:AtomicClass" name="EvaluationEchouee" uri="http://fianarantsoa.mg/these/education#EvaluationEchouee"/>
+    <element xsi:type="ontology:ObjectProperty" name="rattacheA" uri="http://fianarantsoa.mg/these/education#rattacheA"/>
+    <element xsi:type="ontology:ObjectProperty" name="aActivite" uri="http://fianarantsoa.mg/these/education#aActivite"/>
+    <element xsi:type="ontology:Individual" name="e1042" uri="http://fianarantsoa.mg/these/education#e1042"/>
+    <element xsi:type="ontology:AtomicClass" name="EtudiantASuivre" uri="http://fianarantsoa.mg/these/education#EtudiantASuivre"/>
+    <element xsi:type="ontology:DataTypeProperty" name="note" uri="http://fianarantsoa.mg/these/education#note"/>
+    <element xsi:type="ontology:ObjectProperty" name="releveDe" uri="http://fianarantsoa.mg/these/education#releveDe"/>
+    <element xsi:type="ontology:AtomicClass" name="EtudiantActif" uri="http://fianarantsoa.mg/these/education#EtudiantActif"/>
+    <element xsi:type="ontology:AtomicClass" name="Domaine" uri="http://fianarantsoa.mg/these/education#Domaine"/>
+    <element xsi:type="ontology:AtomicClass" name="EnAbandon" uri="http://fianarantsoa.mg/these/education#EnAbandon"/>
+    <element xsi:type="ontology:AtomicClass" name="Evaluation" uri="http://fianarantsoa.mg/these/education#Evaluation"/>
+    <element xsi:type="ontology:AtomicClass" name="Module" uri="http://fianarantsoa.mg/these/education#Module"/>
+    <element xsi:type="ontology:ObjectProperty" name="aPasse" uri="http://fianarantsoa.mg/these/education#aPasse"/>
+    <element xsi:type="ontology:AtomicClass" name="Activite" uri="http://fianarantsoa.mg/these/education#Activite"/>
+    <element xsi:type="ontology:Individual" name="act77" uri="http://fianarantsoa.mg/these/education#act77"/>
+    <element xsi:type="ontology:AtomicClass" name="Programme" uri="http://fianarantsoa.mg/these/education#Programme"/>
+    <element xsi:type="ontology:AtomicClass" name="Diplome" uri="http://fianarantsoa.mg/these/education#Diplome"/>
+    <element xsi:type="ontology:AtomicClass" name="ProgrammeBidisciplinaire" uri="http://fianarantsoa.mg/these/education#ProgrammeBidisciplinaire"/>
+    <element xsi:type="ontology:AtomicClass" name="SciencesSociales" uri="http://fianarantsoa.mg/these/education#SciencesSociales"/>
+    <element xsi:type="ontology:AtomicClass" name="STEM" uri="http://fianarantsoa.mg/these/education#STEM"/>
+    <element xsi:type="dL:ObjectPropertyAssertion" name="ax1-ObjectPropertyAssertion" subject="/0/@element.5" property="/0/@element.4" object="/0/@element.16"/>
+    <element xsi:type="dL:ObjectPropertyAssertion" name="ax2-ObjectPropertyAssertion" subject="/0/@element.5" property="/0/@element.14" object="/0/@element.1"/>
+    <element xsi:type="dL:SubClassOf" name="ax3-SubClassOf" subClass="/0/@element.19" superClass="/0/@element.17"/>
+    <element xsi:type="dL:SubClassOf" name="ax4-SubClassOf" subClass="/0/@element.2" superClass="/0/@element.12"/>
+    <element xsi:type="ontology:Intersection" name="ce5-Intersection" operand="/0/@element.27 /0/@element.28"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce6-SomeValuesFrom" onProperty="/0/@element.3" someValuesFrom="/0/@element.21"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce7-SomeValuesFrom" onProperty="/0/@element.3" someValuesFrom="/0/@element.20"/>
+    <element xsi:type="dL:SubClassOf" name="ax8-SubClassOf" subClass="/0/@element.19" superClass="/0/@element.26"/>
+    <element xsi:type="dL:SubClassOf" name="ax9-SubClassOf" subClass="/0/@element.21" superClass="/0/@element.10"/>
+    <element xsi:type="ontology:Intersection" name="ce10-Intersection" operand="/0/@element.9 /0/@element.32"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce11-SomeValuesFrom" onProperty="/0/@element.14" someValuesFrom="/0/@element.2"/>
+    <element xsi:type="dL:SubClassOf" name="ax12-SubClassOf" subClass="/0/@element.31" superClass="/0/@element.6"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce13-SomeValuesFrom" onProperty="/0/@element.8" someValuesFrom="/0/@element.17"/>
+    <element xsi:type="dL:SubClassOf" name="ax14-SubClassOf" subClass="/0/@element.13" superClass="/0/@element.34"/>
+    <element xsi:type="dL:SubClassOf" name="ax15-SubClassOf" subClass="/0/@element.20" superClass="/0/@element.10"/>
+    <element xsi:type="ontology:Intersection" name="ce16-Intersection" operand="/0/@element.0 /0/@element.38"/>
+    <element xsi:type="ontology:SomeValuesFrom" name="ce17-SomeValuesFrom" onProperty="/0/@element.4" someValuesFrom="/0/@element.15"/>
+    <element xsi:type="dL:EquivalentClasses" name="ax18-EquivalentClasses" classes="/0/@element.9 /0/@element.37"/>
+    <element xsi:type="dL:ClassAssertion" name="ax19-ClassAssertion" individual="/0/@element.5" type="/0/@element.0"/>
+    <element xsi:type="dL:ClassAssertion" name="ax20-ClassAssertion" individual="/0/@element.16" type="/0/@element.15"/>
+    <element xsi:type="dL:ClassAssertion" name="ax21-ClassAssertion" individual="/0/@element.1" type="/0/@element.2"/>
+    <element xsi:type="ontology:AtomicClass" name="Thing" uri="http://www.w3.org/2002/07/owl#Thing"/>
+    <element xsi:type="ontology:Datatype" name="decimal" uri="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <element xsi:type="ontology:DatatypeRestriction" name="ce22-DatatypeRestriction" onDatatype="/0/@element.44">
+      <facet name="facet23" facet="http://www.w3.org/2001/XMLSchema#minInclusive">
+        <value name="lit24" lexicalForm="0" datatype="/0/@element.44"/>
+      </facet>
+      <facet name="facet25" facet="http://www.w3.org/2001/XMLSchema#maxInclusive">
+        <value name="lit26" lexicalForm="20" datatype="/0/@element.44"/>
+      </facet>
+    </element>
+    <element xsi:type="ontology:AllValuesFrom" name="ce27-AllValuesFrom" onProperty="/0/@element.7" allValuesFrom="/0/@element.45"/>
+    <element xsi:type="dL:SubClassOf" name="ax28-SubClassOf" subClass="/0/@element.43" superClass="/0/@element.46"/>
+    <element xsi:type="dL:DisjointClasses" name="ax29-DisjointClasses" classes="/0/@element.18 /0/@element.11"/>
+    <element xsi:type="dL:DisjointClasses" name="ax30-DisjointClasses" classes="/0/@element.21 /0/@element.20"/>
+  </ontology:Ontology>
+  <acquiredExplicit:ExplicitKnowledge name="explicite-education" content="/0/@element.22 /0/@element.23 /0/@element.24 /0/@element.25 /0/@element.29 /0/@element.30 /0/@element.33 /0/@element.35 /0/@element.36 /0/@element.39 /0/@element.40 /0/@element.41 /0/@element.42 /0/@element.47 /0/@element.48 /0/@element.49" source="OWL : http://fianarantsoa.mg/these/education"/>
+</xmi:XMI>

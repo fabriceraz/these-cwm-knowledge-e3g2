@@ -1,0 +1,105 @@
+{
+  "experience": "E3G2-reglage-maintenance (D5-29)",
+  "date": "2026-11-08T10:06:07+03:00",
+  "commit": "a1b65ff4a6a77924373e18364e6e6e7d8fba2119",
+  "script": "scripts/g2_pilote.py maintenance-e3g2",
+  "python": "3.14.0",
+  "decision": "auteur, 08/11/2026 : « Oui, les trois » (K3-budget compte la maintenance ; terme de maintenance de B mesuré sous M4)",
+  "regle": "B = 0,4 × Σ coûts a priori + maintenance moyenne par cycle (G2.5) ; M_t = a_V · tests + a_J · justifications",
+  "iteration": "une seule : runs joués sous l'ancien B, sans recherche de point fixe ; la règle n'est pas changée pour faire passer K3-budget",
+  "coefficients": {
+    "coutTest": 0.3337654350769231,
+    "coutJustification": 3.3376543507692307
+  },
+  "sommeCoutsAPriori": 11.5419,
+  "maintenancePiloteM0": 6.299822587076923,
+  "maintenanceMoyenneM4": 7.760046365538462,
+  "budgetAvant": 10.9166,
+  "budget": 12.3768,
+  "runs": [
+    {
+      "run": "results/G2/E3G2-blanc/M4/S0-M4-g0.json",
+      "sha256": "3b7840c492a2399ea3e0159e9051bffa9e0d9ac197bf7297dc43318246cc7295",
+      "gitCommit": "be5ad3d164297cee2f44b39895e2ee2abbfccd62",
+      "gitWorkingTreeModified": false,
+      "maintenanceParCycle": [
+        0.3337654350769231,
+        13.016851968,
+        15.353210013538462,
+        5.006481526153846,
+        5.006481526153846,
+        3.0038889156923076,
+        7.009074136615385,
+        12.349321097846154
+      ],
+      "testsParCycle": [
+        1,
+        39,
+        46,
+        15,
+        15,
+        9,
+        21,
+        37
+      ],
+      "justificationsParCycle": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "moyenne": 7.634884327384615,
+      "cyclesOuMaintenanceDepasseB": [
+        2,
+        3,
+        8
+      ]
+    },
+    {
+      "run": "results/G2/E3G2-blanc/M4/S0-M4-g1.json",
+      "sha256": "93d0a4d48c0573e83a0e426593ea444483d0fff0d62ca1da81602c564110aac5",
+      "gitCommit": "be5ad3d164297cee2f44b39895e2ee2abbfccd62",
+      "gitWorkingTreeModified": false,
+      "maintenanceParCycle": [
+        0.3337654350769231,
+        13.016851968,
+        15.353210013538462,
+        5.006481526153846,
+        5.006481526153846,
+        3.0038889156923076,
+        7.009074136615385,
+        14.351913708307693
+      ],
+      "testsParCycle": [
+        1,
+        39,
+        46,
+        15,
+        15,
+        9,
+        21,
+        43
+      ],
+      "justificationsParCycle": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "moyenne": 7.885208403692308,
+      "cyclesOuMaintenanceDepasseB": [
+        2,
+        3,
+        8
+      ]
+    }
+  ]
+}

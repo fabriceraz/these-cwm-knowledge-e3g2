@@ -1,0 +1,32 @@
+// Variantes de M4 pour E3.4 (docs/E3-protocole.md ; plan, § 5, E3.8b et E3.8c), fixées avant toute exécution
+// d'E3.4 (D3-23 : les grilles de poids et de facteurs d'actualisation manquaient aux critères gelés). Chaque variante
+// part de la politique de config/gouvernance-e3.json et n'en change que ce qui est indiqué. Poids mis à zéro : les
+// autres sont renormalisés pour garder Σ w = 1 (éq. 6.6).
+{
+  "scenarios": ["S0", "S2", "S4"],
+  "graines": [0, 1, 2, 3, 4],
+  "variantes": {
+    "Acoh":  { "description": "sans C_coh (kit) : w_coh = 0 et η_coh = 0", "poidsZero": ["coherence"], "etaCoh": 0.0 },
+    "Aeta":  { "description": "η_coh = 0 seul (E3.8c)", "etaCoh": 0.0 },
+    "Awcoh": { "description": "w_coh = 0 seul (E3.8c)", "poidsZero": ["coherence"] },
+    "Astab": { "description": "sans C_stab : w_stab = 0", "poidsZero": ["stabilite"] },
+    "Acout": { "description": "sans coût : w_cost = 0", "poidsZero": ["cout"] },
+    "Acapt": { "description": "sans capteur : λ = 0, γ constant = γ_nom", "lambda": 0.0, "gammaBas": 0.9 },
+    "Aregl": { "description": "sans réglage des seuils : position fixe (θ0)", "reglage": false },
+    "Aobs":  { "description": "sans compteurs observants (décompte du chapitre 5)", "observants": false },
+    "Xi0":   { "description": "ξ = 0 : exploitation pure après l'amorçage (E3.8b)", "xi": 0.0 },
+    "Xi005": { "description": "ξ = 0,005 (E3.8b)", "xi": 0.005 },
+    "Xi08":  { "description": "ξ = 0,08 (E3.8b)", "xi": 0.08 },
+    "VdL":   { "description": "V-δL : δ maintenu pendant L cycles (section 6.6.3)", "deltaL": true },
+    "Vcib":  { "description": "V-ciblé : γ_bas pour les seules stratégies qui concernent un concept signalé (section 6.6.3)", "oubliCible": true },
+    "W1": { "description": "poids égaux", "poids": [0.25, 0.25, 0.25, 0.25] },
+    "W2": { "description": "cohérence dominante", "poids": [0.55, 0.15, 0.15, 0.15] },
+    "W3": { "description": "couverture dominante", "poids": [0.15, 0.55, 0.15, 0.15] },
+    "W4": { "description": "stabilité dominante", "poids": [0.15, 0.15, 0.55, 0.15] },
+    "W5": { "description": "coût dominant", "poids": [0.15, 0.15, 0.15, 0.55] },
+    "G1": { "description": "sans oubli : γ_nom = γ_bas = 1", "gammaNom": 1.0, "gammaBas": 1.0 },
+    "G2": { "description": "oubli fort : (0,8 ; 0,5)", "gammaNom": 0.8, "gammaBas": 0.5 },
+    "G3": { "description": "oubli faible : (0,95 ; 0,8)", "gammaNom": 0.95, "gammaBas": 0.8 },
+    "G4": { "description": "oubli constant, sans accélération : (0,9 ; 0,9)", "gammaNom": 0.9, "gammaBas": 0.9 }
+  }
+}

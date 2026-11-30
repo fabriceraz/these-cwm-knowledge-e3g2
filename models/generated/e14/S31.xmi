@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:acquiredExplicit="http://www.univ-fianarantsoa.mg/these/cwmk/AcquiredExplicit" xmlns:dL="http://www.univ-fianarantsoa.mg/these/cwmk/DL" xmlns:ontology="http://www.univ-fianarantsoa.mg/these/cwmk/Ontology">
+  <ontology:Ontology name="S31" uri="http://www.univ-fianarantsoa.mg/these/e14/synth/S31">
+    <element xsi:type="ontology:AtomicClass" name="A" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#A"/>
+    <element xsi:type="ontology:DataTypeProperty" name="u" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#u"/>
+    <element xsi:type="ontology:CardinalityRestriction" name="ce1-CardinalityRestriction" onProperty="/0/@element.1" kind="max" cardinality="1"/>
+    <element xsi:type="dL:SubClassOf" name="ax2-SubClassOf" subClass="/0/@element.0" superClass="/0/@element.2"/>
+  </ontology:Ontology>
+  <acquiredExplicit:ExplicitKnowledge name="explicite-S31" content="/0/@element.3" source="OWL : http://www.univ-fianarantsoa.mg/these/e14/synth/S31"/>
+</xmi:XMI>

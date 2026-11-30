@@ -1,0 +1,62 @@
+// Paramètres P des stratégies s1 à s6 d'E2 (tableau 5.7, spec/strategies.md), à valider par l'auteur avant le gel
+// des critères (prompt 4). JSON avec commentaires (aucune bibliothèque YAML disponible hors ligne dans la version de
+// Jackson figée par E1). « description » : instance de la spécialisation de Learning::MLModel qui décrit la
+// stratégie dans le référentiel (code 5.1). Graine de chaque exécution : graine maîtresse + 1 000 × cycle + rang.
+{
+  "graineMaitresse": 20261027,
+  "s1": {
+    "description": { "metaclasse": "SemanticDataMining", "reasoningType": "inductive", "produces": ["logical"],
+                     "entryLevel": "tbox", "qualityMeasure": "confiance de la règle", "dataRepresentation": "raw",
+                     "connaissanceDeFond": "concepts réalisés (choix des attributs)" },
+    "supportMin": 0.05,
+    "confianceMin": 0.6,
+    "antecedentMax": 2,
+    "reglesMax": 10,
+    "clicsFaibleMax": 9,
+    "clicsMoyenMax": 49,
+    "consequents": ["premierTMA_echec", "resultat_Fail", "resultat_Withdrawn"]
+  },
+  "s2": {
+    "description": { "metaclasse": "SemanticDataMining", "reasoningType": "inductive", "produces": ["structural"],
+                     "entryLevel": "tbox", "qualityMeasure": "1 - erreur g3", "dataRepresentation": "raw",
+                     "connaissanceDeFond": "domaines des propriétés réalisées (élagage : colonnes réalisées seulement)" },
+    "epsilon": 0.05,
+    "colonnesStudentInfo": ["code_module", "region", "highest_education", "imd_band", "age_band", "disability",
+                            "final_result"]
+  },
+  "s3": {
+    "description": { "metaclasse": "SemanticDataMining", "reasoningType": "inductive", "produces": ["statistical"],
+                     "entryLevel": "metadata", "qualityMeasure": "stabilité de l'estimation entre deux moitiés",
+                     "dataRepresentation": "raw", "connaissanceDeFond": "aucune" },
+    "clicsSemaines1a3Seuil": 30,
+    "echecSeuil": 40
+  },
+  "s4": {
+    "description": { "metaclasse": "LearningEnhancedOntology", "reasoningType": "inductive", "produces": ["logical"],
+                     "entryLevel": "tbox", "qualityMeasure": "précision sur les exemples", "ontologyType": "domain",
+                     "conceptualMapping": false, "connaissanceDeFond": "O^e uniquement" },
+    "nMax": 3,
+    "couvertureMin": 50,
+    "echecSeuil": 40
+  },
+  "s5": {
+    "description": { "metaclasse": "LearningEnhancedOntology", "reasoningType": "inductive", "produces": ["correspondence"],
+                     "entryLevel": "metadata", "qualityMeasure": "similarité cosinus (TF-IDF, n-grammes de caractères)",
+                     "ontologyType": "domain", "conceptualMapping": true, "connaissanceDeFond": "signature de O^e" },
+    "ngramme": 3,
+    "similariteMin": 0.35
+  },
+  "s6": {
+    "description": { "metaclasse": "LearningAndReasoningSystem", "reasoningType": "hybrid", "produces": ["logical"],
+                     "entryLevel": "abox", "qualityMeasure": "1 - score de Brier (part réservée)",
+                     "modelArchitecture": "forêt aléatoire (Smile 3.1.1)", "reasoningMechanism": "hybrid",
+                     "dynamicKnowledgeBase": true, "connaissanceDeFond": "disjonctions de O^e" },
+    "arbres": 100,
+    "mtry": 4,
+    "profondeurMax": 20,
+    "noeudsMax": 500,
+    "tailleNoeud": 5,
+    "partReservee": 0.2,
+    "seuil": 0.5
+  }
+}

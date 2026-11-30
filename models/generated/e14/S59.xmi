@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:acquiredExplicit="http://www.univ-fianarantsoa.mg/these/cwmk/AcquiredExplicit" xmlns:ontology="http://www.univ-fianarantsoa.mg/these/cwmk/Ontology">
+  <ontology:Ontology name="S59" uri="http://www.univ-fianarantsoa.mg/these/e14/synth/S59">
+    <element xsi:type="ontology:Datatype" name="petitEntier" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#petitEntier"/>
+  </ontology:Ontology>
+  <acquiredExplicit:ExplicitKnowledge name="explicite-S59" source="OWL : http://www.univ-fianarantsoa.mg/these/e14/synth/S59"/>
+</xmi:XMI>

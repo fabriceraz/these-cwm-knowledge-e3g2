@@ -1,0 +1,15 @@
+Métamodèle CWM 1.1 (OMG, formal/03-03-02), au format Ecore.
+
+Fichier      : cwm.ecore
+Provenance   : copie sans modification de net.dinkla.mof2ecore/generated/models/cwm.ecore
+               (projet « Eclipse CWM » de Joern Dinkla, 2007-2014, licence EPL 1.0,
+               http://dinkla.net/en/programming/eclipse-cwm.html), obtenu par
+               transformation XSLT (MOF 1.4 -> Ecore) du XMI de la spécification OMG
+               (net.dinkla.mof2ecore/mofmodels/cwm.xml).
+Version      : CWM 1.1 ; la conversion ajoute des classes *_container (racines XMI)
+               qui produisent 43 erreurs de validation Ecore, conservées telles quelles.
+SHA-256      : c3d0660342cabe74a721c87ac1670ad52e8765c3a1884df5ea33d28607e46d8d
+Installé le  : 21/10/2026
+
+LECTURE SEULE (CLAUDE.md, règle 1). Le test CwmSourceIntegrityTest vérifie l'empreinte
+et CwmBaselineSignatureTest la signature canonique (1 359 entrées).

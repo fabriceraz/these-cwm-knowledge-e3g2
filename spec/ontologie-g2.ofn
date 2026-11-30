@@ -1,0 +1,130 @@
+Prefix(:=<http://fianarantsoa.mg/these/education#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+
+# Ontologie du cas d'étude, génération 2. Validée par l'auteur le 05/11/2026 et gelée : toute modification est un écart D5-n (spec/ontologie-g2.sha256).
+# Reprend spec/ontologie-cas-etude.ofn, inchangée, et y ajoute les modules 1 à 5. IRIs sans accents.
+# Un état (EnCours, Terminee, EtudiantInactif...) se comprend dans la fenêtre du cycle, comme l'ABox d'E3.
+
+Ontology(<http://fianarantsoa.mg/these/education>
+
+Declaration(Class(:Etudiant))
+Declaration(Class(:EtudiantActif))
+Declaration(Class(:EtudiantASuivre))
+Declaration(Class(:Activite))
+Declaration(Class(:Evaluation))
+Declaration(Class(:EvaluationEchouee))
+Declaration(Class(:Diplome))
+Declaration(Class(:EnAbandon))
+Declaration(Class(:Module))
+Declaration(Class(:Programme))
+Declaration(Class(:ProgrammeBidisciplinaire))
+Declaration(Class(:Domaine))
+Declaration(Class(:STEM))
+Declaration(Class(:SciencesSociales))
+Declaration(ObjectProperty(:aActivite))
+Declaration(ObjectProperty(:aPasse))
+Declaration(ObjectProperty(:releveDe))
+Declaration(ObjectProperty(:rattacheA))
+Declaration(DataProperty(:note))
+Declaration(NamedIndividual(:e1042))
+Declaration(NamedIndividual(:act77))
+Declaration(NamedIndividual(:ev5))
+
+# --- Génération 1 : axiomes conservés tels quels
+EquivalentClasses(:EtudiantActif ObjectIntersectionOf(:Etudiant ObjectSomeValuesFrom(:aActivite :Activite)))
+SubClassOf(ObjectIntersectionOf(:EtudiantActif ObjectSomeValuesFrom(:aPasse :EvaluationEchouee)) :EtudiantASuivre)
+DisjointClasses(:Diplome :EnAbandon)
+SubClassOf(:Module ObjectSomeValuesFrom(:releveDe :Programme))
+SubClassOf(:EvaluationEchouee :Evaluation)
+SubClassOf(:STEM :Domaine)
+SubClassOf(:SciencesSociales :Domaine)
+DataPropertyRange(:note DatatypeRestriction(xsd:decimal xsd:minInclusive "0"^^xsd:decimal xsd:maxInclusive "20"^^xsd:decimal))
+SubClassOf(:ProgrammeBidisciplinaire :Programme)
+SubClassOf(:ProgrammeBidisciplinaire ObjectIntersectionOf(ObjectSomeValuesFrom(:rattacheA :STEM) ObjectSomeValuesFrom(:rattacheA :SciencesSociales)))
+DisjointClasses(:STEM :SciencesSociales)
+
+# --- Exemple 2.1 (ABox), ignorée par la réinjection
+ClassAssertion(:Etudiant :e1042)
+ObjectPropertyAssertion(:aActivite :e1042 :act77)
+ClassAssertion(:Activite :act77)
+ObjectPropertyAssertion(:aPasse :e1042 :ev5)
+ClassAssertion(:EvaluationEchouee :ev5)
+
+# --- Module 0 : catégories du domaine
+Declaration(ObjectProperty(:suit))
+Declaration(ObjectProperty(:inscritAuProgramme))
+DisjointClasses(:Etudiant :Activite :Evaluation :Module :Programme :Domaine)
+ObjectPropertyDomain(:aActivite :Etudiant)
+ObjectPropertyRange(:aActivite :Activite)
+ObjectPropertyDomain(:aPasse :Etudiant)
+ObjectPropertyRange(:aPasse :Evaluation)
+ObjectPropertyDomain(:releveDe :Module)
+ObjectPropertyRange(:releveDe :Programme)
+ObjectPropertyDomain(:rattacheA :Programme)
+ObjectPropertyRange(:rattacheA :Domaine)
+ObjectPropertyDomain(:suit :Etudiant)
+ObjectPropertyRange(:suit :Module)
+SubObjectPropertyOf(ObjectPropertyChain(:suit :releveDe) :inscritAuProgramme)
+
+# --- Module 1 : cycle de vie de l'inscription
+Declaration(Class(:EnCours))
+Declaration(Class(:Terminee))
+Declaration(Class(:Echec))
+Declaration(Class(:Distinction))
+Declaration(Class(:Reprise))
+SubClassOf(:EnCours :Etudiant)
+SubClassOf(:Terminee :Etudiant)
+DisjointClasses(:EnCours :Terminee)
+DisjointUnion(:Terminee :Diplome :Echec :EnAbandon)
+SubClassOf(:Distinction :Diplome)
+SubClassOf(:Reprise :Etudiant)
+
+# --- Module 2 : évaluations
+Declaration(Class(:Devoir))
+Declaration(Class(:Examen))
+Declaration(Class(:DevoirTuteur))
+Declaration(Class(:DevoirAuto))
+Declaration(Class(:EvaluationReussie))
+Declaration(Class(:EvaluationReportee))
+DisjointUnion(:Evaluation :Devoir :Examen)
+DisjointUnion(:Devoir :DevoirTuteur :DevoirAuto)
+SubClassOf(:EvaluationReussie :Evaluation)
+DisjointClasses(:EvaluationReussie :EvaluationEchouee)
+SubClassOf(:EvaluationReportee :Evaluation)
+
+# --- Module 3 : activité
+Declaration(Class(:Consultation))
+Declaration(Class(:Interaction))
+Declaration(Class(:Collaboration))
+Declaration(Class(:AutoEvaluation))
+Declaration(Class(:ActiviteReguliere))
+Declaration(Class(:EtudiantInactif))
+Declaration(Class(:Decrocheur))
+SubClassOf(:Consultation :Activite)
+SubClassOf(:Interaction :Activite)
+SubClassOf(:Collaboration :Activite)
+SubClassOf(:AutoEvaluation :Activite)
+DisjointClasses(:Consultation :Interaction :Collaboration :AutoEvaluation)
+SubClassOf(:ActiviteReguliere :Activite)
+SubClassOf(:EtudiantInactif :Etudiant)
+DisjointClasses(:EtudiantActif :EtudiantInactif)
+EquivalentClasses(:Decrocheur ObjectIntersectionOf(:EnCours :EtudiantInactif))
+SubClassOf(:Decrocheur :EtudiantASuivre)
+
+# --- Module 4 : profil
+Declaration(Class(:ChargeElevee))
+SubClassOf(:ChargeElevee :Etudiant)
+
+# --- Module 5 : concepts de prédiction, épistémiques ; aucune disjonction avec un état réel
+Declaration(Class(:PreditARisque))
+Declaration(Class(:PreditReussite))
+SubClassOf(:PreditARisque :Etudiant)
+SubClassOf(:PreditReussite :Etudiant)
+DisjointClasses(:PreditARisque :PreditReussite)
+
+# NB : alpha5 = SubClassOf(:Programme ObjectMaxCardinality(1 :rattacheA)) n'est PAS ici.
+# Il est produit par la règle O3 depuis la hiérarchie stricte et doit rendre :ProgrammeBidisciplinaire insatisfiable.
+)

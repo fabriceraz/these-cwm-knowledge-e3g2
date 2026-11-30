@@ -1,0 +1,283 @@
+{
+  "metadata": {
+    "experiment": "E3/phase-0/synthese",
+    "date": "2026-11-01T09:58:41+03:00",
+    "gitCommit": "9ba76ed8bc4269b91991d31103a223efbe58edf9",
+    "gitWorkingTreeModified": false,
+    "source": "results/E3/E3-phase0.json",
+    "sourceCommit": "9ba76ed8bc4269b91991d31103a223efbe58edf9",
+    "note": "estimations de dimensionnement ; aucun verdict d'E3 n'en dépend"
+  },
+  "cycles": 16,
+  "costUnit": "appels au raisonneur (D3-9)",
+  "aprioriCost": {
+    "s1a": {
+      "cyclesWithCandidates": 15,
+      "medianSeconds": 11.0120861,
+      "cycle1Seconds": 0.0033183,
+      "medianCandidates": 7,
+      "medianRows": 32050,
+      "medianReasonerCalls": 14,
+      "meanReasonerCalls": 22.533333333333335,
+      "maxReasonerCalls": 72,
+      "cycle1ReasonerCalls": 0
+    },
+    "s1b": {
+      "cyclesWithCandidates": 15,
+      "medianSeconds": 0.0729834,
+      "cycle1Seconds": 9.39e-05,
+      "medianCandidates": 9,
+      "medianRows": 32050,
+      "medianReasonerCalls": 0,
+      "meanReasonerCalls": 8.533333333333333,
+      "maxReasonerCalls": 62,
+      "cycle1ReasonerCalls": 0
+    },
+    "s2": {
+      "cyclesWithCandidates": 16,
+      "medianSeconds": 0.1491624,
+      "cycle1Seconds": 26.1448097,
+      "medianCandidates": 1.0,
+      "medianRows": 8324.5,
+      "medianReasonerCalls": 0.0,
+      "meanReasonerCalls": 5.0,
+      "maxReasonerCalls": 80,
+      "cycle1ReasonerCalls": 80
+    },
+    "s3": {
+      "cyclesWithCandidates": 16,
+      "medianSeconds": 0.0289315,
+      "cycle1Seconds": 0.0688953,
+      "medianCandidates": 9.0,
+      "medianRows": 8324.5,
+      "medianReasonerCalls": 0.0,
+      "meanReasonerCalls": 0.0,
+      "maxReasonerCalls": 0,
+      "cycle1ReasonerCalls": 0
+    },
+    "s4a": {
+      "cyclesWithCandidates": 14,
+      "medianSeconds": 2.0426544,
+      "cycle1Seconds": 0.004113,
+      "medianCandidates": 1.0,
+      "medianRows": 35147.0,
+      "medianReasonerCalls": 8.0,
+      "meanReasonerCalls": 6.714285714285714,
+      "maxReasonerCalls": 10,
+      "cycle1ReasonerCalls": 0
+    },
+    "s4b": {
+      "cyclesWithCandidates": 14,
+      "medianSeconds": 1.8003626499999998,
+      "cycle1Seconds": 0.0001002,
+      "medianCandidates": 1.0,
+      "medianRows": 35147.0,
+      "medianReasonerCalls": 2.0,
+      "meanReasonerCalls": 2.7142857142857144,
+      "maxReasonerCalls": 8,
+      "cycle1ReasonerCalls": 0
+    },
+    "s5": {
+      "cyclesWithCandidates": 16,
+      "medianSeconds": 0.70137865,
+      "cycle1Seconds": 0.0727645,
+      "medianCandidates": 13.0,
+      "medianRows": 0.0,
+      "medianReasonerCalls": 0.0,
+      "meanReasonerCalls": 0.125,
+      "maxReasonerCalls": 2,
+      "cycle1ReasonerCalls": 0
+    },
+    "s6a": {
+      "cyclesWithCandidates": 11,
+      "medianSeconds": 3.3994611999999997,
+      "cycle1Seconds": 0.0049963,
+      "medianCandidates": 1,
+      "medianRows": 38244,
+      "medianReasonerCalls": 8,
+      "meanReasonerCalls": 8.0,
+      "maxReasonerCalls": 8,
+      "cycle1ReasonerCalls": 0
+    },
+    "s6b": {
+      "cyclesWithCandidates": 11,
+      "medianSeconds": 3.671296,
+      "cycle1Seconds": 0.000743,
+      "medianCandidates": 1,
+      "medianRows": 38244,
+      "medianReasonerCalls": 8,
+      "meanReasonerCalls": 7.636363636363637,
+      "maxReasonerCalls": 8,
+      "cycle1ReasonerCalls": 0
+    }
+  },
+  "aprioriTotalReasonerCalls": 61.256601731601734,
+  "aprioriTotalSeconds": 22.878316299999998,
+  "budget": {
+    "share": 0.75,
+    "reasonerCalls": 45.9424512987013,
+    "strategiesIfCheapestFirst": 8,
+    "strategiesIfDearestFirst": 3,
+    "secondsForInformation": {
+      "seconds": 17.158737225,
+      "strategiesIfCheapestFirst": 8,
+      "strategiesIfDearestFirst": 2
+    }
+  },
+  "configurations": {
+    "M1": {
+      "strategies": [
+        "s1a",
+        "s4a",
+        "s6a"
+      ],
+      "aprioriReasonerCalls": 37.24761904761905,
+      "withinBudget": true,
+      "aprioriSeconds": 16.4542017,
+      "withinBudgetSeconds": true
+    },
+    "M1-ind": {
+      "strategies": [
+        "s1a",
+        "s6a"
+      ],
+      "aprioriReasonerCalls": 30.533333333333335,
+      "withinBudget": true,
+      "aprioriSeconds": 14.411547299999999,
+      "withinBudgetSeconds": true
+    },
+    "F3": {
+      "strategies": [
+        "s1b",
+        "s4a",
+        "s6b"
+      ],
+      "aprioriReasonerCalls": 22.883982683982683,
+      "withinBudget": true,
+      "aprioriSeconds": 5.7869338,
+      "withinBudgetSeconds": true
+    },
+    "F4": {
+      "strategies": [
+        "s3",
+        "s4a",
+        "s6b"
+      ],
+      "aprioriReasonerCalls": 14.350649350649352,
+      "withinBudget": true,
+      "aprioriSeconds": 5.7428818999999995,
+      "withinBudgetSeconds": true
+    },
+    "F5": {
+      "strategies": [
+        "s1a",
+        "s3",
+        "s4b"
+      ],
+      "aprioriReasonerCalls": 25.24761904761905,
+      "withinBudget": true,
+      "aprioriSeconds": 12.841380249999998,
+      "withinBudgetSeconds": true
+    },
+    "F6": {
+      "strategies": [
+        "s1b",
+        "s4b",
+        "s6a"
+      ],
+      "aprioriReasonerCalls": 19.247619047619047,
+      "withinBudget": true,
+      "aprioriSeconds": 5.27280725,
+      "withinBudgetSeconds": true
+    }
+  },
+  "proxyAgreement": {
+    "callsOnly": {
+      "secondsPerReasonerCall": 0.334565874255911,
+      "r2": 0.4004369970137046,
+      "n": 128
+    },
+    "rowsAndCalls": {
+      "secondsPerRow": 3.9888324256107785e-05,
+      "secondsPerReasonerCall": 0.30767298019281,
+      "r2": 0.4533439483481846,
+      "n": 128
+    },
+    "spearmanSecondsCalls": 0.834132912951239,
+    "spearmanSecondsRows": 0.31215680488261316
+  },
+  "run": {
+    "seconds": 498.5317131,
+    "strategySeconds": 461.9110855,
+    "fixedSeconds": 36.62062759999998,
+    "budgetedRunSecondsEstimate": 383.053941725,
+    "sensorSecondsMedian": 1.5232573999999999,
+    "sensorSecondsMax": 2.6217258,
+    "q1SecondsMedian": 0.0011723,
+    "lastCycleActiveAxioms": 1676,
+    "lastCycleObjectsByStatus": {
+      "confirmed": 23,
+      "rejected": 52,
+      "tentative": 14
+    }
+  },
+  "databases": {
+    "buildSeconds": 0.0,
+    "count": 41,
+    "totalHours": 0.0
+  },
+  "campaign": {
+    "E33runs": 620,
+    "E34runs": 330,
+    "E33hoursLow": 65.97040107486112,
+    "E33hoursHigh": 85.85823947833333,
+    "E34hoursLow": 35.11327799145834,
+    "E34hoursHigh": 45.6987403675,
+    "note": "borne basse : run réduit au budget (part fixe + 75% du coût des stratégies) ; borne haute : run de M0"
+  },
+  "pageHinkleyS0": {
+    "zeta": 0.01,
+    "lambda": 0.08,
+    "alarms": {
+      "pi:EtudiantActif": [
+        4,
+        8,
+        12
+      ],
+      "pi:EnAbandon": [
+        4,
+        8,
+        11,
+        16
+      ],
+      "pi:Diplome": [
+        4,
+        8,
+        12,
+        16
+      ],
+      "nu:Etudiant": [
+        4,
+        8,
+        12
+      ]
+    },
+    "seriesWithAlarm": 4,
+    "seriesTotal": 8,
+    "byWindowPosition": {
+      "definition": "y_t = x_t - x_(t-4), cycles 5 a 16 (D3-7)",
+      "alarms": {
+        "pi:EtudiantASuivre": [
+          13
+        ],
+        "pi:EtudiantActif": [
+          15
+        ],
+        "nu:Etudiant": [
+          15
+        ]
+      },
+      "seriesWithAlarm": 3
+    }
+  }
+}

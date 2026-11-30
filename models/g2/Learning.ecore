@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" name="Learning" nsURI="http://www.univ-fianarantsoa.mg/these/cwmk/Learning"
+    nsPrefix="learning">
+  <eClassifiers xsi:type="ecore:EEnum" name="ReasoningKind">
+    <eLiterals name="deductive" literal="deductive"/>
+    <eLiterals name="inductive" value="1" literal="inductive"/>
+    <eLiterals name="abductive" value="2" literal="abductive"/>
+    <eLiterals name="hybrid" value="3" literal="hybrid"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="KnowledgeFamily">
+    <eLiterals name="logical" literal="logical"/>
+    <eLiterals name="structural" value="1" literal="structural"/>
+    <eLiterals name="statistical" value="2" literal="statistical"/>
+    <eLiterals name="correspondence" value="3" literal="correspondence"/>
+    <eLiterals name="assertion" value="4" literal="assertion"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="OntologyKind">
+    <eLiterals name="domain" literal="domain"/>
+    <eLiterals name="task" value="1" literal="task"/>
+    <eLiterals name="upper" value="2" literal="upper"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="DataRepresentationKind">
+    <eLiterals name="raw" literal="raw"/>
+    <eLiterals name="embedded" value="1" literal="embedded"/>
+    <eLiterals name="annotated" value="2" literal="annotated"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="ReasoningMechanismKind">
+    <eLiterals name="ruleBased" literal="ruleBased"/>
+    <eLiterals name="probabilistic" value="1" literal="probabilistic"/>
+    <eLiterals name="hybrid" value="2" literal="hybrid"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="StatisticKind">
+    <eLiterals name="distribution" literal="distribution"/>
+    <eLiterals name="selectivity" value="1" literal="selectivity"/>
+    <eLiterals name="correlation" value="2" literal="correlation"/>
+    <eLiterals name="accessFrequency" value="3" literal="accessFrequency"/>
+    <eLiterals name="duration" value="4" literal="duration"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="ReinjectionLevel">
+    <eLiterals name="tbox" literal="tbox"/>
+    <eLiterals name="abox" value="1" literal="abox"/>
+    <eLiterals name="metadata" value="2" literal="metadata"/>
+    <eLiterals name="structure" value="3" literal="structure"/>
+    <eLiterals name="query" value="4" literal="query"/>
+    <eLiterals name="administration" value="5" literal="administration"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="MLModel" abstract="true" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="reasoningType" lowerBound="1"
+        eType="#//ReasoningKind"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="produces" lowerBound="1"
+        upperBound="-1" eType="#//KnowledgeFamily"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="entryLevel" eType="#//ReinjectionLevel"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="qualityMeasure" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="miningModel" ordered="false"
+        eType="ecore:EClass ../cwm/cwm.ecore#//MiningCore/MiningModel/MiningModel"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="ontology" ordered="false"
+        eType="ecore:EClass ../knowledge/knowledge.ecore#/1/Ontology"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="background" ordered="false"
+        upperBound="-1" eType="ecore:EClass ../knowledge/knowledge.ecore#/3/KnowledgeUnit"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="trainingData" ordered="false"
+        upperBound="-1" eType="ecore:EClass ../cwm/cwm.ecore#//Core/ModelElement"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="featureMappings" ordered="false"
+        upperBound="-1" eType="#//FeatureMapping" containment="true"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="LearningEnhancedOntology" eSuperTypes="#//MLModel">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="ontologyType" lowerBound="1"
+        eType="#//OntologyKind"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="conceptualMapping" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Boolean"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="target" ordered="false"
+        lowerBound="1" eType="ecore:EClass ../knowledge/knowledge.ecore#/1/Ontology"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="SemanticDataMining" eSuperTypes="#//MLModel">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="dataRepresentation" lowerBound="1"
+        eType="#//DataRepresentationKind"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="embeddingMethod" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="semanticConstraints" ordered="false"
+        upperBound="-1" eType="ecore:EClass ../knowledge/knowledge.ecore#/2/Axiom"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="LearningAndReasoningSystem" eSuperTypes="#//MLModel">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="modelArchitecture" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="reasoningMechanism" lowerBound="1"
+        eType="#//ReasoningMechanismKind"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="dynamicKnowledgeBase" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Boolean"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="StatisticalDescriptor" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="kind" lowerBound="1" eType="#//StatisticKind"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="estimate" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="sampleSize" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="describes" ordered="false"
+        lowerBound="1" upperBound="-1" eType="ecore:EClass ../cwm/cwm.ecore#//Core/ModelElement"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="unit" ordered="false" lowerBound="1"
+        eType="ecore:EClass ../knowledge/knowledge.ecore#/3/AcquiredKnowledge"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ModelExplanation" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="model" ordered="false"
+        lowerBound="1" eType="#//MLModel"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="knowledge" ordered="false"
+        lowerBound="1" eType="ecore:EClass ../knowledge/knowledge.ecore#/3/AcquiredKnowledge"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="cycle" lowerBound="1" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="features" unique="false"
+        lowerBound="1" upperBound="-1" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="importance" unique="false"
+        lowerBound="1" upperBound="-1" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="baseValue" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="attributions" ordered="false"
+        upperBound="-1" eType="#//FeatureAttribution" containment="true"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="FeatureAttribution" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="individual" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="score" lowerBound="1" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="topFeatures" unique="false"
+        lowerBound="1" upperBound="-1" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Integer"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="topValues" unique="false"
+        lowerBound="1" upperBound="-1" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="topContributions" unique="false"
+        lowerBound="1" upperBound="-1" eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="otherContribution" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/Float"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="FeatureMapping" eSuperTypes="../knowledge/knowledge.ecore#/0/AnnotatedElement">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="feature" lowerBound="1"
+        eType="ecore:EDataType ../cwm/cwm.ecore#//Core/String"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="concept" ordered="false"
+        eType="ecore:EClass ../knowledge/knowledge.ecore#/1/Class"/>
+  </eClassifiers>
+</ecore:EPackage>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:acquiredExplicit="http://www.univ-fianarantsoa.mg/these/cwmk/AcquiredExplicit" xmlns:dL="http://www.univ-fianarantsoa.mg/these/cwmk/DL" xmlns:ontology="http://www.univ-fianarantsoa.mg/these/cwmk/Ontology">
+  <ontology:Ontology name="S02" uri="http://www.univ-fianarantsoa.mg/these/e14/synth/S02">
+    <element xsi:type="ontology:AtomicClass" name="A" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#A"/>
+    <element xsi:type="ontology:AtomicClass" name="B" uri="http://www.univ-fianarantsoa.mg/these/e14/synth#B"/>
+    <element xsi:type="dL:EquivalentClasses" name="ax1-EquivalentClasses" classes="/0/@element.0 /0/@element.1"/>
+  </ontology:Ontology>
+  <acquiredExplicit:ExplicitKnowledge name="explicite-S02" content="/0/@element.2" source="OWL : http://www.univ-fianarantsoa.mg/these/e14/synth/S02"/>
+</xmi:XMI>
